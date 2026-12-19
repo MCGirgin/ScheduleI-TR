@@ -1,0 +1,14 @@
+[
+  {
+    "id": "121898000384",
+    "key": "Supplier/unlocked/0",
+    "en": "If you wanna get into the art of cultivating magic mushrooms, you're in luck! Spores, grain bags, substrate - you need it, just let me know.",
+    "tr": "Sihirli mantar yetiştirme sanatına girmek istiyorsan şansına! Sporlar, tahıl poşetleri, substrat - neye ihtiyacın varsa bana söylemen yeterli."
+  },
+  {
+    "id": "94253760897024",
+    "key": "grow_shrooms_instructions",
+    "en": "Three main steps:\n1) Grain bag + spore syringe = shroom spawn. You'll need a mushroom spawn station for this.\n2) Pour some substrate into a mushroom bed, then mix in the spawn from the previous step.\n3) Keep the mushrooms cold and wet, and they'll be done in no time!",
+    "tr": "Üç ana adım:\n1) Tahıl poşeti + spor şırıngası = mantar miselyumu. Bunun için bir mantar miselyum istasyonuna ihtiyacın olacak.\n2) Mantar yatağına biraz substrat dök, sonra önceki adımdaki miselyumu karıştır.\n3) Mantarları soğuk ve nemli tut, çok kısa sürede hazır olurlar!"
+  }
+]

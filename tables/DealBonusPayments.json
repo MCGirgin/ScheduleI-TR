@@ -1,0 +1,32 @@
+[
+  {
+    "id": "100716802048",
+    "key": "curfew",
+    "en": "Curfew Bonus",
+    "tr": "Sokağa Çıkma Yasağı Bonusu"
+  },
+  {
+    "id": "124154572800",
+    "key": "generosity",
+    "en": "Generosity Bonus",
+    "tr": "Cömertlik Bonusu"
+  },
+  {
+    "id": "209609322496",
+    "key": "exceeded_quality",
+    "en": "Exceeded Quality Bonus",
+    "tr": "Üstün Kalite Bonusu"
+  },
+  {
+    "id": "316576657408",
+    "key": "quick_delivery",
+    "en": "Quick Delivery Bonus",
+    "tr": "Hızlı Teslimat Bonusu"
+  },
+  {
+    "id": "358779744256",
+    "key": "rainy",
+    "en": "Rainy Bonus",
+    "tr": "Yağmur Bonusu"
+  }
+]

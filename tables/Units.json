@@ -1,0 +1,86 @@
+[
+  {
+    "id": "14830148009",
+    "key": "meters_short",
+    "en": "{Value}m",
+    "tr": "{Value}m",
+    "tags": [
+      "{Value}"
+    ]
+  },
+  {
+    "id": "41279649422",
+    "key": "feet_short",
+    "en": "{Value}ft",
+    "tr": "{Value}ft",
+    "tags": [
+      "{Value}"
+    ]
+  },
+  {
+    "id": "74428293642",
+    "key": "kilometers_per_hour",
+    "en": "{Value} km/h",
+    "tr": "{Value} km/sa",
+    "tags": [
+      "{Value}"
+    ]
+  },
+  {
+    "id": "146939919477",
+    "key": "miles_per_hour",
+    "en": "{Value} mph",
+    "tr": "{Value} mil/sa",
+    "tags": [
+      "{Value}"
+    ]
+  },
+  {
+    "id": "226673932419",
+    "key": "celsius",
+    "en": "{Value} °C",
+    "tr": "{Value} °C",
+    "tags": [
+      "{Value}"
+    ]
+  },
+  {
+    "id": "253383669747",
+    "key": "fahrenheit",
+    "en": "{Value} °F",
+    "tr": "{Value} °F",
+    "tags": [
+      "{Value}"
+    ]
+  },
+  {
+    "id": "9616271335424",
+    "key": "metric",
+    "en": "Metric",
+    "tr": "Metrik"
+  },
+  {
+    "id": "9657891414016",
+    "key": "imperial",
+    "en": "Imperial",
+    "tr": "İngiliz"
+  },
+  {
+    "id": "9860706983936",
+    "key": "meters_long",
+    "en": "{Value} meters",
+    "tr": "{Value} metre",
+    "tags": [
+      "{Value}"
+    ]
+  },
+  {
+    "id": "9901446258688",
+    "key": "feet_long",
+    "en": "{Value} feet",
+    "tr": "{Value} fit",
+    "tags": [
+      "{Value}"
+    ]
+  }
+]

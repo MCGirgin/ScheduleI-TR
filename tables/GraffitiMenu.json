@@ -1,0 +1,17 @@
+[
+  {
+    "id": "8756649984",
+    "key": "finalize_graffiti_title",
+    "en": "Finalize Graffiti?",
+    "tr": "Grafiti Tamamlansın mı?"
+  },
+  {
+    "id": "220267012096",
+    "key": "finalize_graffiti_warning",
+    "en": "{SprayPaintItem} will be used up.\n\nOnce finalized, you won't be able to edit your graffiti.",
+    "tr": "{SprayPaintItem} tükenecek.\n\nTamamladıktan sonra grafiti düzenleyemezsin.",
+    "tags": [
+      "{SprayPaintItem}"
+    ]
+  }
+]

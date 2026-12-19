@@ -1,0 +1,26 @@
+[
+  {
+    "id": "14041473024",
+    "key": "welcome_to_gas_mart",
+    "en": "Welcome to Gas-Mart.",
+    "tr": "Gas-Mart'a hoş geldin."
+  },
+  {
+    "id": "205075243008",
+    "key": "what_can_i_do_for_you",
+    "en": "What can I do for you?",
+    "tr": "Senin için ne yapabilirim?"
+  },
+  {
+    "id": "320926113792",
+    "key": "hello_what_can_i_do_for_you",
+    "en": "Hello there! What can I do for you?",
+    "tr": "Merhaba! Senin için ne yapabilirim?"
+  },
+  {
+    "id": "484659159040",
+    "key": "what_do_you_need",
+    "en": "What do you need?",
+    "tr": "Neye ihtiyacın var?"
+  }
+]

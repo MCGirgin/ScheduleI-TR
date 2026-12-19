@@ -1,0 +1,26 @@
+[
+  {
+    "id": "134560604160",
+    "key": "intro_line_1",
+    "en": "You're a small-time drug dealer from the south.",
+    "tr": "Güneyden gelen küçük çaplı bir uyuşturucu satıcısısın."
+  },
+  {
+    "id": "167032905728",
+    "key": "intro_line_2",
+    "en": "In a fresh town with no cash, no product, and no contacts.",
+    "tr": "Yeni bir kasabada, ne nakit ne ürün ne de bağlantı var."
+  },
+  {
+    "id": "188583239680",
+    "key": "intro_line_3",
+    "en": "You only know one way to make money. Time to get to work.",
+    "tr": "Para kazanmanın tek bir yolunu biliyorsun. İşe koyulma vakti."
+  },
+  {
+    "id": "251736875008",
+    "key": "skipping_cutscene",
+    "en": "Skipping...",
+    "tr": "Atlanıyor..."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "510781284352",
+    "key": "inactive",
+    "en": "Inactive",
+    "tr": "Pasif"
+  },
+  {
+    "id": "535930331136",
+    "key": "active",
+    "en": "Active",
+    "tr": "Aktif"
+  },
+  {
+    "id": "558042701824",
+    "key": "completed",
+    "en": "Completed",
+    "tr": "Tamamlandı"
+  },
+  {
+    "id": "586169704448",
+    "key": "failed",
+    "en": "Failed",
+    "tr": "Başarısız"
+  },
+  {
+    "id": "608030416896",
+    "key": "expired",
+    "en": "Expired",
+    "tr": "Süresi Doldu"
+  },
+  {
+    "id": "671926444032",
+    "key": "cancelled",
+    "en": "Cancelled",
+    "tr": "İptal Edildi"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "4194304000",
+    "key": "curfew_tonight",
+    "en": "CURFEW TONIGHT\n{StartTime} - {EndTime}",
+    "tr": "BU GECE SOKAĞA ÇIKMA YASAĞI\n{StartTime} - {EndTime}",
+    "tags": [
+      "{StartTime}",
+      "{EndTime}"
+    ]
+  },
+  {
+    "id": "8388608000",
+    "key": "curfew_soon",
+    "en": "CURFEW SOON\n{Minutes} MINS",
+    "tr": "SOKAĞA ÇIKMA YASAĞI YAKLAŞIYOR\n{Minutes} DK",
+    "tags": [
+      "{Minutes}"
+    ]
+  },
+  {
+    "id": "12582912000",
+    "key": "curfew_active",
+    "en": "CURFEW ACTIVE\nUNTIL {EndTime}",
+    "tr": "SOKAĞA ÇIKMA YASAĞI AKTİF\n{EndTime} SAATİNE KADAR",
+    "tags": [
+      "{EndTime}"
+    ]
+  },
+  {
+    "id": "3259788036136960",
+    "key": "curfew_in_effect_hint",
+    "en": "Police curfew in effect",
+    "tr": "Polis sokağa çıkma yasağı aktif"
+  },
+  {
+    "id": "3263723073429504",
+    "key": "curfew_soon_hint",
+    "en": "Police curfew starting soon",
+    "tr": "Polis sokağa çıkma yasağı yaklaşıyor"
+  }
+]

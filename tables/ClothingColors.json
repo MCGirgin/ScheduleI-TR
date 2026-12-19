@@ -1,0 +1,164 @@
+[
+  {
+    "id": "80160481280",
+    "key": "white",
+    "en": "White",
+    "tr": "Beyaz"
+  },
+  {
+    "id": "110502076416",
+    "key": "lightgrey",
+    "en": "Light Grey",
+    "tr": "Açık Gri"
+  },
+  {
+    "id": "142592696320",
+    "key": "darkgrey",
+    "en": "Dark Grey",
+    "tr": "Koyu Gri"
+  },
+  {
+    "id": "169360744448",
+    "key": "charcoal",
+    "en": "Charcoal",
+    "tr": "Antrasit"
+  },
+  {
+    "id": "202441220096",
+    "key": "black",
+    "en": "Black",
+    "tr": "Siyah"
+  },
+  {
+    "id": "231436443648",
+    "key": "lightred",
+    "en": "Light Red",
+    "tr": "Açık Kırmızı"
+  },
+  {
+    "id": "261681569792",
+    "key": "red",
+    "en": "Red",
+    "tr": "Kırmızı"
+  },
+  {
+    "id": "292350320640",
+    "key": "crimson",
+    "en": "Crimson",
+    "tr": "Kızıl"
+  },
+  {
+    "id": "324965228544",
+    "key": "orange",
+    "en": "Orange",
+    "tr": "Turuncu"
+  },
+  {
+    "id": "351267708928",
+    "key": "tan",
+    "en": "Tan",
+    "tr": "Açık Kahve"
+  },
+  {
+    "id": "369018003456",
+    "key": "brown",
+    "en": "Brown",
+    "tr": "Kahverengi"
+  },
+  {
+    "id": "392447385600",
+    "key": "coral",
+    "en": "Coral",
+    "tr": "Mercan"
+  },
+  {
+    "id": "418888278016",
+    "key": "beige",
+    "en": "Beige",
+    "tr": "Bej"
+  },
+  {
+    "id": "446830731264",
+    "key": "yellow",
+    "en": "Yellow",
+    "tr": "Sarı"
+  },
+  {
+    "id": "475649794048",
+    "key": "lime",
+    "en": "Lime",
+    "tr": "Fıstık Yeşili"
+  },
+  {
+    "id": "496080248832",
+    "key": "lightgreen",
+    "en": "Light Green",
+    "tr": "Açık Yeşil"
+  },
+  {
+    "id": "531383705600",
+    "key": "darkgreen",
+    "en": "Dark Green",
+    "tr": "Koyu Yeşil"
+  },
+  {
+    "id": "570344595456",
+    "key": "cyan",
+    "en": "Cyan",
+    "tr": "Camgöbeği"
+  },
+  {
+    "id": "597179752448",
+    "key": "skyblue",
+    "en": "Sky Blue",
+    "tr": "Gökyüzü Mavisi"
+  },
+  {
+    "id": "630021152768",
+    "key": "blue",
+    "en": "Blue",
+    "tr": "Mavi"
+  },
+  {
+    "id": "656856309760",
+    "key": "deepblue",
+    "en": "Deep Blue",
+    "tr": "Koyu Mavi"
+  },
+  {
+    "id": "692046520320",
+    "key": "navy",
+    "en": "Navy",
+    "tr": "Lacivert"
+  },
+  {
+    "id": "719930253312",
+    "key": "deeppurple",
+    "en": "Deep Purple",
+    "tr": "Koyu Mor"
+  },
+  {
+    "id": "751479808000",
+    "key": "purple",
+    "en": "Purple",
+    "tr": "Mor"
+  },
+  {
+    "id": "775295066112",
+    "key": "magenta",
+    "en": "Magenta",
+    "tr": "Macenta"
+  },
+  {
+    "id": "805858959360",
+    "key": "brightpink",
+    "en": "Bright Pink",
+    "tr": "Parlak Pembe"
+  },
+  {
+    "id": "846120083456",
+    "key": "hotpink",
+    "en": "Hot Pink",
+    "tr": "Canlı Pembe"
+  }
+]

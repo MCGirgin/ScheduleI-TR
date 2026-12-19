@@ -1,0 +1,302 @@
+[
+  {
+    "id": "4310724608",
+    "key": "alleyway_behind_grocery_store.Name",
+    "en": "Alleyway behind supermarket",
+    "tr": "Süpermarketin arkasındaki ara sokak"
+  },
+  {
+    "id": "4331696128",
+    "key": "alleyway_behind_grocery_store.Description",
+    "en": "in the alleyway behind the supermarket",
+    "tr": "süpermarketin arkasındaki ara sokakta"
+  },
+  {
+    "id": "4331696129",
+    "key": "alleyway_behind_slop_shop.Name",
+    "en": "Alleyway behind Slop Shop",
+    "tr": "Slop Shop arkasındaki ara sokak"
+  },
+  {
+    "id": "4331696130",
+    "key": "alleyway_behind_slop_shop.Description",
+    "en": "in the alleyway behind Slop Shop (the diner)",
+    "tr": "Slop Shop (lokanta) arkasındaki ara sokakta"
+  },
+  {
+    "id": "4348473344",
+    "key": "alleyway_behind_the_laundromat.Name",
+    "en": "Alleyway behind the laundromat",
+    "tr": "Çamaşırhanenin arkasındaki ara sokak"
+  },
+  {
+    "id": "4348473345",
+    "key": "alleyway_behind_the_laundromat.Description",
+    "en": "in the alleyway behind the laundromat",
+    "tr": "çamaşırhanenin arkasındaki ara sokakta"
+  },
+  {
+    "id": "4348473346",
+    "key": "alleyway_behind_top_tattoo.Name",
+    "en": "Alleyway behind Top Tattoo",
+    "tr": "Top Tattoo arkasındaki ara sokak"
+  },
+  {
+    "id": "4348473347",
+    "key": "alleyway_behind_top_tattoo.Description",
+    "en": "in the alleyway behind top tattoo",
+    "tr": "Top Tattoo arkasındaki ara sokakta"
+  },
+  {
+    "id": "4348473348",
+    "key": "behind_auto_shop.Name",
+    "en": "Behind the auto shop",
+    "tr": "Oto tamircinin arkası"
+  },
+  {
+    "id": "4348473349",
+    "key": "behind_auto_shop.Description",
+    "en": "behind the auto shop",
+    "tr": "oto tamircinin arkasında"
+  },
+  {
+    "id": "4348473350",
+    "key": "behind_bank.Name",
+    "en": "Behind Hyland Bank",
+    "tr": "Hyland Bank'ın arkası"
+  },
+  {
+    "id": "4348473351",
+    "key": "behind_bank.Description",
+    "en": "behind Hyland Bank",
+    "tr": "Hyland Bank'ın arkasında"
+  },
+  {
+    "id": "4348473352",
+    "key": "behind_casino.Name",
+    "en": "Behind the casino",
+    "tr": "Kumarhanenin arkası"
+  },
+  {
+    "id": "4348473353",
+    "key": "behind_casino.Description",
+    "en": "behind the casino",
+    "tr": "kumarhanenin arkasında"
+  },
+  {
+    "id": "4348473354",
+    "key": "behind_crimson_canary.Name",
+    "en": "Behind Crimson Canary",
+    "tr": "Crimson Canary'nin arkası"
+  },
+  {
+    "id": "4348473355",
+    "key": "behind_crimson_canary.Description",
+    "en": "behind the Crimson Canary",
+    "tr": "Crimson Canary'nin arkasında"
+  },
+  {
+    "id": "4348473356",
+    "key": "behind_fire_station.Name",
+    "en": "Behind fire station",
+    "tr": "İtfaiyenin arkası"
+  },
+  {
+    "id": "4348473357",
+    "key": "behind_fire_station.Description",
+    "en": "behind the fire station",
+    "tr": "itfaiyenin arkasında"
+  },
+  {
+    "id": "4348473358",
+    "key": "behind_gas-mart.Name",
+    "en": "Behind Gas-Mart",
+    "tr": "Gas-Mart'ın arkası"
+  },
+  {
+    "id": "4348473359",
+    "key": "behind_gas-mart.Description",
+    "en": "behind the western Gas-Mart",
+    "tr": "batıdaki Gas-Mart'ın arkasında"
+  },
+  {
+    "id": "4348473360",
+    "key": "behind_medical_practice.Name",
+    "en": "Behind Hyland Medical",
+    "tr": "Hyland Medical'ın arkası"
+  },
+  {
+    "id": "4348473361",
+    "key": "behind_medical_practice.Description",
+    "en": "behind Hyland Medical",
+    "tr": "Hyland Medical'ın arkasında"
+  },
+  {
+    "id": "4348473362",
+    "key": "behind_motel_office.Name",
+    "en": "Behind the motel office",
+    "tr": "Motel ofisinin arkası"
+  },
+  {
+    "id": "4348473363",
+    "key": "behind_motel_office.Description",
+    "en": "behind the motel office",
+    "tr": "motel ofisinin arkasında"
+  },
+  {
+    "id": "4348473364",
+    "key": "behind_randy's_bait_&_tackle.Name",
+    "en": "Behind Randy's Bait & Tackle",
+    "tr": "Randy's Bait & Tackle'ın arkası"
+  },
+  {
+    "id": "4348473365",
+    "key": "behind_randy's_bait_&_tackle.Description",
+    "en": "behind Randy's Bait & Tackle",
+    "tr": "Randy's Bait & Tackle'ın arkasında"
+  },
+  {
+    "id": "4348473366",
+    "key": "behind_the_supermarket.Name",
+    "en": "Behind the supermarket",
+    "tr": "Süpermarketin arkası"
+  },
+  {
+    "id": "4348473367",
+    "key": "behind_the_supermarket.Description",
+    "en": "behind the supermarket",
+    "tr": "süpermarketin arkasında"
+  },
+  {
+    "id": "4348473368",
+    "key": "behind_thompson_construction.Name",
+    "en": "Behind Thompson Construction",
+    "tr": "Thompson Construction'ın arkası"
+  },
+  {
+    "id": "4348473369",
+    "key": "behind_thompson_construction.Description",
+    "en": "behind Thompson Construction",
+    "tr": "Thompson Construction'ın arkasında"
+  },
+  {
+    "id": "4348473370",
+    "key": "brown_apartment_block.Name",
+    "en": "Westville apartment block",
+    "tr": "Westville apartmanı"
+  },
+  {
+    "id": "4348473371",
+    "key": "brown_apartment_block.Description",
+    "en": "outside apartment 2 of the Westville apartment block",
+    "tr": "Westville apartmanının 2 numaralı dairesinin dışında"
+  },
+  {
+    "id": "4348473372",
+    "key": "central_canal.Name",
+    "en": "Central canal",
+    "tr": "Merkez kanal"
+  },
+  {
+    "id": "4348473373",
+    "key": "central_canal.Description",
+    "en": "in the central canal",
+    "tr": "merkez kanalda"
+  },
+  {
+    "id": "4348473374",
+    "key": "gazebo.Name",
+    "en": "Suburbia gazebo",
+    "tr": "Suburbia çardağı"
+  },
+  {
+    "id": "4348473375",
+    "key": "gazebo.Description",
+    "en": "in the gazebo in the suburbia park",
+    "tr": "Suburbia parkındaki çardakta"
+  },
+  {
+    "id": "4348473376",
+    "key": "grey_docks_building.Name",
+    "en": "Grey docks building",
+    "tr": "Gri liman binası"
+  },
+  {
+    "id": "4348473377",
+    "key": "grey_docks_building.Description",
+    "en": "at the grey building in the docks",
+    "tr": "limandaki gri binada"
+  },
+  {
+    "id": "4348473378",
+    "key": "north_arcade_wall.Name",
+    "en": "North arcade wall",
+    "tr": "Kuzey atari duvarı"
+  },
+  {
+    "id": "4348473379",
+    "key": "north_arcade_wall.Description",
+    "en": "on the north exterior wall of the arcade",
+    "tr": "atari salonunun kuzey dış duvarında"
+  },
+  {
+    "id": "4348473380",
+    "key": "pawn_shop_west_wall.Name",
+    "en": "Pawn shop west wall",
+    "tr": "Rehincinin batı duvarı"
+  },
+  {
+    "id": "4348473381",
+    "key": "pawn_shop_west_wall.Description",
+    "en": "on the pawn shop west wall",
+    "tr": "rehincinin batı duvarında"
+  },
+  {
+    "id": "4348473382",
+    "key": "skate_park.Name",
+    "en": "Skate park",
+    "tr": "Kaykay parkı"
+  },
+  {
+    "id": "4348473383",
+    "key": "skate_park.Description",
+    "en": "at the skate park",
+    "tr": "kaykay parkında"
+  },
+  {
+    "id": "4348473384",
+    "key": "taco_ticklers_exterior_wall.Name",
+    "en": "Taco Ticklers exterior wall",
+    "tr": "Taco Ticklers dış duvarı"
+  },
+  {
+    "id": "4348473385",
+    "key": "taco_ticklers_exterior_wall.Description",
+    "en": "on the east exterior wall of Taco Ticklers",
+    "tr": "Taco Ticklers'ın doğu dış duvarında"
+  },
+  {
+    "id": "4348473386",
+    "key": "town_hall_fountain.Name",
+    "en": "Town hall fountain",
+    "tr": "Belediye binası fıskiyesi"
+  },
+  {
+    "id": "4348473387",
+    "key": "town_hall_fountain.Description",
+    "en": "on the fountain outside town hall",
+    "tr": "belediye binasının dışındaki fıskiyede"
+  },
+  {
+    "id": "4348473388",
+    "key": "under_west_bridge.Name",
+    "en": "Under Westville bridge",
+    "tr": "Westville köprüsünün altı"
+  },
+  {
+    "id": "4348473389",
+    "key": "under_west_bridge.Description",
+    "en": "under the bridge in Westville",
+    "tr": "Westville'deki köprünün altında"
+  }
+]

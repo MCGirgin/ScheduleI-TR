@@ -1,0 +1,68 @@
+[
+  {
+    "id": "3345760256",
+    "key": "0",
+    "en": "Well, sounds like you've been busy! You've got influence over nearly every corner of Hyland Point. I couldn't have done better myself, buddy. Well done.",
+    "tr": "Vay, epey meşgulmüşsün! Hyland Point'in neredeyse her köşesinde etkin var. Ben kendim daha iyisini yapamazdım dostum. Aferin."
+  },
+  {
+    "id": "3362537472",
+    "key": "1",
+    "en": "You've hurt the Benzies pretty bad, but they ain't dealt with yet. They'll keep pestering you until they're wiped out.",
+    "tr": "Benzies'e fena darbe vurdun ama daha işleri bitmedi. Tamamen silinene kadar seni rahatsız etmeye devam edecekler."
+  },
+  {
+    "id": "3362537473",
+    "key": "2",
+    "en": "Thomas and the last of his goons are holed up in Hyland Manor. It's a well-fortified old place, so attacking them head on is a death wish. Luckily, there might be another way...",
+    "tr": "Thomas ve kalan son adamları Hyland Manor'da saklanıyor. İyi tahkim edilmiş eski bir yer, o yüzden kafa kafaya saldırmak intihar gibi. Neyse ki başka bir yol olabilir..."
+  },
+  {
+    "id": "3362537474",
+    "key": "3",
+    "en": "There's an old <h1>escape tunnel</h> that runs from the manor down to the cliff face beneath it. It's sealed up from the inside, but if you could get access to it, you could get real close to them without their knowing...",
+    "tr": "Malikaneden aşağıdaki uçurum yüzeyine inen eski bir <h1>kaçış tüneli</h> var. İçeriden mühürlenmiş ama erişim sağlayabilirsen onlara fark ettirmeden iyice yaklaşabilirsin...",
+    "tags": [
+      "<h1>",
+      "</h>"
+    ]
+  },
+  {
+    "id": "3362537475",
+    "key": "4",
+    "en": "I say you treat these clowns to a taste of their own medicine. If you could plant a <h1>bomb</h> in that tunnel... well, safe to say they won't be a problem no more.",
+    "tr": "Ben olsam bu soytarılara kendi ilaçlarından bir tadımlık verirdim. O tünele bir <h1>bomba</h> yerleştirebilirsen... artık sorun olmayacaklarını söylemek güvenli olur.",
+    "tags": [
+      "<h1>",
+      "</h>"
+    ]
+  },
+  {
+    "id": "3362537476",
+    "key": "5",
+    "en": "A bomb of that size won't be easy to come by - go ask around <h1>Koyama Chemical Company</h> and see if someone can sneak you some raw explosives. After that, <h1>Stan</h>, the weapons dealer, should be able to wire it up to a usable bomb for you.",
+    "tr": "O büyüklükte bir bomba kolay bulunmaz - gidip <h1>Koyama Chemical Company</h> çevresinde sor, belki biri sana biraz ham patlayıcı ayarlar. Ondan sonra silah satıcısı <h1>Stan</h> bunu kullanılabilir bir bombaya dönüştürebilir.",
+    "tags": [
+      "<h1>",
+      "</h>",
+      "<h1>",
+      "</h>"
+    ]
+  },
+  {
+    "id": "3362537477",
+    "key": "6",
+    "en": "You'll also need to get into that tunnel. <h1>Sam</h>, the local construction and demolition guy can probably help you out for the right price.",
+    "tr": "O tünele girmen de gerekecek. Yerel inşaat ve yıkım ustası <h1>Sam</h> doğru fiyata sana yardım edebilir.",
+    "tags": [
+      "<h1>",
+      "</h>"
+    ]
+  },
+  {
+    "id": "3362537478",
+    "key": "7",
+    "en": "Time to take out the trash. Godspeed, buddy.",
+    "tr": "Çöpü dışarı atma vakti. Yolun açık olsun dostum."
+  }
+]

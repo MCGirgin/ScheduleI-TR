@@ -1,0 +1,26 @@
+[
+  {
+    "id": "5177909174272",
+    "key": "deal_completed_for",
+    "en": "Deal completed for {CustomerName}",
+    "tr": "{CustomerName} ile anlaşma tamamlandı",
+    "tags": [
+      "{CustomerName}"
+    ]
+  },
+  {
+    "id": "5929977241600",
+    "key": "customer_satisfaction",
+    "en": "Satisfaction",
+    "tr": "Memnuniyet"
+  },
+  {
+    "id": "6147116359680",
+    "key": "group_deal_completed",
+    "en": "{GroupName} deal completed",
+    "tr": "{GroupName} anlaşması tamamlandı",
+    "tags": [
+      "{GroupName}"
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "10878967808",
+    "key": "app_name",
+    "en": "Journal",
+    "tr": "Günlük"
+  },
+  {
+    "id": "691262185472",
+    "key": "quests_title",
+    "en": "Quests",
+    "tr": "Görevler"
+  },
+  {
+    "id": "900109164544",
+    "key": "no_quests",
+    "en": "Nothing to do right now",
+    "tr": "Şu an yapılacak bir şey yok"
+  },
+  {
+    "id": "1194821935104",
+    "key": "details",
+    "en": "Details",
+    "tr": "Detaylar"
+  },
+  {
+    "id": "1532715065344",
+    "key": "select_quest_details",
+    "en": "Select a quest to view details",
+    "tr": "Detayları görmek için bir görev seç"
+  },
+  {
+    "id": "2234552147968",
+    "key": "tasks",
+    "en": "Tasks",
+    "tr": "İşler"
+  }
+]

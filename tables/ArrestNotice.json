@@ -1,0 +1,73 @@
+[
+  {
+    "id": "4194304000",
+    "key": "crime_entry",
+    "en": "{Count}x {Crime}",
+    "tr": "{Count}x {Crime}",
+    "tags": [
+      "{Count}",
+      "{Crime}"
+    ]
+  },
+  {
+    "id": "8388608000",
+    "key": "confiscated_controlled_substances",
+    "en": "Controlled substances confiscated: {Count}",
+    "tr": "El konulan kontrollü maddeler: {Count}",
+    "tags": [
+      "{Count}"
+    ]
+  },
+  {
+    "id": "12582912000",
+    "key": "confiscated_low_severity_drugs",
+    "en": "Low-severity drugs confiscated: {Count}",
+    "tr": "El konulan düşük seviyeli uyuşturucular: {Count}",
+    "tags": [
+      "{Count}"
+    ]
+  },
+  {
+    "id": "16777216000",
+    "key": "confiscated_moderate_severity_drugs",
+    "en": "Moderate-severity drugs confiscated: {Count}",
+    "tr": "El konulan orta seviyeli uyuşturucular: {Count}",
+    "tags": [
+      "{Count}"
+    ]
+  },
+  {
+    "id": "20971520000",
+    "key": "confiscated_high_severity_drugs",
+    "en": "High-severity drugs confiscated: {Count}",
+    "tr": "El konulan yüksek seviyeli uyuşturucular: {Count}",
+    "tags": [
+      "{Count}"
+    ]
+  },
+  {
+    "id": "25165824000",
+    "key": "fine_paid_in_full",
+    "en": "{Amount} fine (paid in cash)",
+    "tr": "{Amount} para cezası (nakit ödendi)",
+    "tags": [
+      "{Amount}"
+    ]
+  },
+  {
+    "id": "29360128000",
+    "key": "fine_partially_paid",
+    "en": "{Amount} fine ({Paid} paid - insufficient cash)",
+    "tr": "{Amount} para cezası ({Paid} ödendi - yetersiz nakit)",
+    "tags": [
+      "{Amount}",
+      "{Paid}"
+    ]
+  },
+  {
+    "id": "8055331741696",
+    "key": "offense_notice_title",
+    "en": "Offense Notice",
+    "tr": "Suç Bildirimi"
+  }
+]

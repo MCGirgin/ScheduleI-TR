@@ -1,0 +1,32 @@
+[
+  {
+    "id": "58421403648",
+    "key": "verylow",
+    "en": "Very Low",
+    "tr": "Çok Düşük"
+  },
+  {
+    "id": "86078644224",
+    "key": "low",
+    "en": "Low",
+    "tr": "Düşük"
+  },
+  {
+    "id": "104290312192",
+    "key": "moderate",
+    "en": "Moderate",
+    "tr": "Orta"
+  },
+  {
+    "id": "128415948800",
+    "key": "high",
+    "en": "High",
+    "tr": "Yüksek"
+  },
+  {
+    "id": "170098941952",
+    "key": "veryhigh",
+    "en": "Very High",
+    "tr": "Çok Yüksek"
+  }
+]

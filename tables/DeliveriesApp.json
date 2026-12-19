@@ -1,0 +1,188 @@
+[
+  {
+    "id": "8253333504",
+    "key": "app_name",
+    "en": "Deliveries",
+    "tr": "Teslimatlar"
+  },
+  {
+    "id": "2423178387456",
+    "key": "category_shops",
+    "en": "Shops",
+    "tr": "Dükkanlar"
+  },
+  {
+    "id": "2450571386880",
+    "key": "category_active_orders",
+    "en": "Active Orders",
+    "tr": "Aktif Siparişler"
+  },
+  {
+    "id": "2542552473600",
+    "key": "category_past_orders",
+    "en": "Past Orders",
+    "tr": "Geçmiş Siparişler"
+  },
+  {
+    "id": "2567869292544",
+    "key": "category_saved_orders",
+    "en": "Saved Orders",
+    "tr": "Kayıtlı Siparişler"
+  },
+  {
+    "id": "2990709661696",
+    "key": "no_active_deliveries",
+    "en": "There are no active deliveries",
+    "tr": "Aktif teslimat yok"
+  },
+  {
+    "id": "3027963469824",
+    "key": "no_past_deliveries",
+    "en": "There are no past deliveries",
+    "tr": "Geçmiş teslimat yok"
+  },
+  {
+    "id": "3222742753280",
+    "key": "order_submitted",
+    "en": "Order Submitted",
+    "tr": "Sipariş Verildi"
+  },
+  {
+    "id": "8775653122048",
+    "key": "error_delivery_in_progress",
+    "en": "Delivery already in progress",
+    "tr": "Teslimat zaten devam ediyor"
+  },
+  {
+    "id": "9187185647616",
+    "key": "error_destination_required",
+    "en": "Select a destination",
+    "tr": "Bir hedef seç"
+  },
+  {
+    "id": "9289962872832",
+    "key": "error_destination_loading_docks",
+    "en": "Destination has no loading docks",
+    "tr": "Hedefte yükleme rampası yok"
+  },
+  {
+    "id": "9361698054144",
+    "key": "error_loading_dock_required",
+    "en": "Select a loading dock",
+    "tr": "Bir yükleme rampası seç"
+  },
+  {
+    "id": "9419428454400",
+    "key": "error_order_too_large",
+    "en": "Order is too large for the delivery vehicle",
+    "tr": "Sipariş teslimat aracı için çok büyük"
+  },
+  {
+    "id": "16156164349952",
+    "key": "reorder",
+    "en": "Reorder",
+    "tr": "Yeniden Sipariş Ver"
+  },
+  {
+    "id": "18322996322304",
+    "key": "status_in_transit.Name",
+    "en": "In Transit",
+    "tr": "Yolda"
+  },
+  {
+    "id": "18421612797952",
+    "key": "status_in_transit.Description",
+    "en": "This delivery is currently in transit.",
+    "tr": "Bu teslimat şu anda yolda."
+  },
+  {
+    "id": "18508481028096",
+    "key": "status_waiting.Name",
+    "en": "Waiting",
+    "tr": "Bekliyor"
+  },
+  {
+    "id": "18550939967488",
+    "key": "status_waiting.Description",
+    "en": "This delivery is waiting for loading dock {Index} to be empty.",
+    "tr": "Bu teslimat {Index} numaralı yükleme rampasının boşalmasını bekliyor.",
+    "tags": [
+      "{Index}"
+    ]
+  },
+  {
+    "id": "18681525428224",
+    "key": "status_arrived.Name",
+    "en": "Arrived",
+    "tr": "Ulaştı"
+  },
+  {
+    "id": "18720536649728",
+    "key": "status_arrived.Description",
+    "en": "This delivery has arrived and is ready to be unloaded.",
+    "tr": "Bu teslimat ulaştı ve boşaltılmaya hazır."
+  },
+  {
+    "id": "19110527229952",
+    "key": "status_completed.Name",
+    "en": "Completed",
+    "tr": "Tamamlandı"
+  },
+  {
+    "id": "19177745145856",
+    "key": "status_completed.Description",
+    "en": "This delivery has been completed.",
+    "tr": "Bu teslimat tamamlandı."
+  },
+  {
+    "id": "19981793222656",
+    "key": "loading_dock_index",
+    "en": "Loading dock {Index}",
+    "tr": "Yükleme Rampası {Index}",
+    "tags": [
+      "{Index}"
+    ]
+  },
+  {
+    "id": "5772163998015488",
+    "key": "delivery_arrived",
+    "en": "Delivery Arrived",
+    "tr": "Teslimat Ulaştı"
+  },
+  {
+    "id": "5853997972840448",
+    "key": "choose_destination",
+    "en": "Choose Destination",
+    "tr": "Hedef Seç"
+  },
+  {
+    "id": "5854151022993408",
+    "key": "choose_loading_dock",
+    "en": "Choose Loading Dock",
+    "tr": "Yükleme Rampası Seç"
+  },
+  {
+    "id": "5854419819159552",
+    "key": "delivery_fee",
+    "en": "Delivery Fee",
+    "tr": "Teslimat Ücreti"
+  },
+  {
+    "id": "5854492808437760",
+    "key": "delivery_time",
+    "en": "Delivery Time",
+    "tr": "Teslimat Süresi"
+  },
+  {
+    "id": "5854610655797248",
+    "key": "item_price",
+    "en": "Items",
+    "tr": "Ürünler"
+  },
+  {
+    "id": "5854629999927296",
+    "key": "order_total",
+    "en": "Total Price",
+    "tr": "Toplam Fiyat"
+  }
+]

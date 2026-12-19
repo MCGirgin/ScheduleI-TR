@@ -1,0 +1,109 @@
+[
+  {
+    "id": "236415119360",
+    "key": "Dealer/inventory_depleted/0",
+    "en": "Hi boss, just letting you know I'm out of product.",
+    "tr": "Merhaba patron, sadece ürünümün bittiğini haber vereyim."
+  },
+  {
+    "id": "236431896576",
+    "key": "Dealer/fully_defended_against_robbery/0",
+    "en": "Hey boss, the Benzies tried to jump me but I backed those chumps down - they didn't get a thing from me.",
+    "tr": "Hey patron, Benzies üzerime çullandı ama o şerefsizleri geri püskürttüm - benden bir şey alamadılar."
+  },
+  {
+    "id": "236431896577",
+    "key": "Dealer/partially_defended_against_robbery/0",
+    "en": "Boss, some Benzies tried to jump me - I put up a fight but they got some stuff. Sorry.",
+    "tr": "Patron, birkaç Benzies üzerime çullandı - direndim ama bazı şeyleri aldılar. Kusura bakma."
+  },
+  {
+    "id": "236431896578",
+    "key": "Dealer/failed_to_defend_against_robbery/0",
+    "en": "Hey, the Benzies just robbed me - they came outta nowhere and I wasn't able to defend myself. They got everything, sorry boss...",
+    "tr": "Hey, Benzies beni az önce soydu - birden ortaya çıktılar ve kendimi savunamadım. Her şeyi aldılar, kusura bakma patron..."
+  },
+  {
+    "id": "236431896579",
+    "key": "Dealer/notify_player_of_rival_dealer/0",
+    "en": "Hey boss, I heard there's a Benzies deal happening in {RegionName}, {LocationDescription}. Might be worth checking out.",
+    "tr": "Hey patron, {RegionName}, {LocationDescription} civarında bir Benzies anlaşması olduğunu duydum. Bakmaya değer olabilir.",
+    "tags": [
+      "{RegionName}",
+      "{LocationDescription}"
+    ]
+  },
+  {
+    "id": "236431896580",
+    "key": "Dealer/thanks_boss/0",
+    "en": "Thanks, boss.",
+    "tr": "Sağ ol, patron."
+  },
+  {
+    "id": "295613526016",
+    "key": "Dealer/inventory_depleted/1",
+    "en": "Hey boss, I've run out of product.",
+    "tr": "Hey patron, ürünüm kalmadı."
+  },
+  {
+    "id": "347891331072",
+    "key": "Dealer/fully_defended_against_robbery/1",
+    "en": "Some Benzies punks tried to rob me but I managed to fight them off - no product or cash lost, boss.",
+    "tr": "Birkaç Benzies serserisi beni soymaya çalıştı ama onları püskürtmeyi başardım - ne ürün ne nakit kaybı var, patron."
+  },
+  {
+    "id": "395446349824",
+    "key": "Dealer/fully_defended_against_robbery/2",
+    "en": "Hey, I just defended myself against some Benzies goons. No product or cash lost.",
+    "tr": "Hey, az önce birkaç Benzies uşağına karşı kendimi savundum. Ürün ya da nakit kaybı yok."
+  },
+  {
+    "id": "479982546944",
+    "key": "Dealer/partially_defended_against_robbery/1",
+    "en": "The damn Benzies just sent some guys after me - I backed them off but they managed to swipe some stuff. Sorry, boss.",
+    "tr": "Kahrolası Benzies üzerime adam saldı - başlarını savuşturdum ama bazı şeyleri araklamayı başardılar. Kusura bakma, patron."
+  },
+  {
+    "id": "549058539520",
+    "key": "Dealer/partially_defended_against_robbery/2",
+    "en": "Those bitchass Benzies just tried to rob me - I fought them off but lost some stuff, sorry boss.",
+    "tr": "O şerefsiz Benzies beni soymaya çalıştı - direndim ama bazı şeyleri kaybettim, kusura bakma patron."
+  },
+  {
+    "id": "629710811136",
+    "key": "Dealer/failed_to_defend_against_robbery/1",
+    "en": "Sorry boss, some Benzies goons just jumped me. I tried my best but they managed to take everything...",
+    "tr": "Kusura bakma patron, birkaç Benzies uşağı üzerime çullandı. Elimden geleni yaptım ama her şeyi almayı başardılar..."
+  },
+  {
+    "id": "669460230144",
+    "key": "Dealer/failed_to_defend_against_robbery/2",
+    "en": "The Benzies just sent some guys after me - I was outnumbered pretty badly and didn't have any weapons. They got everything, sorry boss...",
+    "tr": "Benzies üzerime adam saldı - sayıca fena azınlıktaydım ve hiç silahım yoktu. Her şeyi aldılar, kusura bakma patron..."
+  },
+  {
+    "id": "1070297280512",
+    "key": "Dealer/notify_player_of_rival_dealer/1",
+    "en": "Heads up boss, the Benzies are doing a deal in {RegionName}, {LocationDescription}.",
+    "tr": "Dikkat et patron, Benzies {RegionName}, {LocationDescription} civarında anlaşma yapıyor.",
+    "tags": [
+      "{RegionName}",
+      "{LocationDescription}"
+    ]
+  },
+  {
+    "id": "18034826341806080",
+    "key": "Dealer/greeting/0",
+    "en": "Hi boss, what do you need?",
+    "tr": "Merhaba patron, ne lazım?"
+  },
+  {
+    "id": "18037907158757376",
+    "key": "Dealer/cash_ready_to_collect/0",
+    "en": "Hey boss, just letting you know I've got {Amount} ready for you to collect.",
+    "tr": "Hey patron, toplaman için {Amount} hazır olduğunu haber vereyim.",
+    "tags": [
+      "{Amount}"
+    ]
+  }
+]

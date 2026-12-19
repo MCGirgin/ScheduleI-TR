@@ -1,0 +1,128 @@
+[
+  {
+    "id": "31263322112",
+    "key": "atm",
+    "en": "ATM",
+    "tr": "ATM"
+  },
+  {
+    "id": "45574287360",
+    "key": "greeting_player",
+    "en": "Hello, {Name}",
+    "tr": "Merhaba, {Name}",
+    "tags": [
+      "{Name}"
+    ]
+  },
+  {
+    "id": "1309557157888",
+    "key": "weekly_deposit_limit",
+    "en": "Weekly Deposit Limit",
+    "tr": "Haftalık Yatırma Limiti"
+  },
+  {
+    "id": "1350673920000",
+    "key": "online_balance",
+    "en": "Online Balance",
+    "tr": "Çevrimiçi Bakiye"
+  },
+  {
+    "id": "2359471140864",
+    "key": "action_question",
+    "en": "What would you like to do?",
+    "tr": "Ne yapmak istersin?"
+  },
+  {
+    "id": "2405012893696",
+    "key": "button_deposit",
+    "en": "Deposit",
+    "tr": "Para Yatır"
+  },
+  {
+    "id": "2482162921472",
+    "key": "button_withdraw",
+    "en": "Withdraw",
+    "tr": "Para Çek"
+  },
+  {
+    "id": "4144235573248",
+    "key": "select_deposit_amount",
+    "en": "Select amount to deposit",
+    "tr": "Yatırılacak tutarı seç"
+  },
+  {
+    "id": "4168449290240",
+    "key": "select_withdraw_amount",
+    "en": "Select amount to withdraw",
+    "tr": "Çekilecek tutarı seç"
+  },
+  {
+    "id": "4349257347072",
+    "key": "button_select_maximum",
+    "en": "Max ({Amount})",
+    "tr": "Maks ({Amount})",
+    "tags": [
+      "{Amount}"
+    ]
+  },
+  {
+    "id": "4585434411008",
+    "key": "transaction_processing",
+    "en": "Processing...",
+    "tr": "İşleniyor..."
+  },
+  {
+    "id": "4757941940224",
+    "key": "transaction_success",
+    "en": "Success!",
+    "tr": "Başarılı!"
+  },
+  {
+    "id": "4888246382592",
+    "key": "button_return_to_menu",
+    "en": "Return to menu",
+    "tr": "Menüye dön"
+  },
+  {
+    "id": "5196544503808",
+    "key": "deposit_success",
+    "en": "You have deposited {Amount}",
+    "tr": "{Amount} yatırdın",
+    "tags": [
+      "{Amount}"
+    ]
+  },
+  {
+    "id": "5208951255040",
+    "key": "withdraw_success",
+    "en": "You have withdrawn {Amount}",
+    "tr": "{Amount} çektin",
+    "tags": [
+      "{Amount}"
+    ]
+  },
+  {
+    "id": "4687326638080",
+    "key": "please_wait",
+    "en": "Please wait while we process the transaction",
+    "tr": "İşlem gerçekleştirilirken lütfen bekle"
+  },
+  {
+    "id": "7435375898624",
+    "key": "deposit_amount",
+    "en": "Deposit {Amount}",
+    "tr": "{Amount} Yatır",
+    "tags": [
+      "{Amount}"
+    ]
+  },
+  {
+    "id": "7465407115264",
+    "key": "withdraw_amount",
+    "en": "Withdraw {Amount}",
+    "tr": "{Amount} Çek",
+    "tags": [
+      "{Amount}"
+    ]
+  }
+]

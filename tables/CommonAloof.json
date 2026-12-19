@@ -1,0 +1,569 @@
+[
+  {
+    "id": "205836470218752",
+    "key": "Greeting/generic_greeting/0",
+    "en": "Huh?",
+    "tr": "Ne?"
+  },
+  {
+    "id": "205836507967488",
+    "key": "Greeting/morning_greeting/0",
+    "en": "Morning",
+    "tr": "Günaydın"
+  },
+  {
+    "id": "205836507967489",
+    "key": "Greeting/afternoon_greeting/0",
+    "en": "Afternoon",
+    "tr": "İyi günler"
+  },
+  {
+    "id": "205836507967490",
+    "key": "Greeting/night_greeting/0",
+    "en": "Evening",
+    "tr": "İyi akşamlar"
+  },
+  {
+    "id": "205836507967491",
+    "key": "Greeting/rainy_greeting/0",
+    "en": "This damn rain...",
+    "tr": "Bu lanet yağmur..."
+  },
+  {
+    "id": "205836507967492",
+    "key": "Reaction/hit_by_car/0",
+    "en": "Learn to drive!",
+    "tr": "Araba sürmeyi öğren!"
+  },
+  {
+    "id": "205836507967493",
+    "key": "Reaction/hurt/0",
+    "en": "Ouch!",
+    "tr": "Ah!"
+  },
+  {
+    "id": "205836507967494",
+    "key": "Reaction/noticed_pickpocket/0",
+    "en": "Hands off!",
+    "tr": "Çek o ellerini!"
+  },
+  {
+    "id": "205836507967495",
+    "key": "Responses/agree/0",
+    "en": "Yep",
+    "tr": "Evet"
+  },
+  {
+    "id": "205836507967496",
+    "key": "Responses/decline/0",
+    "en": "No",
+    "tr": "Hayır"
+  },
+  {
+    "id": "205836507967497",
+    "key": "Responses/gratitude/0",
+    "en": "Thanks",
+    "tr": "Sağ ol"
+  },
+  {
+    "id": "205836507967498",
+    "key": "Responses/annoyed/0",
+    "en": "The hell?",
+    "tr": "Ne oluyor lan?"
+  },
+  {
+    "id": "205836507967499",
+    "key": "Responses/disappointed/0",
+    "en": "Damn it",
+    "tr": "Kahretsin"
+  },
+  {
+    "id": "205836507967500",
+    "key": "Responses/negative_exclamation/0",
+    "en": "What?!",
+    "tr": "Ne?!"
+  },
+  {
+    "id": "205836507967501",
+    "key": "Customer/deal_request/0",
+    "en": "Hey, I need {Item}. I'll pay {Price}. Deal?",
+    "tr": "Hey, {Item} lazım bana. {Price} öderim. Anlaştık mı?",
+    "tags": [
+      "{Item}",
+      "{Price}"
+    ]
+  },
+  {
+    "id": "210178233364480",
+    "key": "Customer/deal_counteroffer_accepted/1",
+    "en": "Ok fine. What time?",
+    "tr": "Tamam tamam. Saat kaçta?"
+  },
+  {
+    "id": "205836507967503",
+    "key": "Customer/deal_counteroffer_accepted/0",
+    "en": "Hmm ok. What time?",
+    "tr": "Hı hı, tamam. Saat kaçta?"
+  },
+  {
+    "id": "205836528939008",
+    "key": "Customer/deal_request_expired/0",
+    "en": "Actually, nevermind",
+    "tr": "Aslında, boş ver"
+  },
+  {
+    "id": "205836528939009",
+    "key": "Customer/deal_confirm/0",
+    "en": "Ok, I'll meet you {LocationDescription} between {StartTime} and {EndTime}.",
+    "tr": "Tamam, {StartTime} ile {EndTime} arasında {LocationDescription} buluşuruz.",
+    "tags": [
+      "{LocationDescription}",
+      "{StartTime}",
+      "{EndTime}"
+    ]
+  },
+  {
+    "id": "205836528939010",
+    "key": "Customer/sample_rejected_call_police/0",
+    "en": "What?! I'm calling the cops",
+    "tr": "Ne?! Polisi arıyorum"
+  },
+  {
+    "id": "205836528939011",
+    "key": "Customer/sample_success/0",
+    "en": "Mmm not bad... I'll message you",
+    "tr": "Hı, fena değil... Mesaj atarım"
+  },
+  {
+    "id": "205836528939012",
+    "key": "Customer/sample_unsuccessful/0",
+    "en": "Ew, no.",
+    "tr": "Öö, hayır."
+  },
+  {
+    "id": "205836528939013",
+    "key": "Customer/awaiting_deal/0",
+    "en": "Alright, come on",
+    "tr": "Hadi artık, gel"
+  },
+  {
+    "id": "205836528939014",
+    "key": "Customer/awaiting_deal_impatient/0",
+    "en": "About time...",
+    "tr": "Nihayet..."
+  },
+  {
+    "id": "205836528939015",
+    "key": "Customer/deal_completed/0",
+    "en": "Thanks",
+    "tr": "Sağ ol"
+  },
+  {
+    "id": "205836528939016",
+    "key": "Customer/deal_rejected/0",
+    "en": "This isn't what I asked for! The deal is off.",
+    "tr": "İstediğim şey bu değil! Anlaşma yattı."
+  },
+  {
+    "id": "205836528939017",
+    "key": "Customer/post_deal_recommend_dealer/0",
+    "en": "Thanks. My friend {Name} is a dealer and can help you move your product. You should go speak to them.",
+    "tr": "Sağ ol. Arkadaşım {Name} satıcı, ürününü satmana yardım edebilir. Gidip onunla konuşmalısın.",
+    "tags": [
+      "{Name}"
+    ]
+  },
+  {
+    "id": "205836528939018",
+    "key": "Customer/post_deal_recommend_supplier/0",
+    "en": "Thanks. My friend {Name} can hook you up with {DrugType} supplies. I'll let them know about you.",
+    "tr": "Sağ ol. Arkadaşım {Name} seni {DrugType} tedarikiyle tanıştırabilir. Ondan bahsederim.",
+    "tags": [
+      "{Name}",
+      "{DrugType}"
+    ]
+  },
+  {
+    "id": "205836528939019",
+    "key": "Customer/request_product_initial/0",
+    "en": "Hey! I really need some of your stuff right now... you got anything?",
+    "tr": "Hey! Şu an ürünlerinden gerçekten ihtiyacım var... var mı bir şey?"
+  },
+  {
+    "id": "205836528939020",
+    "key": "Customer/request_product_followup/0",
+    "en": "Ready yet??",
+    "tr": "Hazır mı artık??"
+  },
+  {
+    "id": "207123672756224",
+    "key": "Greeting/generic_greeting/1",
+    "en": "What?",
+    "tr": "Ne?"
+  },
+  {
+    "id": "207136129839104",
+    "key": "Greeting/generic_greeting/2",
+    "en": "Yeah?",
+    "tr": "Evet?"
+  },
+  {
+    "id": "207197882576896",
+    "key": "Greeting/generic_greeting/3",
+    "en": "Hi",
+    "tr": "Merhaba"
+  },
+  {
+    "id": "207396407373824",
+    "key": "Greeting/rainy_greeting/1",
+    "en": "Gotta get out of this rain...",
+    "tr": "Bu yağmurdan kurtulmam lazım..."
+  },
+  {
+    "id": "207414996529152",
+    "key": "Greeting/rainy_greeting/2",
+    "en": "Don't like this rain",
+    "tr": "Bu yağmuru sevmiyorum"
+  },
+  {
+    "id": "207485234343936",
+    "key": "Reaction/hit_by_car/1",
+    "en": "What's wrong with you?!",
+    "tr": "Sende ne sorun var?!"
+  },
+  {
+    "id": "207533292679168",
+    "key": "Reaction/hit_by_car/2",
+    "en": "Watch it!",
+    "tr": "Dikkat etsene!"
+  },
+  {
+    "id": "207626116820992",
+    "key": "Reaction/hurt/1",
+    "en": "Ow!",
+    "tr": "Ah!"
+  },
+  {
+    "id": "207759839621120",
+    "key": "Reaction/hurt/2",
+    "en": "Oof!",
+    "tr": "Uf!"
+  },
+  {
+    "id": "207677438324736",
+    "key": "Reaction/hit_by_car/3",
+    "en": "Are you blind?!",
+    "tr": "Kör müsün?!"
+  },
+  {
+    "id": "207803418439680",
+    "key": "Reaction/noticed_pickpocket/1",
+    "en": "Piss off!",
+    "tr": "Defol!"
+  },
+  {
+    "id": "207823832117248",
+    "key": "Reaction/noticed_pickpocket/2",
+    "en": "Enough!",
+    "tr": "Yeter!"
+  },
+  {
+    "id": "207866404302848",
+    "key": "Responses/agree/1",
+    "en": "Okay",
+    "tr": "Tamam"
+  },
+  {
+    "id": "207879045935104",
+    "key": "Responses/agree/2",
+    "en": "Fine",
+    "tr": "Peki"
+  },
+  {
+    "id": "207898192932864",
+    "key": "Responses/agree/3",
+    "en": "Alright",
+    "tr": "Olur"
+  },
+  {
+    "id": "207963213033472",
+    "key": "Responses/decline/1",
+    "en": "Nope",
+    "tr": "Yok"
+  },
+  {
+    "id": "207975879831552",
+    "key": "Responses/decline/2",
+    "en": "No way",
+    "tr": "Olmaz"
+  },
+  {
+    "id": "208009295851520",
+    "key": "Responses/decline/3",
+    "en": "I don't think so",
+    "tr": "Sanmıyorum"
+  },
+  {
+    "id": "208046260252672",
+    "key": "Responses/gratitude/1",
+    "en": "Appreciate it",
+    "tr": "Eyvallah"
+  },
+  {
+    "id": "208116267380736",
+    "key": "Responses/gratitude/2",
+    "en": "Cheers",
+    "tr": "Sağ ol"
+  },
+  {
+    "id": "208254842990592",
+    "key": "Responses/annoyed/1",
+    "en": "Damn it",
+    "tr": "Kahretsin"
+  },
+  {
+    "id": "208269900541952",
+    "key": "Responses/annoyed/2",
+    "en": "Shit",
+    "tr": "Bok"
+  },
+  {
+    "id": "208293191512064",
+    "key": "Responses/annoyed/3",
+    "en": "Goddamn it",
+    "tr": "Allah kahretsin"
+  },
+  {
+    "id": "208549408960512",
+    "key": "Responses/disappointed/1",
+    "en": "Shit...",
+    "tr": "Bok..."
+  },
+  {
+    "id": "208586679545856",
+    "key": "Responses/disappointed/2",
+    "en": "Come on...",
+    "tr": "Hadi ama..."
+  },
+  {
+    "id": "208658947403776",
+    "key": "Responses/negative_exclamation/1",
+    "en": "What the hell?!",
+    "tr": "Ne halt ediyorsun?!"
+  },
+  {
+    "id": "208675993055232",
+    "key": "Responses/negative_exclamation/2",
+    "en": "Oh shit!",
+    "tr": "Hassiktir!"
+  },
+  {
+    "id": "208739578703872",
+    "key": "Responses/negative_exclamation/3",
+    "en": "Holy hell!",
+    "tr": "Vay anasını!"
+  },
+  {
+    "id": "208875440599040",
+    "key": "Responses/disappointed/3",
+    "en": "Fine",
+    "tr": "Peki"
+  },
+  {
+    "id": "209083083812864",
+    "key": "Customer/deal_request/1",
+    "en": "If you got {Item} I'll pay {Price} for it. Deal?",
+    "tr": "{Item} varsa {Price} öderim. Anlaştık mı?",
+    "tags": [
+      "{Item}",
+      "{Price}"
+    ]
+  },
+  {
+    "id": "209352999858176",
+    "key": "Customer/deal_confirm/1",
+    "en": "Good. I'll meet you {LocationDescription} between {StartTime} and {EndTime}.",
+    "tr": "Güzel. {StartTime} ile {EndTime} arasında {LocationDescription} buluşuruz.",
+    "tags": [
+      "{LocationDescription}",
+      "{StartTime}",
+      "{EndTime}"
+    ]
+  },
+  {
+    "id": "209554926235648",
+    "key": "Customer/deal_request/2",
+    "en": "Can I get {Item}? I'll pay {Price}",
+    "tr": "{Item} verebilir misin? {Price} öderim",
+    "tags": [
+      "{Item}",
+      "{Price}"
+    ]
+  },
+  {
+    "id": "209671901179904",
+    "key": "Customer/deal_request/3",
+    "en": "You got {Item}? I'll pay {Price} for it",
+    "tr": "{Item} var mı? {Price} öderim",
+    "tags": [
+      "{Item}",
+      "{Price}"
+    ]
+  },
+  {
+    "id": "209915279863808",
+    "key": "Customer/deal_counteroffer_reject/1",
+    "en": "No thanks. I'll just look elsewhere",
+    "tr": "Sağ ol, gerek yok. Başka yere bakarım"
+  },
+  {
+    "id": "210188480049152",
+    "key": "Customer/deal_counteroffer_accepted/2",
+    "en": "I guess that's fine. When?",
+    "tr": "Sanırım olur. Saat kaçta?"
+  },
+  {
+    "id": "209953045377024",
+    "key": "Customer/deal_counteroffer_reject/3",
+    "en": "You crazy? No thanks",
+    "tr": "Kafayı mı yedin? Sağ ol."
+  },
+  {
+    "id": "209971919745024",
+    "key": "Customer/deal_counteroffer_reject/4",
+    "en": "Not gonna happen. I'll get it somewhere else",
+    "tr": "Olmaz. Başka yerden alırım"
+  },
+  {
+    "id": "209994103418880",
+    "key": "Customer/deal_counteroffer_reject/5",
+    "en": "No way",
+    "tr": "Olmaz"
+  },
+  {
+    "id": "210211418697728",
+    "key": "Customer/deal_counteroffer_accepted/3",
+    "en": "Ok. What time you wanna meet?",
+    "tr": "Tamam. Ne zaman buluşalım?"
+  },
+  {
+    "id": "210497654779904",
+    "key": "Customer/deal_request_expired/1",
+    "en": "Hello?? Nevermind then",
+    "tr": "Alo?? Boş ver o zaman"
+  },
+  {
+    "id": "210514868203520",
+    "key": "Customer/deal_request_expired/2",
+    "en": "nvm",
+    "tr": "boş ver"
+  },
+  {
+    "id": "210802752647168",
+    "key": "Customer/sample_rejected_call_police/1",
+    "en": "Get away from me!",
+    "tr": "Uzak dur benden!"
+  },
+  {
+    "id": "210814521864192",
+    "key": "Customer/sample_rejected_call_police/2",
+    "en": "Are you insane?!",
+    "tr": "Sen deli misin?!"
+  },
+  {
+    "id": "210825628381184",
+    "key": "Customer/sample_rejected_call_police/3",
+    "en": "No way! I'm calling the cops",
+    "tr": "Olmaz! Polisi arıyorum"
+  },
+  {
+    "id": "210902258315264",
+    "key": "Customer/sample_success/1",
+    "en": "Pretty good. I'll message you soon",
+    "tr": "Bayağı iyi. Yakında mesaj atarım"
+  },
+  {
+    "id": "210940011245568",
+    "key": "Customer/sample_success/2",
+    "en": "Good enough I guess. You'll hear from me",
+    "tr": "Yeterince iyi herhalde. Haber veririm"
+  },
+  {
+    "id": "211013608697856",
+    "key": "Customer/sample_unsuccessful/1",
+    "en": "Not what I like",
+    "tr": "Sevdiğim şey değil"
+  },
+  {
+    "id": "211037654642688",
+    "key": "Customer/sample_unsuccessful/2",
+    "en": "That's crap",
+    "tr": "Bu bok gibi"
+  },
+  {
+    "id": "211068403085312",
+    "key": "Customer/sample_unsuccessful/3",
+    "en": "Are you joking?",
+    "tr": "Dalga mı geçiyorsun?"
+  },
+  {
+    "id": "211154977714176",
+    "key": "Customer/awaiting_deal/1",
+    "en": "You got the stuff?",
+    "tr": "Mal sende mi?"
+  },
+  {
+    "id": "211166402998272",
+    "key": "Customer/awaiting_deal/2",
+    "en": "Ready?",
+    "tr": "Hazır mısın?"
+  },
+  {
+    "id": "211181066285056",
+    "key": "Customer/awaiting_deal/3",
+    "en": "Let's get this over with",
+    "tr": "Bitsin artık şu iş"
+  },
+  {
+    "id": "211267796103168",
+    "key": "Customer/awaiting_deal_impatient/1",
+    "en": "You finally ready?",
+    "tr": "Sonunda hazır mısın?"
+  },
+  {
+    "id": "211293440077824",
+    "key": "Customer/awaiting_deal_impatient/2",
+    "en": "Finally...",
+    "tr": "Sonunda..."
+  },
+  {
+    "id": "211551423328256",
+    "key": "Customer/deal_rejected/1",
+    "en": "This isn't right. The deal is off.",
+    "tr": "Bu doğru değil. Anlaşma yattı."
+  },
+  {
+    "id": "211603579498496",
+    "key": "Customer/deal_rejected/2",
+    "en": "What is this? The deal is off!",
+    "tr": "Bu ne? Anlaşma yattı!"
+  },
+  {
+    "id": "213159645310976",
+    "key": "Customer/request_product_followup/1",
+    "en": "Please tell me you're ready...",
+    "tr": "Lütfen hazır olduğunu söyle..."
+  },
+  {
+    "id": "212783877615616",
+    "key": "Customer/request_product_initial/2",
+    "en": "I haven't had my fix in too long, you got anything I can buy??",
+    "tr": "Çok uzun süredir bağımlılığımı gidermedim, satın alabileceğim bir şey var mı??"
+  },
+  {
+    "id": "213173301964800",
+    "key": "Customer/request_product_followup/2",
+    "en": "Come on, I really need something",
+    "tr": "Hadi ama, gerçekten bir şeye ihtiyacım var"
+  }
+]

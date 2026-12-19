@@ -1,0 +1,46 @@
+[
+  {
+    "id": "3467395072",
+    "key": "0",
+    "en": "You've now got the connections you need to start manufacturing something a bit harder - methamphetamine. Nasty, messy drug, but hella profitable for you.",
+    "tr": "Artık daha sert bir şey üretmeye başlamak için gereken bağlantıların var - metamfetamin. Pis, dağınık bir uyuşturucu ama senin için acayip kârlı."
+  },
+  {
+    "id": "3492560896",
+    "key": "1",
+    "en": "Unlike weed, meth doesn't grow on trees, so you're gonna have to get yourself some specialized equipment before you can start cooking.",
+    "tr": "Ot gibi değil, met ağaçta yetişmez, o yüzden pişirmeye başlamadan önce kendine özel ekipman alman gerekecek."
+  },
+  {
+    "id": "3492560897",
+    "key": "2",
+    "en": "Your one-off purchases will be a <h1>chemistry station</h> and a <h1>lab oven</h>. Both can be purchased from Oscar at the warehouse.",
+    "tr": "Tek seferlik alımların bir <h1>kimya istasyonu</h> ve bir <h1>laboratuvar fırını</h> olacak. İkisi de depodaki Oscar'dan alınabilir.",
+    "tags": [
+      "<h1>",
+      "</h>",
+      "<h1>",
+      "</h>"
+    ]
+  },
+  {
+    "id": "3492560898",
+    "key": "3",
+    "en": "For each batch, you'll need <h1>acid, phosphorus</h> and <h1>pseudo.</h> The first two are easy enough to come by and can be purchased from Oscar, but you'll need to talk to <h1>Shirley</h> for the pseudo.",
+    "tr": "Her parti için <h1>asit, fosfor</h> ve <h1>pseudo</h> lazım olacak. İlk ikisini bulmak kolay, Oscar'dan alınabilir ama pseudo için <h1>Shirley</h> ile konuşman gerekecek.",
+    "tags": [
+      "<h1>",
+      "</h>",
+      "<h1>",
+      "</h>",
+      "<h1>",
+      "</h>"
+    ]
+  },
+  {
+    "id": "3492560899",
+    "key": "4",
+    "en": "Once you've got all those supplies, you'll be ready to start cookin' up a batch.",
+    "tr": "Tüm bu malzemeleri aldığında bir parti pişirmeye hazır olacaksın."
+  }
+]

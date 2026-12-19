@@ -1,0 +1,92 @@
+[
+  {
+    "id": "27022843904",
+    "key": "pot",
+    "en": "Pot",
+    "tr": "Saksı"
+  },
+  {
+    "id": "41983926272",
+    "key": "packagingstation",
+    "en": "Packaging Station",
+    "tr": "Paketleme İstasyonu"
+  },
+  {
+    "id": "124452331520",
+    "key": "laboven",
+    "en": "Lab Oven",
+    "tr": "Laboratuvar Fırını"
+  },
+  {
+    "id": "183118061568",
+    "key": "botanist",
+    "en": "Botanist",
+    "tr": "Botanikçi"
+  },
+  {
+    "id": "218610262016",
+    "key": "chemistrystation",
+    "en": "Chemistry Station",
+    "tr": "Kimya İstasyonu"
+  },
+  {
+    "id": "286771896320",
+    "key": "chemist",
+    "en": "Chemist",
+    "tr": "Kimyager"
+  },
+  {
+    "id": "327171432448",
+    "key": "cauldron",
+    "en": "Cauldron",
+    "tr": "Kazan"
+  },
+  {
+    "id": "361279512576",
+    "key": "cleaner",
+    "en": "Cleaner",
+    "tr": "Temizlikçi"
+  },
+  {
+    "id": "390815801344",
+    "key": "brickpress",
+    "en": "Brick Press",
+    "tr": "Tuğla Presi"
+  },
+  {
+    "id": "428648423424",
+    "key": "mixingstation",
+    "en": "Mixing Station",
+    "tr": "Karıştırma İstasyonu"
+  },
+  {
+    "id": "463494701056",
+    "key": "dryingrack",
+    "en": "Drying Rack",
+    "tr": "Kurutma Rafı"
+  },
+  {
+    "id": "497233682432",
+    "key": "spawnstation",
+    "en": "Mushroom Spawn Station",
+    "tr": "Mantar Miselyum İstasyonu"
+  },
+  {
+    "id": "552497831936",
+    "key": "mushroombed",
+    "en": "Mushroom Bed",
+    "tr": "Mantar Yatağı"
+  },
+  {
+    "id": "582688432128",
+    "key": "storage",
+    "en": "Storage",
+    "tr": "Depolama"
+  },
+  {
+    "id": "4754248683216896",
+    "key": "handler",
+    "en": "Handler",
+    "tr": "Taşıyıcı"
+  }
+]

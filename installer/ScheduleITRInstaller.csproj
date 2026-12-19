@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>ScheduleI_TR_Kurulum</AssemblyName>
+    <RootNamespace>ScheduleITRInstaller</RootNamespace>
+    <Version>0.4.8.10</Version>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="payload\ScheduleITR.dll" LogicalName="ScheduleITR.dll" />
+    <EmbeddedResource Include="payload\tr_strings.json" LogicalName="tr_strings.json" />
+    <EmbeddedResource Include="payload\MelonLoader.x64.zip" LogicalName="MelonLoader.x64.zip" />
+    <EmbeddedResource Include="payload\dotnet-runtime-win-x64.exe" LogicalName="dotnet-runtime-win-x64.exe" />
+  </ItemGroup>
+</Project>

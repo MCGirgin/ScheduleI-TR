@@ -1,0 +1,72 @@
+[
+  {
+    "id": "3778048000",
+    "key": "62eba995-844b-444a-b740-75de8dd4c4e5",
+    "en": "What sort of employee are you looking for?",
+    "tr": "Ne tür bir çalışan arıyorsun?"
+  },
+  {
+    "id": "3811602432",
+    "key": "62eba995-844b-444a-b740-75de8dd4c4e5/cc771db7-17c7-4ee1-bedc-8402a074652b",
+    "en": "Cleaner",
+    "tr": "Temizlikçi"
+  },
+  {
+    "id": "3811602433",
+    "key": "62eba995-844b-444a-b740-75de8dd4c4e5/b63b331b-15ba-4e2e-a1fd-eb0878ee47ac",
+    "en": "Botanist",
+    "tr": "Botanikçi"
+  },
+  {
+    "id": "3811602434",
+    "key": "62eba995-844b-444a-b740-75de8dd4c4e5/924e88be-1e34-4c6e-ab57-d6429692c222",
+    "en": "Handler",
+    "tr": "Taşıyıcı"
+  },
+  {
+    "id": "3811602435",
+    "key": "62eba995-844b-444a-b740-75de8dd4c4e5/6194aa23-82b1-48dc-8ee3-d27f0a81b8b7",
+    "en": "Chemist",
+    "tr": "Kimyager"
+  },
+  {
+    "id": "3811602436",
+    "key": "ec6039b4-cf22-46bc-b078-d97dca4202b2",
+    "en": "Got it. Where do you want them?",
+    "tr": "Anladım. Onları nereye istiyorsun?"
+  },
+  {
+    "id": "3811602437",
+    "key": "52f71dd8-ff10-4aa3-913f-47c539acc9a8",
+    "en": "That'll be a {SignFee} signing fee, and the employee's daily wage will be {DailyWage}.",
+    "tr": "{SignFee} kayıt ücreti olacak, çalışanın günlük ücreti de {DailyWage}.",
+    "tags": [
+      "{SignFee}",
+      "{DailyWage}"
+    ]
+  },
+  {
+    "id": "3811602438",
+    "key": "52f71dd8-ff10-4aa3-913f-47c539acc9a8/3321a527-4d93-4ff2-b353-cb9c564bb3c0",
+    "en": "Deal",
+    "tr": "Anlaştık"
+  },
+  {
+    "id": "3811602439",
+    "key": "52f71dd8-ff10-4aa3-913f-47c539acc9a8/40720aab-a49e-49d1-8e13-0ff0fd53967a",
+    "en": "Nevermind",
+    "tr": "Boş ver"
+  },
+  {
+    "id": "3811602440",
+    "key": "326b957e-c2c4-4b36-82df-07f737730eb5",
+    "en": "Done. I'll send them over to your property now.",
+    "tr": "Tamam. Onları şimdi mülküne gönderiyorum."
+  },
+  {
+    "id": "3815796736",
+    "key": "0c3a763a-0619-47db-ae92-fdd19977078a",
+    "en": "Done. I'll send them over to your property now. I'm also giving you a clipboard, which you can use to manage your employees and equipment.",
+    "tr": "Tamam. Onları şimdi mülküne gönderiyorum. Ayrıca çalışanlarını ve ekipmanını yönetmek için kullanabileceğin bir pano veriyorum."
+  }
+]

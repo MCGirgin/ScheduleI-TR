@@ -1,0 +1,134 @@
+[
+  {
+    "id": "2973185859584",
+    "key": "favourite_effects",
+    "en": "Favourite Effects",
+    "tr": "Favori Etkiler"
+  },
+  {
+    "id": "3017288966144",
+    "key": "expected_quality",
+    "en": "Expected Quality",
+    "tr": "Beklenen Kalite"
+  },
+  {
+    "id": "3085198942208",
+    "key": "supplier_debt",
+    "en": "Debt",
+    "tr": "Borç"
+  },
+  {
+    "id": "3117386031104",
+    "key": "favourite_product",
+    "en": "Favourite Drug",
+    "tr": "Favori Uyuşturucu"
+  },
+  {
+    "id": "3157680709632",
+    "key": "customer_addiction",
+    "en": "Addiction",
+    "tr": "Bağımlılık"
+  },
+  {
+    "id": "3200282255360",
+    "key": "customer_relationship_status",
+    "en": "Relationship",
+    "tr": "İlişki"
+  },
+  {
+    "id": "3714399068160",
+    "key": "region_unavailable",
+    "en": "Region Unavailable",
+    "tr": "Bölge Kullanılamıyor"
+  },
+  {
+    "id": "4155249778688",
+    "key": "cartel_region_influence_title",
+    "en": "Cartel Influence in {Region}",
+    "tr": "{Region} Bölgesindeki Kartel Etkisi",
+    "tags": [
+      "{Region}"
+    ]
+  },
+  {
+    "id": "8034599297024",
+    "key": "app_name",
+    "en": "Contacts",
+    "tr": "Kişiler"
+  },
+  {
+    "id": "9534557904896",
+    "key": "unlock_next_region",
+    "en": "Unlock next region",
+    "tr": "Sonraki bölgeyi aç"
+  },
+  {
+    "id": "24770526568448",
+    "key": "region_unavailable_due_to_truce",
+    "en": "{Region} is unavailable while working with the cartel.",
+    "tr": "Kartelle çalışırken {Region} kullanılamaz.",
+    "tags": [
+      "{Region}"
+    ]
+  },
+  {
+    "id": "26507530461184",
+    "key": "unlock_region_influence_hint",
+    "en": "Reduce cartel influence in {Region} to unlock this region.",
+    "tr": "Bu bölgeyi açmak için {Region} bölgesindeki kartel etkisini azalt.",
+    "tags": [
+      "{Region}"
+    ]
+  },
+  {
+    "id": "28827068653568",
+    "key": "region_unlocked_at",
+    "en": "Unlocked at {Rank}",
+    "tr": "{Rank} rütbesinde açılır",
+    "tags": [
+      "{Rank}"
+    ]
+  },
+  {
+    "id": "35387295653888",
+    "key": "unlock_supplier_hint",
+    "en": "Unlock this supplier by reaching 'friendly' with one of their connections.",
+    "tr": "Bağlantılarından biriyle 'dost' seviyesine ulaşarak bu tedarikçiyi aç."
+  },
+  {
+    "id": "35487413690368",
+    "key": "unlock_dealer_hint",
+    "en": "Unlock this dealer by reaching 'friendly' with one of their connections.",
+    "tr": "Bağlantılarından biriyle 'dost' seviyesine ulaşarak bu satıcıyı aç."
+  },
+  {
+    "id": "35539284647936",
+    "key": "dealer_hire_hint",
+    "en": "This dealer can now be hired.",
+    "tr": "Bu satıcı artık işe alınabilir."
+  },
+  {
+    "id": "35823285166080",
+    "key": "unlock_customer_hint",
+    "en": "Unlock this customer by giving them a free sample.",
+    "tr": "Onlara ücretsiz numune vererek bu müşteriyi aç."
+  },
+  {
+    "id": "37408199401472",
+    "key": "most_purchased_product",
+    "en": "Most Purchased Product (Past Week)",
+    "tr": "En Çok Satın Alınan Ürün (Geçen Hafta)"
+  },
+  {
+    "id": "37487584993280",
+    "key": "weekly_spend",
+    "en": "Total Spend (Past Week)",
+    "tr": "Toplam Harcama (Geçen Hafta)"
+  },
+  {
+    "id": "37803063762944",
+    "key": "no_recent_purchases",
+    "en": "No recent purchases",
+    "tr": "Son zamanlarda satın alım yok"
+  }
+]

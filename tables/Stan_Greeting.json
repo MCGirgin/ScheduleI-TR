@@ -1,0 +1,44 @@
+[
+  {
+    "id": "3828379648",
+    "key": "a6b7e102-6f17-4bac-92ca-32c0b5cffedf",
+    "en": "Howdy buddy. If you’re looking for protection, you’ve come to the right place.",
+    "tr": "Selam dostum. Koruma arıyorsan doğru yere geldin."
+  },
+  {
+    "id": "3849351168",
+    "key": "a6b7e102-6f17-4bac-92ca-32c0b5cffedf/bde67d91-d643-42e4-90d9-24328a830415",
+    "en": "What do you sell?",
+    "tr": "Ne satıyorsun?"
+  },
+  {
+    "id": "3849351169",
+    "key": "a6b7e102-6f17-4bac-92ca-32c0b5cffedf/e42545c6-9a1b-446a-9b78-32206250dc59",
+    "en": "Thanks",
+    "tr": "Sağ ol"
+  },
+  {
+    "id": "3849351170",
+    "key": "5ab070c2-f16e-4673-8ca9-2852767b789c",
+    "en": "Melee weapons - blunt and sharp, and of course, firearms. Ammo too.",
+    "tr": "Yakın dövüş silahları - küt ve keskin, tabii ateşli silahlar da. Mermi de var."
+  },
+  {
+    "id": "3849351171",
+    "key": "5ab070c2-f16e-4673-8ca9-2852767b789c/ab07d064-ae57-4b68-a059-330881ee938e",
+    "en": "Are these weapons legal?",
+    "tr": "Bu silahlar yasal mı?"
+  },
+  {
+    "id": "3849351172",
+    "key": "5ab070c2-f16e-4673-8ca9-2852767b789c/808d739a-1418-4673-a87c-9f657d386571",
+    "en": "Thanks",
+    "tr": "Sağ ol"
+  },
+  {
+    "id": "3849351173",
+    "key": "7d0f65ec-0286-4955-9e88-621c826ed3db",
+    "en": "Yeahhhh, more or less... what’re you askin' for, anywho?",
+    "tr": "Eee, aşağı yukarı... sen aslında ne için soruyorsun?"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "799399731200",
+    "key": "north_overpass.Description",
+    "en": "under the north end of the overpass",
+    "tr": "üst geçidin kuzey ucunun altında"
+  },
+  {
+    "id": "176293928960",
+    "key": "under_west_bridge.Description",
+    "en": "under the west bridge",
+    "tr": "batı köprüsünün altında"
+  },
+  {
+    "id": "723092758528",
+    "key": "construction_site.Description",
+    "en": "in the west construction site",
+    "tr": "batıdaki inşaat alanında"
+  },
+  {
+    "id": "929603510272",
+    "key": "mayors_house.Description",
+    "en": "next to the mayor's house",
+    "tr": "belediye başkanının evinin yanında"
+  }
+]

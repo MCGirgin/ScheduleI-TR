@@ -1,0 +1,302 @@
+[
+  {
+    "id": "1283636322304",
+    "key": "start",
+    "en": "Start",
+    "tr": "Başlat"
+  },
+  {
+    "id": "1324497231872",
+    "key": "stop",
+    "en": "Stop",
+    "tr": "Durdur"
+  },
+  {
+    "id": "1345238065152",
+    "key": "cancel",
+    "en": "Cancel",
+    "tr": "İptal"
+  },
+  {
+    "id": "1372396183552",
+    "key": "back",
+    "en": "Back",
+    "tr": "Geri"
+  },
+  {
+    "id": "1399222951936",
+    "key": "next",
+    "en": "Next",
+    "tr": "İleri"
+  },
+  {
+    "id": "1417602392064",
+    "key": "close",
+    "en": "Close",
+    "tr": "Kapat"
+  },
+  {
+    "id": "1614206197760",
+    "key": "confirm",
+    "en": "Confirm",
+    "tr": "Onayla"
+  },
+  {
+    "id": "1651346759680",
+    "key": "restart",
+    "en": "Restart",
+    "tr": "Yeniden Başlat"
+  },
+  {
+    "id": "1669692645376",
+    "key": "undo",
+    "en": "Undo",
+    "tr": "Geri Al"
+  },
+  {
+    "id": "1696825597952",
+    "key": "buy",
+    "en": "Buy",
+    "tr": "Satın Al"
+  },
+  {
+    "id": "1720460500992",
+    "key": "place_order",
+    "en": "Place Order",
+    "tr": "Sipariş Ver"
+  },
+  {
+    "id": "1852207783936",
+    "key": "ready",
+    "en": "Ready",
+    "tr": "Hazır"
+  },
+  {
+    "id": "1870843076608",
+    "key": "continue",
+    "en": "Continue",
+    "tr": "Devam Et"
+  },
+  {
+    "id": "2115039649792",
+    "key": "done",
+    "en": "Done",
+    "tr": "Tamam"
+  },
+  {
+    "id": "2138838130688",
+    "key": "pause",
+    "en": "Pause",
+    "tr": "Duraklat"
+  },
+  {
+    "id": "2190876860416",
+    "key": "resume",
+    "en": "Resume",
+    "tr": "Devam Et"
+  },
+  {
+    "id": "2227698655232",
+    "key": "add",
+    "en": "Add",
+    "tr": "Ekle"
+  },
+  {
+    "id": "2241032347648",
+    "key": "remove",
+    "en": "Remove",
+    "tr": "Kaldır"
+  },
+  {
+    "id": "2315657404416",
+    "key": "accept",
+    "en": "Accept",
+    "tr": "Kabul Et"
+  },
+  {
+    "id": "2348968566784",
+    "key": "reject",
+    "en": "Reject",
+    "tr": "Reddet"
+  },
+  {
+    "id": "2376525144064",
+    "key": "select_all",
+    "en": "All",
+    "tr": "Tümü"
+  },
+  {
+    "id": "2398683652096",
+    "key": "select_none",
+    "en": "None",
+    "tr": "Hiçbiri"
+  },
+  {
+    "id": "2649816633958400",
+    "key": "exit",
+    "en": "Exit",
+    "tr": "Çıkış"
+  },
+  {
+    "id": "2659646903934976",
+    "key": "dismiss",
+    "en": "Dismiss",
+    "tr": "Kapat"
+  },
+  {
+    "id": "3286000783581184",
+    "key": "apply",
+    "en": "Apply",
+    "tr": "Uygula"
+  },
+  {
+    "id": "3336484957446144",
+    "key": "on",
+    "en": "On",
+    "tr": "Açık"
+  },
+  {
+    "id": "3336504301576192",
+    "key": "off",
+    "en": "Off",
+    "tr": "Kapalı"
+  },
+  {
+    "id": "3340801730928640",
+    "key": "search_placeholder_message",
+    "en": "Search...",
+    "tr": "Ara..."
+  },
+  {
+    "id": "3637625737961472",
+    "key": "send",
+    "en": "Send",
+    "tr": "Gönder"
+  },
+  {
+    "id": "3637739521040384",
+    "key": "quit",
+    "en": "Quit",
+    "tr": "Çık"
+  },
+  {
+    "id": "3637801714180096",
+    "key": "previous",
+    "en": "Previous",
+    "tr": "Önceki"
+  },
+  {
+    "id": "3637951639576576",
+    "key": "submit",
+    "en": "Submit",
+    "tr": "Gönder"
+  },
+  {
+    "id": "3638179742605312",
+    "key": "quantity",
+    "en": "Quantity",
+    "tr": "Adet"
+  },
+  {
+    "id": "3638274215108608",
+    "key": "required",
+    "en": "Required",
+    "tr": "Gerekli"
+  },
+  {
+    "id": "3638330934681600",
+    "key": "enter_text_placeholder_message",
+    "en": "Enter text...",
+    "tr": "Metin gir..."
+  },
+  {
+    "id": "3638480230932480",
+    "key": "error_with_message",
+    "en": "Error: {Message}",
+    "tr": "Hata: {Message}",
+    "tags": [
+      "{Message}"
+    ]
+  },
+  {
+    "id": "3695889230061568",
+    "key": "insufficient_cash",
+    "en": "Insufficient cash",
+    "tr": "Yetersiz nakit"
+  },
+  {
+    "id": "3695920284688384",
+    "key": "insufficient_balance",
+    "en": "Insufficient balance",
+    "tr": "Yetersiz bakiye"
+  },
+  {
+    "id": "4015782030729216",
+    "key": "show_on_map",
+    "en": "Show on map",
+    "tr": "Haritada göster"
+  },
+  {
+    "id": "4140664324349952",
+    "key": "none",
+    "en": "None",
+    "tr": "Hiçbiri"
+  },
+  {
+    "id": "4440684407844864",
+    "key": "cash",
+    "en": "Cash",
+    "tr": "Nakit"
+  },
+  {
+    "id": "4891202221535232",
+    "key": "output_slot_full",
+    "en": "Output slot is full",
+    "tr": "Çıkış yuvası dolu"
+  },
+  {
+    "id": "4891664777768960",
+    "key": "output_slot_label",
+    "en": "Output",
+    "tr": "Çıkış"
+  },
+  {
+    "id": "4891964188160000",
+    "key": "product_slot_label",
+    "en": "Product",
+    "tr": "Ürün"
+  },
+  {
+    "id": "5518813482180608",
+    "key": "input_slot_label",
+    "en": "Input",
+    "tr": "Giriş"
+  },
+  {
+    "id": "7686366392475648",
+    "key": "are_you_sure",
+    "en": "Are you sure?",
+    "tr": "Emin misin?"
+  },
+  {
+    "id": "8077073787641856",
+    "key": "price_free",
+    "en": "Free",
+    "tr": "Ücretsiz"
+  },
+  {
+    "id": "9468182547914752",
+    "key": "relationship_type_required",
+    "en": "{Relationship} relationship required",
+    "tr": "{Relationship} ilişkisi gerekli",
+    "tags": [
+      "{Relationship}"
+    ]
+  },
+  {
+    "id": "9538853168734208",
+    "key": "discard",
+    "en": "Discard",
+    "tr": "At"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "66373804032",
+    "key": "new_mix_discovered",
+    "en": "New Mix Discovered!",
+    "tr": "Yeni Karışım Keşfedildi!"
+  },
+  {
+    "id": "260570079232",
+    "key": "new_mix_name",
+    "en": "Name",
+    "tr": "İsim"
+  },
+  {
+    "id": "335358713856",
+    "key": "name_in_use",
+    "en": "Name already in use",
+    "tr": "İsim zaten kullanılıyor"
+  }
+]

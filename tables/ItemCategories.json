@@ -1,0 +1,92 @@
+[
+  {
+    "id": "25894576128",
+    "key": "product",
+    "en": "Product",
+    "tr": "Ürün"
+  },
+  {
+    "id": "82563817472",
+    "key": "packaging",
+    "en": "Packaging",
+    "tr": "Ambalaj"
+  },
+  {
+    "id": "106521681920",
+    "key": "agriculture",
+    "en": "Agriculture",
+    "tr": "Tarım"
+  },
+  {
+    "id": "120446771200",
+    "key": "tools",
+    "en": "Tool",
+    "tr": "Alet"
+  },
+  {
+    "id": "170522566656",
+    "key": "furniture",
+    "en": "Furniture",
+    "tr": "Mobilya"
+  },
+  {
+    "id": "192794320896",
+    "key": "lighting",
+    "en": "Lighting",
+    "tr": "Aydınlatma"
+  },
+  {
+    "id": "214453706752",
+    "key": "cash",
+    "en": "Cash",
+    "tr": "Nakit"
+  },
+  {
+    "id": "237061005312",
+    "key": "consumable",
+    "en": "Consumable",
+    "tr": "Tüketilebilir"
+  },
+  {
+    "id": "260872069120",
+    "key": "equipment",
+    "en": "Equipment",
+    "tr": "Ekipman"
+  },
+  {
+    "id": "281357049856",
+    "key": "ingredient",
+    "en": "Ingredient",
+    "tr": "Malzeme"
+  },
+  {
+    "id": "302785748992",
+    "key": "decoration",
+    "en": "Decoration",
+    "tr": "Dekorasyon"
+  },
+  {
+    "id": "322364760064",
+    "key": "clothing",
+    "en": "Clothing",
+    "tr": "Kıyafet"
+  },
+  {
+    "id": "351682945024",
+    "key": "storage",
+    "en": "Storage",
+    "tr": "Depolama"
+  },
+  {
+    "id": "385119936512",
+    "key": "flooring",
+    "en": "Flooring",
+    "tr": "Zemin Kaplama"
+  },
+  {
+    "id": "444544835584",
+    "key": "weapon",
+    "en": "Weapon",
+    "tr": "Silah"
+  }
+]

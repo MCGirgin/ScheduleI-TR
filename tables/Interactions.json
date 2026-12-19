@@ -1,0 +1,312 @@
+[
+  {
+    "id": "37449883648",
+    "key": "use",
+    "en": "Use",
+    "tr": "Kullan"
+  },
+  {
+    "id": "53983830016",
+    "key": "use_object",
+    "en": "Use {Object}",
+    "tr": "{Object} Kullan",
+    "tags": [
+      "{Object}"
+    ]
+  },
+  {
+    "id": "803103301632",
+    "key": "open",
+    "en": "Open",
+    "tr": "Aç"
+  },
+  {
+    "id": "1067436728320",
+    "key": "close",
+    "en": "Close",
+    "tr": "Kapat"
+  },
+  {
+    "id": "1165289840640",
+    "key": "turn_on",
+    "en": "Turn on",
+    "tr": "Aç"
+  },
+  {
+    "id": "1175985315840",
+    "key": "turn_off",
+    "en": "Turn off",
+    "tr": "Kapat"
+  },
+  {
+    "id": "1949691797504",
+    "key": "pick_up_prop",
+    "en": "Pick up",
+    "tr": "Al"
+  },
+  {
+    "id": "2099847880704",
+    "key": "pick_up_trash",
+    "en": "Pick up",
+    "tr": "Al"
+  },
+  {
+    "id": "2459656249344",
+    "key": "pick_up_item",
+    "en": "Pick up {Item}",
+    "tr": "{Item} Al",
+    "tags": [
+      "{Item}"
+    ]
+  },
+  {
+    "id": "3078538387456",
+    "key": "view",
+    "en": "View",
+    "tr": "İncele"
+  },
+  {
+    "id": "3516063014912",
+    "key": "view_object",
+    "en": "View {Object}",
+    "tr": "{Object} İncele",
+    "tags": [
+      "{Object}"
+    ]
+  },
+  {
+    "id": "3868288081920",
+    "key": "buy",
+    "en": "Buy",
+    "tr": "Satın Al"
+  },
+  {
+    "id": "3906624020480",
+    "key": "buy_object",
+    "en": "Buy {Object}",
+    "tr": "{Object} Satın Al",
+    "tags": [
+      "{Object}"
+    ]
+  },
+  {
+    "id": "3948768387072",
+    "key": "buy_object_price",
+    "en": "Buy {Object} {Price}",
+    "tr": "{Object} Satın Al {Price}",
+    "tags": [
+      "{Object}",
+      "{Price}"
+    ]
+  },
+  {
+    "id": "4227022708736",
+    "key": "enter_location",
+    "en": "Enter",
+    "tr": "Gir"
+  },
+  {
+    "id": "4260535197696",
+    "key": "exit_location",
+    "en": "Exit",
+    "tr": "Çık"
+  },
+  {
+    "id": "4548981678080",
+    "key": "talk_to_npc",
+    "en": "Talk to {NPC}",
+    "tr": "{NPC} ile Konuş",
+    "tags": [
+      "{NPC}"
+    ]
+  },
+  {
+    "id": "4644238516224",
+    "key": "play",
+    "en": "Play",
+    "tr": "Oyna"
+  },
+  {
+    "id": "6529808850944",
+    "key": "knock_on_door",
+    "en": "Knock",
+    "tr": "Kapıyı Çal"
+  },
+  {
+    "id": "6572112601088",
+    "key": "sleep",
+    "en": "Sleep",
+    "tr": "Uyu"
+  },
+  {
+    "id": "6605692198912",
+    "key": "flush_toilet",
+    "en": "Flush",
+    "tr": "Sifonu Çek"
+  },
+  {
+    "id": "6633202638848",
+    "key": "increase_gambling_bet",
+    "en": "Increase bet",
+    "tr": "Bahsi Artır"
+  },
+  {
+    "id": "6667449131008",
+    "key": "decrease_gambling_bet",
+    "en": "Decrease bet",
+    "tr": "Bahsi Azalt"
+  },
+  {
+    "id": "6712957329408",
+    "key": "pull_slot_machine_handle",
+    "en": "Pull handle",
+    "tr": "Kolu Çek"
+  },
+  {
+    "id": "6810269376512",
+    "key": "spray_graffiti",
+    "en": "Spray graffiti",
+    "tr": "Grafiti Sık"
+  },
+  {
+    "id": "6855718854656",
+    "key": "clean_graffiti",
+    "en": "Clean graffiti",
+    "tr": "Grafitiyi Temizle"
+  },
+  {
+    "id": "6911536652288",
+    "key": "use_soil_dispenser",
+    "en": "Dispense soil",
+    "tr": "Toprak Al"
+  },
+  {
+    "id": "7007636545536",
+    "key": "add_soil_to_dispenser",
+    "en": "Insert soil",
+    "tr": "Toprak Ekle"
+  },
+  {
+    "id": "7045393670144",
+    "key": "pickpocket_npc",
+    "en": "Pickpocket",
+    "tr": "Yankesicilik Yap"
+  },
+  {
+    "id": "7075378749440",
+    "key": "view_npc_inventory",
+    "en": "View inventory",
+    "tr": "Envanteri Görüntüle"
+  },
+  {
+    "id": "7104596271104",
+    "key": "save_the_game",
+    "en": "Save game",
+    "tr": "Oyunu Kaydet"
+  },
+  {
+    "id": "7167544385536",
+    "key": "plant_bomb",
+    "en": "Plant bomb",
+    "tr": "Bomba Yerleştir"
+  },
+  {
+    "id": "7250570633216",
+    "key": "answer_phone",
+    "en": "Answer",
+    "tr": "Cevapla"
+  },
+  {
+    "id": "7304291278848",
+    "key": "view_npc_stash",
+    "en": "View stash",
+    "tr": "Zulayı Görüntüle"
+  },
+  {
+    "id": "7356023824384",
+    "key": "harvest_plant",
+    "en": "Harvest",
+    "tr": "Hasat Et"
+  },
+  {
+    "id": "7435082260480",
+    "key": "sow_seed",
+    "en": "Sow seed",
+    "tr": "Tohum Ek"
+  },
+  {
+    "id": "7469513302016",
+    "key": "apply_plant_additive",
+    "en": "Apply {Additive}",
+    "tr": "{Additive} Uygula",
+    "tags": [
+      "{Additive}"
+    ]
+  },
+  {
+    "id": "7606046285824",
+    "key": "use_atm",
+    "en": "Use ATM",
+    "tr": "ATM Kullan"
+  },
+  {
+    "id": "7626657095680",
+    "key": "airconditioner_set_heat",
+    "en": "Heat",
+    "tr": "Isıt"
+  },
+  {
+    "id": "7740704415744",
+    "key": "airconditioner_set_cool",
+    "en": "Cool",
+    "tr": "Soğut"
+  },
+  {
+    "id": "7771796791296",
+    "key": "use_spray_bottle",
+    "en": "Spray",
+    "tr": "Sık"
+  },
+  {
+    "id": "8204288253952",
+    "key": "add_mushroom_spawn_to_mushroom_bed",
+    "en": "Add mushroom spawn",
+    "tr": "Mantar Miselyumu Ekle"
+  },
+  {
+    "id": "8276052795392",
+    "key": "water_plant",
+    "en": "Water",
+    "tr": "Sula"
+  },
+  {
+    "id": "7263673214033920",
+    "key": "edit_text",
+    "en": "Edit text",
+    "tr": "Metni Düzenle"
+  },
+  {
+    "id": "10553924535705600",
+    "key": "beerpong_reset_cups",
+    "en": "Reset cups",
+    "tr": "Bardakları Sıfırla"
+  },
+  {
+    "id": "10554021776449536",
+    "key": "collect_cash",
+    "en": "Collect cash",
+    "tr": "Nakit Topla"
+  },
+  {
+    "id": "10559628071919616",
+    "key": "decrease_volume",
+    "en": "Decrease volume",
+    "tr": "Sesi Azalt"
+  },
+  {
+    "id": "10559665917124608",
+    "key": "increase_volume",
+    "en": "Increase volume",
+    "tr": "Sesi Artır"
+  }
+]

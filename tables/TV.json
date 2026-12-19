@@ -1,0 +1,38 @@
+[
+  {
+    "id": "139124006912",
+    "key": "current_score",
+    "en": "Score",
+    "tr": "Skor"
+  },
+  {
+    "id": "213421907968",
+    "key": "high_score",
+    "en": "High Score",
+    "tr": "En Yüksek Skor"
+  },
+  {
+    "id": "260515553280",
+    "key": "game_over",
+    "en": "Game Over!",
+    "tr": "Oyun Bitti!"
+  },
+  {
+    "id": "423543955456",
+    "key": "you_win",
+    "en": "You Win!",
+    "tr": "Kazandın!"
+  },
+  {
+    "id": "647918247936",
+    "key": "move_to_restart",
+    "en": "Move to restart",
+    "tr": "Yeniden başlatmak için hareket et"
+  },
+  {
+    "id": "664095678464",
+    "key": "move_to_begin",
+    "en": "Move to begin",
+    "tr": "Başlamak için hareket et"
+  }
+]

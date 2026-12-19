@@ -1,0 +1,48 @@
+[
+  {
+    "id": "13773037568",
+    "key": "app_name",
+    "en": "Dealers",
+    "tr": "Satıcılar"
+  },
+  {
+    "id": "76467869310976",
+    "key": "no_dealers",
+    "en": "You haven't recruited any dealers",
+    "tr": "Henüz hiç satıcı toplamadın"
+  },
+  {
+    "id": "76518901407744",
+    "key": "button_assign_customer",
+    "en": "Assign Customer",
+    "tr": "Müşteri Ata"
+  },
+  {
+    "id": "76884854431744",
+    "key": "dealer_inventory_empty",
+    "en": "Nothing in dealer's inventory",
+    "tr": "Satıcının envanteri boş"
+  },
+  {
+    "id": "76935223828480",
+    "key": "dealer_cash",
+    "en": "Cash",
+    "tr": "Nakit"
+  },
+  {
+    "id": "76965968076800",
+    "key": "dealer_sales_cut",
+    "en": "Cut",
+    "tr": "Pay"
+  },
+  {
+    "id": "77110801588224",
+    "key": "assigned_customer_count",
+    "en": "Assigned Customers ({Count}/{Max})",
+    "tr": "Atanmış Müşteriler ({Count}/{Max})",
+    "tags": [
+      "{Count}",
+      "{Max}"
+    ]
+  }
+]

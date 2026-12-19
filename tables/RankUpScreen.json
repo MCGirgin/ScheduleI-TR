@@ -1,0 +1,66 @@
+[
+  {
+    "id": "133235204096",
+    "key": "level_up_title",
+    "en": "Level Up!",
+    "tr": "Seviye Atladın!"
+  },
+  {
+    "id": "522076545024",
+    "key": "now_available_label",
+    "en": "Now available",
+    "tr": "Artık mevcut"
+  },
+  {
+    "id": "3591958945792",
+    "key": "extra_items_label",
+    "en": "+{Count} more",
+    "tr": "+{Count} daha",
+    "tags": [
+      "{Count}"
+    ]
+  },
+  {
+    "id": "4218386636800",
+    "key": "xp_progress",
+    "en": "{Current}/{Max} XP",
+    "tr": "{Current}/{Max} XP",
+    "tags": [
+      "{Current}",
+      "{Max}"
+    ]
+  },
+  {
+    "id": "6061581918208",
+    "key": "more_spray_paint_available",
+    "en": "+ More {SprayPaint} now available at Gas-Mart",
+    "tr": "+ Daha fazla {SprayPaint} artık Gas-Mart'ta mevcut",
+    "tags": [
+      "{SprayPaint}"
+    ]
+  },
+  {
+    "id": "10583603666944",
+    "key": "new_region_unlocked",
+    "en": "New Region Unlocked!",
+    "tr": "Yeni Bölge Açıldı!"
+  },
+  {
+    "id": "10605019783168",
+    "key": "available_in_this_region",
+    "en": "Available in this region:",
+    "tr": "Bu bölgede mevcut:"
+  },
+  {
+    "id": "10625785782272",
+    "key": "new_supplier",
+    "en": "+ New supplier",
+    "tr": "+ Yeni tedarikçi"
+  },
+  {
+    "id": "10634304413696",
+    "key": "new_dealer",
+    "en": "+ New dealer",
+    "tr": "+ Yeni satıcı"
+  }
+]

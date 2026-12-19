@@ -1,0 +1,110 @@
+[
+  {
+    "id": "4194304000",
+    "key": "possessing_controlled_substances",
+    "en": "Possession of controlled substances",
+    "tr": "Kontrollü madde bulundurma"
+  },
+  {
+    "id": "8388608000",
+    "key": "possessing_low_severity_drug",
+    "en": "Possession of low-severity drug",
+    "tr": "Düşük seviyeli uyuşturucu bulundurma"
+  },
+  {
+    "id": "12582912000",
+    "key": "possessing_moderate_severity_drug",
+    "en": "Possession of moderate-severity drug",
+    "tr": "Orta seviyeli uyuşturucu bulundurma"
+  },
+  {
+    "id": "16777216000",
+    "key": "possessing_high_severity_drug",
+    "en": "Possession of high-severity drug",
+    "tr": "Yüksek seviyeli uyuşturucu bulundurma"
+  },
+  {
+    "id": "20971520000",
+    "key": "evading",
+    "en": "Evading arrest",
+    "tr": "Tutuklamadan kaçma"
+  },
+  {
+    "id": "25165824000",
+    "key": "vehicular_assault",
+    "en": "Vehicular assault",
+    "tr": "Araçla saldırı"
+  },
+  {
+    "id": "29360128000",
+    "key": "drug_trafficking",
+    "en": "Drug trafficking",
+    "tr": "Uyuşturucu kaçakçılığı"
+  },
+  {
+    "id": "33554432000",
+    "key": "failure_to_comply",
+    "en": "Failure to comply with police instruction",
+    "tr": "Polis talimatına uymama"
+  },
+  {
+    "id": "37748736000",
+    "key": "transporting_illicit_items",
+    "en": "Transporting illicit items",
+    "tr": "Yasa dışı eşya taşıma"
+  },
+  {
+    "id": "41943040000",
+    "key": "violating_curfew",
+    "en": "Violating curfew",
+    "tr": "Sokağa çıkma yasağını ihlal"
+  },
+  {
+    "id": "46137344000",
+    "key": "attempting_to_sell",
+    "en": "Attempting to sell illicit items",
+    "tr": "Yasa dışı eşya satmaya teşebbüs"
+  },
+  {
+    "id": "50331648000",
+    "key": "assault",
+    "en": "Assault",
+    "tr": "Saldırı"
+  },
+  {
+    "id": "54525952000",
+    "key": "deadly_assault",
+    "en": "Assault with a deadly weapon",
+    "tr": "Ölümcül silahla saldırı"
+  },
+  {
+    "id": "58720256000",
+    "key": "vandalism",
+    "en": "Vandalism",
+    "tr": "Vandalizm"
+  },
+  {
+    "id": "62914560000",
+    "key": "theft",
+    "en": "Theft",
+    "tr": "Hırsızlık"
+  },
+  {
+    "id": "67108864000",
+    "key": "brandishing_weapon",
+    "en": "Brandishing a weapon",
+    "tr": "Silah teşhir etme"
+  },
+  {
+    "id": "71303168000",
+    "key": "discharge_firearm",
+    "en": "Discharge of a firearm in a public place",
+    "tr": "Halka açık yerde ateşli silah kullanma"
+  },
+  {
+    "id": "5132843482079232",
+    "key": "being_handcuffed",
+    "en": "Cuffing...",
+    "tr": "Kelepçeleniyor..."
+  }
+]

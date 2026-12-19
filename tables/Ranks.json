@@ -1,0 +1,68 @@
+[
+  {
+    "id": "177317339136",
+    "key": "street_rat",
+    "en": "Street Rat",
+    "tr": "Sokak Faresi"
+  },
+  {
+    "id": "216546664448",
+    "key": "hoodlum",
+    "en": "Hoodlum",
+    "tr": "Belalı"
+  },
+  {
+    "id": "237451075584",
+    "key": "peddler",
+    "en": "Peddler",
+    "tr": "Ufak Satıcı"
+  },
+  {
+    "id": "247844560896",
+    "key": "hustler",
+    "en": "Hustler",
+    "tr": "Dalavereci"
+  },
+  {
+    "id": "259022381056",
+    "key": "bagman",
+    "en": "Bagman",
+    "tr": "Para Toplayıcı"
+  },
+  {
+    "id": "264563056640",
+    "key": "enforcer",
+    "en": "Enforcer",
+    "tr": "Tahsilatçı"
+  },
+  {
+    "id": "276898504704",
+    "key": "shot_caller",
+    "en": "Shot Caller",
+    "tr": "Söz Sahibi"
+  },
+  {
+    "id": "287422013440",
+    "key": "block_boss",
+    "en": "Block Boss",
+    "tr": "Blok Patronu"
+  },
+  {
+    "id": "300193669120",
+    "key": "underlord",
+    "en": "Underlord",
+    "tr": "Yeraltı Lordu"
+  },
+  {
+    "id": "313955180544",
+    "key": "baron",
+    "en": "Baron",
+    "tr": "Baron"
+  },
+  {
+    "id": "327871881216",
+    "key": "kingpin",
+    "en": "Kingpin",
+    "tr": "Baş Patron"
+  }
+]

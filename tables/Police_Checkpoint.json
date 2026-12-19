@@ -1,0 +1,26 @@
+[
+  {
+    "id": "3748687872",
+    "key": "20e68437-f5e3-430e-9b5f-5cd490d575a0",
+    "en": "If you want to drive through here, I'll need to search your vehicle.",
+    "tr": "Buradan geçmek istiyorsan aracını aramam gerekecek."
+  },
+  {
+    "id": "3765465088",
+    "key": "20e68437-f5e3-430e-9b5f-5cd490d575a0/b0eb7a90-41cd-4ff8-bca8-d61912f71b5d",
+    "en": "Okay",
+    "tr": "Tamam"
+  },
+  {
+    "id": "3765465089",
+    "key": "20e68437-f5e3-430e-9b5f-5cd490d575a0/acb4f115-161d-417c-8d41-5083b8a0cc7f",
+    "en": "Nevermind",
+    "tr": "Boş ver"
+  },
+  {
+    "id": "3765465090",
+    "key": "a5ef56cc-3363-4b21-9f70-57064455549c",
+    "en": "You need to park your car nearby for me to search it.",
+    "tr": "Aracını aramam için yakınlara park etmen gerekiyor."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "34601951232",
+    "key": "prologue_behind_gas_mart.Name",
+    "en": "Behind Gas-Mart",
+    "tr": "Gas-Mart'ın arkası"
+  },
+  {
+    "id": "96300163072",
+    "key": "prologue_behind_gas_mart.Description",
+    "en": "behind the Gas-Mart in town",
+    "tr": "şehirdeki Gas-Mart'ın arkasında"
+  },
+  {
+    "id": "114444722176",
+    "key": "prologue_behind_pawn_shop.Name",
+    "en": "Behind Pawn Shop",
+    "tr": "Rehincinin arkası"
+  },
+  {
+    "id": "137479839744",
+    "key": "prologue_behind_pawn_shop.Description",
+    "en": "behind the pawn shop",
+    "tr": "rehincinin arkasında"
+  },
+  {
+    "id": "149005787136",
+    "key": "prologue_blue_house.Name",
+    "en": "Blue House",
+    "tr": "Mavi ev"
+  },
+  {
+    "id": "168224088064",
+    "key": "prologue_blue_house.Description",
+    "en": "outside the blue house in town",
+    "tr": "şehirdeki mavi evin dışında"
+  }
+]

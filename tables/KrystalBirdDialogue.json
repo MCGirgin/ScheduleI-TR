@@ -1,0 +1,20 @@
+[
+  {
+    "id": "27110924288",
+    "key": "SpecialCustomer/deal_completed/0",
+    "en": "Thank you, friend.",
+    "tr": "Sağ ol, dostum."
+  },
+  {
+    "id": "47302303744",
+    "key": "SpecialCustomer/deal_completed/1",
+    "en": "Lovely.",
+    "tr": "Çok güzel."
+  },
+  {
+    "id": "77705012830208",
+    "key": "SpecialCustomer/deal_completed/2",
+    "en": "Perfect, thank you.",
+    "tr": "Mükemmel, sağ ol."
+  }
+]

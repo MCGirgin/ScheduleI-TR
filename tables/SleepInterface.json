@@ -1,0 +1,23 @@
+[
+  {
+    "id": "219704975360",
+    "key": "waiting_for_others",
+    "en": "Waiting for others...",
+    "tr": "Diğerleri bekleniyor..."
+  },
+  {
+    "id": "706571395072",
+    "key": "waking_up_at",
+    "en": "Waking up at {Time}",
+    "tr": "{Time} saatinde uyanıyorsun",
+    "tags": [
+      "{Time}"
+    ]
+  },
+  {
+    "id": "1681608663040",
+    "key": "waiting_for_host",
+    "en": "Waiting for host...",
+    "tr": "Oda sahibi bekleniyor..."
+  }
+]

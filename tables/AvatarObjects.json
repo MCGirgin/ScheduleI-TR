@@ -1,0 +1,350 @@
+[
+  {
+    "id": "128042692608",
+    "key": "beardbushy",
+    "en": "Bushy Beard",
+    "tr": "Gür Sakal"
+  },
+  {
+    "id": "726007836672",
+    "key": "beardbushymoustache",
+    "en": "Biker Mustache",
+    "tr": "Biker Bıyığı"
+  },
+  {
+    "id": "742118158336",
+    "key": "beardfull",
+    "en": "Full Beard",
+    "tr": "Tam Sakal"
+  },
+  {
+    "id": "756215214080",
+    "key": "beardhandlebar",
+    "en": "Handlebar Mustache",
+    "tr": "Gidon Bıyık"
+  },
+  {
+    "id": "774783397888",
+    "key": "beardmuttonchops",
+    "en": "Mutton Chops",
+    "tr": "Kotlet Sakal"
+  },
+  {
+    "id": "786674249728",
+    "key": "beardsoulpatch",
+    "en": "Soul Patch",
+    "tr": "Alt Dudak Sakalı"
+  },
+  {
+    "id": "799475265536",
+    "key": "chevronmustache",
+    "en": "Chevron Mustache",
+    "tr": "Şevron Bıyık"
+  },
+  {
+    "id": "811621969920",
+    "key": "goatee",
+    "en": "Goatee",
+    "tr": "Keçi Sakalı"
+  },
+  {
+    "id": "825559642112",
+    "key": "stubble",
+    "en": "Stubble",
+    "tr": "Kısa Sakal"
+  },
+  {
+    "id": "842273943552",
+    "key": "swirlymustache",
+    "en": "Swirly Mustache ",
+    "tr": "Kıvrık Bıyık "
+  },
+  {
+    "id": "612434426454016",
+    "key": "afro",
+    "en": "Afro",
+    "tr": "Afro"
+  },
+  {
+    "id": "612450004099072",
+    "key": "balding",
+    "en": "Balding",
+    "tr": "Seyrek Saç"
+  },
+  {
+    "id": "612468215767040",
+    "key": "batemanhair",
+    "en": "The Businessman",
+    "tr": "İş Adamı"
+  },
+  {
+    "id": "612479355838464",
+    "key": "bowlcut",
+    "en": "Bowl Cut",
+    "tr": "Kase Kesim"
+  },
+  {
+    "id": "612491745812480",
+    "key": "buzzcut",
+    "en": "Buzz Cut",
+    "tr": "Makine Kesim"
+  },
+  {
+    "id": "612503267565568",
+    "key": "closebuzzcut",
+    "en": "Close Buzz Cut",
+    "tr": "Çok Kısa Kesim"
+  },
+  {
+    "id": "612515565264896",
+    "key": "doubletopknot",
+    "en": "Double Top Knot",
+    "tr": "Çift Topuz"
+  },
+  {
+    "id": "612527963627520",
+    "key": "fringeponytail",
+    "en": "Fringe Ponytail",
+    "tr": "Kâküllü At Kuyruğu"
+  },
+  {
+    "id": "612543239282688",
+    "key": "waveyhair",
+    "en": "Poofy Wavey",
+    "tr": "Hacimli Dalgalı"
+  },
+  {
+    "id": "612555201437696",
+    "key": "highbun",
+    "en": "High Bun",
+    "tr": "Yüksek Topuz"
+  },
+  {
+    "id": "612568728068096",
+    "key": "longcurlyhair",
+    "en": "Long Curly",
+    "tr": "Uzun Kıvırcık"
+  },
+  {
+    "id": "612583756259328",
+    "key": "longslickedback",
+    "en": "Long Slicked Back",
+    "tr": "Uzun Geriye Taranmış"
+  },
+  {
+    "id": "612593688371200",
+    "key": "longwaveyhair",
+    "en": "Long Wavey",
+    "tr": "Uzun Dalgalı"
+  },
+  {
+    "id": "612729168584704",
+    "key": "lowbun",
+    "en": "Low Bun",
+    "tr": "Düşük Topuz"
+  },
+  {
+    "id": "612741768273920",
+    "key": "messybob",
+    "en": "Messy Bob",
+    "tr": "Dağınık Bob"
+  },
+  {
+    "id": "612753092894720",
+    "key": "midfringe",
+    "en": "Mid Fringe",
+    "tr": "Orta Kâkül"
+  },
+  {
+    "id": "612762081288192",
+    "key": "mohawk",
+    "en": "Mohawk",
+    "tr": "Mohawk"
+  },
+  {
+    "id": "612776035737600",
+    "key": "monk",
+    "en": "Monk",
+    "tr": "Rahip Kesimi"
+  },
+  {
+    "id": "612786299199488",
+    "key": "peaked",
+    "en": "Peaked",
+    "tr": "Sivri"
+  },
+  {
+    "id": "612798462681088",
+    "key": "receding",
+    "en": "Receding",
+    "tr": "Geriye Giden"
+  },
+  {
+    "id": "612809359482880",
+    "key": "shoulderlengthhair",
+    "en": "Shoulder Length",
+    "tr": "Omuz Boyu"
+  },
+  {
+    "id": "612825453027328",
+    "key": "side-partbob",
+    "en": "Side Part Bob",
+    "tr": "Yandan Ayrık Bob"
+  },
+  {
+    "id": "612853005410304",
+    "key": "spiky",
+    "en": "Spiky",
+    "tr": "Dikenli"
+  },
+  {
+    "id": "612865504436224",
+    "key": "thefranklin",
+    "en": "The Franklin",
+    "tr": "Franklin"
+  },
+  {
+    "id": "612895451766784",
+    "key": "tony",
+    "en": "The Tony",
+    "tr": "Tony"
+  },
+  {
+    "id": "613140222959616",
+    "key": "bird",
+    "en": "Bird",
+    "tr": "Kuş"
+  },
+  {
+    "id": "613164147269632",
+    "key": "culteye",
+    "en": "Cult Eye",
+    "tr": "Kült Gözü"
+  },
+  {
+    "id": "613199144542208",
+    "key": "deadface",
+    "en": "Dead Face",
+    "tr": "Ölü Yüz"
+  },
+  {
+    "id": "613210666295296",
+    "key": "egg",
+    "en": "Egg",
+    "tr": "Yumurta"
+  },
+  {
+    "id": "613224557830144",
+    "key": "lawabidingcitizen",
+    "en": "Law Abiding Citizen",
+    "tr": "Kanunlara Uyan Vatandaş"
+  },
+  {
+    "id": "613237178490880",
+    "key": "chestsword",
+    "en": "Sword",
+    "tr": "Kılıç"
+  },
+  {
+    "id": "613265930444800",
+    "key": "foreheadcross",
+    "en": "Forehead Cross",
+    "tr": "Alın Haçı"
+  },
+  {
+    "id": "613275409571840",
+    "key": "facesword",
+    "en": "Sword",
+    "tr": "Kılıç"
+  },
+  {
+    "id": "613284351827968",
+    "key": "teardrop",
+    "en": "Teardrop",
+    "tr": "Gözyaşı"
+  },
+  {
+    "id": "613294279745536",
+    "key": "tribal",
+    "en": "Tribal",
+    "tr": "Kabile Deseni"
+  },
+  {
+    "id": "613306917183488",
+    "key": "tattoo_arm_alien",
+    "en": "Alien",
+    "tr": "Uzaylı"
+  },
+  {
+    "id": "613378761416704",
+    "key": "tattoo_arm_heart",
+    "en": "Heart",
+    "tr": "Kalp"
+  },
+  {
+    "id": "613420574433280",
+    "key": "tattoo_arm_peace",
+    "en": "Peace Sign",
+    "tr": "Barış İşareti"
+  },
+  {
+    "id": "613459929587712",
+    "key": "tattoo_arm_web",
+    "en": "Web",
+    "tr": "Ağ"
+  },
+  {
+    "id": "613496969486336",
+    "key": "tattoo_arm_weed",
+    "en": "Weed",
+    "tr": "Ot"
+  },
+  {
+    "id": "14916940605677568",
+    "key": "face_neutral",
+    "en": "Neutral",
+    "tr": "Nötr"
+  },
+  {
+    "id": "14917054422310912",
+    "key": "face_slightpout",
+    "en": "Pout",
+    "tr": "Somurtu"
+  },
+  {
+    "id": "14917023065694208",
+    "key": "face_slightsmile",
+    "en": "Slight Smile",
+    "tr": "Hafif Gülümseme"
+  },
+  {
+    "id": "14917103554387968",
+    "key": "face_smug",
+    "en": "Smug",
+    "tr": "Kendini Beğenmiş"
+  },
+  {
+    "id": "14917228372680704",
+    "key": "face_agitated",
+    "en": "Agitated",
+    "tr": "Sinirli"
+  },
+  {
+    "id": "14917539418071040",
+    "key": "facedetail_wrinkles",
+    "en": "Wrinkles",
+    "tr": "Kırışıklıklar"
+  },
+  {
+    "id": "14917610889011200",
+    "key": "facedetail_freckles",
+    "en": "Freckles",
+    "tr": "Çiller"
+  },
+  {
+    "id": "14917651687006208",
+    "key": "facedetail_tiredeyes",
+    "en": "Tired Eyes",
+    "tr": "Yorgun Gözler"
+  }
+]

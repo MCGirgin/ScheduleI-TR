@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>ScheduleITR</AssemblyName>
+    <RootNamespace>ScheduleITR</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>false</ImplicitUsings>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <NoStdLib>true</NoStdLib>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>bin\Release\</OutputPath>
+    <GameRoot Condition="'$(GameRoot)' == ''">$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\..'))</GameRoot>
+    <MelonNet6>$(GameRoot)\MelonLoader\net6</MelonNet6>
+    <Il2CppDir>$(GameRoot)\MelonLoader\Il2CppAssemblies</Il2CppDir>
+    <Net6Shared Condition="'$(Net6Shared)' == '' and '$(DOTNET_ROOT)' != ''">$(DOTNET_ROOT)\shared\Microsoft.NETCore.App\6.0.11</Net6Shared>
+    <Net6Shared Condition="'$(Net6Shared)' == ''">$(ProgramFiles)\dotnet\shared\Microsoft.NETCore.App\6.0.11</Net6Shared>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Pure .NET 6.0 BCL directly from installed shared runtime (zero NuGet downloads) -->
+    <Reference Include="$(Net6Shared)\System.Private.CoreLib.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Net6Shared)\System.Runtime.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Net6Shared)\System.Collections.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Net6Shared)\System.Linq.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Net6Shared)\System.Text.Json.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Net6Shared)\System.Text.Encoding.Extensions.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Net6Shared)\System.Memory.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Net6Shared)\System.IO.FileSystem.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Net6Shared)\System.Console.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Net6Shared)\System.Threading.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Net6Shared)\netstandard.dll"><Private>false</Private></Reference>
+
+    <!-- MelonLoader & Harmony -->
+    <Reference Include="$(MelonNet6)\MelonLoader.dll"><Private>false</Private></Reference>
+    <Reference Include="$(MelonNet6)\0Harmony.dll"><Private>false</Private></Reference>
+    <Reference Include="$(MelonNet6)\Il2CppInterop.Runtime.dll"><Private>false</Private></Reference>
+
+    <!-- Generated IL2CPP Interop Assemblies -->
+    <Reference Include="$(Il2CppDir)\Il2Cppmscorlib.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Il2CppDir)\UnityEngine.CoreModule.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Il2CppDir)\UnityEngine.InputLegacyModule.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Il2CppDir)\Unity.Localization.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Il2CppDir)\Unity.ResourceManager.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Il2CppDir)\Unity.TextMeshPro.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Il2CppDir)\Assembly-CSharp.dll"><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,239 @@
+[
+  {
+    "id": "62754156544",
+    "key": "door_locked",
+    "en": "Locked",
+    "tr": "Kilitli"
+  },
+  {
+    "id": "152512262144",
+    "key": "item_required",
+    "en": "{Item} required",
+    "tr": "{Item} gerekli",
+    "tags": [
+      "{Item}"
+    ]
+  },
+  {
+    "id": "186385461248",
+    "key": "in_use_by_npc",
+    "en": "In use by {NPC}",
+    "tr": "{NPC} kullanıyor",
+    "tags": [
+      "{NPC}"
+    ]
+  },
+  {
+    "id": "239124639744",
+    "key": "in_use_by_player",
+    "en": "In use by {PlayerName}",
+    "tr": "{PlayerName} kullanıyor",
+    "tags": [
+      "{PlayerName}"
+    ]
+  },
+  {
+    "id": "361996775424",
+    "key": "in_use",
+    "en": "In use",
+    "tr": "Kullanımda"
+  },
+  {
+    "id": "381139578880",
+    "key": "player_inventory_full",
+    "en": "Inventory is full",
+    "tr": "Envanter dolu"
+  },
+  {
+    "id": "820258041856",
+    "key": "npc_inventory_empty",
+    "en": "Inventory is empty",
+    "tr": "Envanter boş"
+  },
+  {
+    "id": "936587063296",
+    "key": "insufficient_cash",
+    "en": "Insufficient cash",
+    "tr": "Yetersiz nakit"
+  },
+  {
+    "id": "1020083073024",
+    "key": "insufficient_online_balance",
+    "en": "Insufficient balance",
+    "tr": "Yetersiz bakiye"
+  },
+  {
+    "id": "1160533536768",
+    "key": "game_saved",
+    "en": "Game saved!",
+    "tr": "Oyun kaydedildi!"
+  },
+  {
+    "id": "1266322272256",
+    "key": "assigned_to_npc",
+    "en": "Assigned to {NPC}",
+    "tr": "{NPC} kişisine atandı",
+    "tags": [
+      "{NPC}"
+    ]
+  },
+  {
+    "id": "1446757036032",
+    "key": "cant_sleep_before_time",
+    "en": "Can't sleep before {Time}",
+    "tr": "{Time} öncesinde uyuyamazsın",
+    "tags": [
+      "{Time}"
+    ]
+  },
+  {
+    "id": "1564046553088",
+    "key": "vehicle_occupancy_full",
+    "en": "Vehicle is full",
+    "tr": "Araç dolu"
+  },
+  {
+    "id": "1701531643904",
+    "key": "casino_table_full",
+    "en": "Table is full",
+    "tr": "Masa dolu"
+  },
+  {
+    "id": "1753188691968",
+    "key": "trash_grabber_bin_full",
+    "en": "Bin full",
+    "tr": "Kutu dolu"
+  },
+  {
+    "id": "1886143934464",
+    "key": "picking_up_object",
+    "en": "Picking up {Object}...",
+    "tr": "{Object} alınıyor...",
+    "tags": [
+      "{Object}"
+    ]
+  },
+  {
+    "id": "2045091278848",
+    "key": "npc_not_home",
+    "en": "{NPC} isn't home right now",
+    "tr": "{NPC} şu anda evde değil",
+    "tags": [
+      "{NPC}"
+    ]
+  },
+  {
+    "id": "2162850557952",
+    "key": "use_trimmers_to_harvest",
+    "en": "Use trimmers to harvest",
+    "tr": "Hasat için budama makası kullan"
+  },
+  {
+    "id": "2340483526656",
+    "key": "temperature_must_be_below",
+    "en": "Temperature must be below {Temperature}",
+    "tr": "Sıcaklık {Temperature} altında olmalı",
+    "tags": [
+      "{Temperature}"
+    ]
+  },
+  {
+    "id": "2713428455424",
+    "key": "temperature_must_be_above",
+    "en": "Temperature must be above {Temperature}",
+    "tr": "Sıcaklık {Temperature} üstünde olmalı",
+    "tags": [
+      "{Temperature}"
+    ]
+  },
+  {
+    "id": "2815706558464",
+    "key": "growth_progress",
+    "en": "{Percentage} grown",
+    "tr": "{Percentage} büyüdü",
+    "tags": [
+      "{Percentage}"
+    ]
+  },
+  {
+    "id": "2891245973504",
+    "key": "host_action_only",
+    "en": "Only the host can do this",
+    "tr": "Bunu yalnızca oda sahibi yapabilir"
+  },
+  {
+    "id": "3127133630464",
+    "key": "wait_duration",
+    "en": "Wait {Time}",
+    "tr": "{Time} bekle",
+    "tags": [
+      "{Time}"
+    ]
+  },
+  {
+    "id": "3184360714240",
+    "key": "grow_container_not_filled",
+    "en": "Must be fully filled with soil",
+    "tr": "Tamamen toprakla doldurulmalı"
+  },
+  {
+    "id": "3403810893824",
+    "key": "spray_bottle_empty",
+    "en": "Spray bottle is empty",
+    "tr": "Sprey şişesi boş"
+  },
+  {
+    "id": "3440456527872",
+    "key": "watering_can_empty",
+    "en": "Watering can is empty",
+    "tr": "Sulama kabı boş"
+  },
+  {
+    "id": "3469170733056",
+    "key": "mushroom_bed_not_filled",
+    "en": "Must be fully filled with substrate",
+    "tr": "Tamamen substratla doldurulmalı"
+  },
+  {
+    "id": "3541199515648",
+    "key": "mushroom_bed_use_spray_bottle",
+    "en": "Use spray bottle",
+    "tr": "Sprey şişesi kullan"
+  },
+  {
+    "id": "3723148423168",
+    "key": "invalid_soil_type",
+    "en": "Invalid soil type",
+    "tr": "Geçersiz toprak türü"
+  },
+  {
+    "id": "3901129519104",
+    "key": "police_nearby",
+    "en": "Police are nearby!",
+    "tr": "Yakında polis var!"
+  },
+  {
+    "id": "10197283474759680",
+    "key": "plant_fully_grown",
+    "en": "Fully grown",
+    "tr": "Tamamen büyüdü"
+  },
+  {
+    "id": "10238833244233728",
+    "key": "item_wont_fit_in_inventory",
+    "en": "Item won't fit in inventory",
+    "tr": "Eşya envantere sığmıyor"
+  },
+  {
+    "id": "10238946834374656",
+    "key": "entity_contains_items",
+    "en": "Contains items",
+    "tr": "İçinde eşyalar var"
+  },
+  {
+    "id": "10239119199297536",
+    "key": "entity_contains_trash",
+    "en": "Contains trash",
+    "tr": "İçinde çöp var"
+  }
+]

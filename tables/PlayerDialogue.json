@@ -1,0 +1,209 @@
+[
+  {
+    "id": "4197478400",
+    "key": "yes",
+    "en": "Yes",
+    "tr": "Evet"
+  },
+  {
+    "id": "4226838528",
+    "key": "nevermind",
+    "en": "Never mind",
+    "tr": "Boş ver"
+  },
+  {
+    "id": "4256198656",
+    "key": "need_to_trade_items",
+    "en": "I need to trade some items",
+    "tr": "Bazı eşyaları takas etmem lazım"
+  },
+  {
+    "id": "4285558784",
+    "key": "offer_free_sample",
+    "en": "Can I interest you in a free sample?",
+    "tr": "Ücretsiz numuneye ilgi duyar mısın?"
+  },
+  {
+    "id": "4314918912",
+    "key": "complete_deal",
+    "en": "[Complete deal]",
+    "tr": "[Anlaşmayı tamamla]"
+  },
+  {
+    "id": "4344279040",
+    "key": "offer_deal",
+    "en": "You wanna buy something?",
+    "tr": "Bir şey satın almak ister misin?"
+  },
+  {
+    "id": "4373639168",
+    "key": "make_offer_to_customer",
+    "en": "[Make an offer]",
+    "tr": "[Teklif yap]"
+  },
+  {
+    "id": "4402999296",
+    "key": "ask_customer_to_follow",
+    "en": "Follow me, I need to grab it first",
+    "tr": "Peşimden gel, önce gidip alayım"
+  },
+  {
+    "id": "4432359424",
+    "key": "dismiss_customer",
+    "en": "Get out of here",
+    "tr": "Defol buradan"
+  },
+  {
+    "id": "4461719552",
+    "key": "dealer_ask_recruit",
+    "en": "Do you want to work for me as a distributor?",
+    "tr": "Benim için dağıtıcı olarak çalışmak ister misin?"
+  },
+  {
+    "id": "4491079680",
+    "key": "ask_how_to_assign_customers",
+    "en": "How do I assign customers to you?",
+    "tr": "Sana nasıl müşteri atarım?"
+  },
+  {
+    "id": "4520439808",
+    "key": "collect_dealer_earnings",
+    "en": "I need to collect the earnings ({Amount})",
+    "tr": "Kazancı toplamam lazım ({Amount})",
+    "tags": [
+      "{Amount}"
+    ]
+  },
+  {
+    "id": "4549799936",
+    "key": "ask_why_not_working",
+    "en": "Why aren't you working?",
+    "tr": "Neden çalışmıyorsun?"
+  },
+  {
+    "id": "4579160064",
+    "key": "transfer_employee",
+    "en": "I need to transfer you to another property",
+    "tr": "Seni başka bir mülke transfer etmem lazım"
+  },
+  {
+    "id": "4608520192",
+    "key": "fire_employee",
+    "en": "Your services are no longer required.",
+    "tr": "Artık hizmetlerine ihtiyaç yok."
+  },
+  {
+    "id": "4637880320",
+    "key": "car_stuck",
+    "en": "My vehicle is stuck",
+    "tr": "Aracım sıkıştı"
+  },
+  {
+    "id": "4667240448",
+    "key": "request_repaint",
+    "en": "I'd like to repaint my vehicle",
+    "tr": "Aracımı yeniden boyatmak istiyorum"
+  },
+  {
+    "id": "4696600576",
+    "key": "ming_buy_room",
+    "en": "I'd like to buy the room",
+    "tr": "Odayı satın almak istiyorum"
+  },
+  {
+    "id": "4725960704",
+    "key": "ming_remind_location",
+    "en": "Where is my room?",
+    "tr": "Odam nerede?"
+  },
+  {
+    "id": "4755320832",
+    "key": "ask_buy_sewer_key",
+    "en": "I want to buy a sewer key",
+    "tr": "Bir kanalizasyon anahtarı satın almak istiyorum"
+  },
+  {
+    "id": "4784680960",
+    "key": "ask_has_sewer_key",
+    "en": "Do you have a sewer key?",
+    "tr": "Sende kanalizasyon anahtarı var mı?"
+  },
+  {
+    "id": "8017230305419264",
+    "key": "generic_ask_to_buy",
+    "en": "I'd like to buy something",
+    "tr": "Bir şey satın almak istiyorum"
+  },
+  {
+    "id": "8017687346143232",
+    "key": "get_tattoo",
+    "en": "I'd like to get a tattoo",
+    "tr": "Dövme yaptırmak istiyorum"
+  },
+  {
+    "id": "8017750986317824",
+    "key": "get_hair_cut",
+    "en": "I'd like to get a haircut",
+    "tr": "Saç kestirmek istiyorum"
+  },
+  {
+    "id": "8018145997479936",
+    "key": "ask_where_sewer_key",
+    "en": "Do you know where I can get a sewer key?",
+    "tr": "Kanalizasyon anahtarını nereden alabileceğimi biliyor musun?"
+  },
+  {
+    "id": "8018276331282432",
+    "key": "access_manor_tunnel",
+    "en": "I need to access the tunnel under Hyland Manor",
+    "tr": "Hyland Manor'un altındaki tünele erişmem lazım"
+  },
+  {
+    "id": "8018541155442688",
+    "key": "ask_hire_employee",
+    "en": "I want to recruit an employee",
+    "tr": "Bir çalışan işe almak istiyorum"
+  },
+  {
+    "id": "8018813462241280",
+    "key": "ask_armsdealer_wire_up_explosives",
+    "en": "Can you wire up some explosives for me?",
+    "tr": "Benim için patlayıcıları hazırlayabilir misin?"
+  },
+  {
+    "id": "8019116832055296",
+    "key": "notify_armsdealer_thief_dead",
+    "en": "I dealt with the thief who kept stealing your supplies",
+    "tr": "Sürekli malzemelerini çalan hırsızla ilgilendim"
+  },
+  {
+    "id": "8019418050191360",
+    "key": "pawn_something",
+    "en": "I'd like to pawn something",
+    "tr": "Bir şey rehin vermek istiyorum"
+  },
+  {
+    "id": "8019453617889280",
+    "key": "ask_about_explosives",
+    "en": "Theoretically, if someone needed explosives, could you help with that?",
+    "tr": "Teoride, birinin patlayıcıya ihtiyacı olsa bu konuda yardım edebilir misin?"
+  },
+  {
+    "id": "8019701559975936",
+    "key": "got_requested_item",
+    "en": "I've got what you asked for",
+    "tr": "İstediğin şey bende var"
+  },
+  {
+    "id": "8019915595309056",
+    "key": "ask_buy_skateboard",
+    "en": "I'd like to buy a skateboard",
+    "tr": "Bir kaykay satın almak istiyorum"
+  },
+  {
+    "id": "9752045702602752",
+    "key": "rent_motel_room",
+    "en": "I need a room.",
+    "tr": "Bir odaya ihtiyacım var."
+  }
+]

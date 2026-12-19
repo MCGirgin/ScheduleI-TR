@@ -1,0 +1,92 @@
+[
+  {
+    "id": "4197478400",
+    "key": "assign_grow_containers",
+    "en": "You can use your management clipboards to assign me pots, growing racks, etc.",
+    "tr": "Yönetim panolarını kullanarak bana saksı, yetiştirme rafı vb. atayabilirsin."
+  },
+  {
+    "id": "4226838528",
+    "key": "assign_stations",
+    "en": "You can use your management clipboards to assign stations to me.",
+    "tr": "Yönetim panolarını kullanarak bana istasyon atayabilirsin."
+  },
+  {
+    "id": "4256198656",
+    "key": "assign_stations_or_routes",
+    "en": "You can use your management clipboards to assign stations or routes to me.",
+    "tr": "Yönetim panolarını kullanarak bana istasyon veya rota atayabilirsin."
+  },
+  {
+    "id": "4285558784",
+    "key": "assign_trash_cans",
+    "en": "You can use your management clipboards to assign trash cans to me.",
+    "tr": "Yönetim panolarını kullanarak bana çöp kutusu atayabilirsin."
+  },
+  {
+    "id": "4314918912",
+    "key": "assign_locker",
+    "en": "You can use your management clipboard to assign me a locker.",
+    "tr": "Yönetim panonu kullanarak bana bir dolap atayabilirsin."
+  },
+  {
+    "id": "4344279040",
+    "key": "place_cash_in_locker",
+    "en": "You can place cash in my locker.",
+    "tr": "Dolabıma nakit koyabilirsin."
+  },
+  {
+    "id": "4373639168",
+    "key": "stock_assigned_stations",
+    "en": "I need one of my assigned stations to have enough product and packaging to get to work.",
+    "tr": "Çalışmaya başlamam için atanmış istasyonlarımdan birinde yeterli ürün ve ambalaj olması lazım."
+  },
+  {
+    "id": "4402999296",
+    "key": "add_soil_to_supplies",
+    "en": "Make sure there's soil in my supplies stash.",
+    "tr": "Malzeme zulamda toprak olduğundan emin ol."
+  },
+  {
+    "id": "4432359424",
+    "key": "assign_supplies_with_soil",
+    "en": "Use your management clipboard to assign a supplies stash to me, then make sure there's soil in it.",
+    "tr": "Yönetim panonu kullanarak bana bir malzeme zulası ata ve içinde toprak olduğundan emin ol."
+  },
+  {
+    "id": "4461719552",
+    "key": "add_seeds_to_supplies",
+    "en": "Make sure I have the right seeds in my supplies stash.",
+    "tr": "Malzeme zulamda doğru tohumlar olduğundan emin ol."
+  },
+  {
+    "id": "4491079680",
+    "key": "assign_supplies_with_seeds",
+    "en": "Use your management clipboards to assign a supplies stash to me, and make sure it contains the right seeds.",
+    "tr": "Yönetim panolarını kullanarak bana bir malzeme zulası ata ve içinde doğru tohumlar olduğundan emin ol."
+  },
+  {
+    "id": "4520439808",
+    "key": "add_shroom_spawn_to_supplies",
+    "en": "Make sure I have shroom spawn in my supplies stash.",
+    "tr": "Malzeme zulamda miselyum olduğundan emin ol."
+  },
+  {
+    "id": "4549799936",
+    "key": "assign_supplies_with_shroom_spawn",
+    "en": "Use your management clipboards to assign a supplies stash to me, and make sure it contains shroom spawn.",
+    "tr": "Yönetim panolarını kullanarak bana bir malzeme zulası ata ve içinde miselyum olduğundan emin ol."
+  },
+  {
+    "id": "4579160064",
+    "key": "assign_pot_destinations",
+    "en": "Use your management clipboard to assign a destination for each of my pots, and make sure the destination isn't full.",
+    "tr": "Yönetim panonu kullanarak her saksım için bir hedef ata ve hedefin dolu olmadığından emin ol."
+  },
+  {
+    "id": "4608520192",
+    "key": "assign_mushroom_bed_destinations",
+    "en": "Use your management clipboard to assign a destination for each of my mushroom beds, and make sure the destination isn't full.",
+    "tr": "Yönetim panonu kullanarak her mantar yatağım için bir hedef ata ve hedefin dolu olmadığından emin ol."
+  }
+]

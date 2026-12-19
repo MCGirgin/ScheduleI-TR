@@ -1,0 +1,34 @@
+[
+  {
+    "id": "152994570240",
+    "key": "title",
+    "en": "Body Search",
+    "tr": "Üst Araması"
+  },
+  {
+    "id": "354170167296",
+    "key": "instruction",
+    "en": "Press and hold an item to conceal it",
+    "tr": "Bir eşyayı gizlemek için basılı tut"
+  },
+  {
+    "id": "888507719680",
+    "key": "tutorial",
+    "en": "The officer will search your inventory from <color=#62BDFF>left to right</color>.\n\n<color=#62BDFF>Press and hold</color> an item to <color=#62BDFF>conceal</color> it. You can only conceal one item at a time.",
+    "tr": "Memur envanterini <color=#62BDFF>soldan sağa</color> arayacak.\n\nBir eşyayı <color=#62BDFF>gizlemek</color> için <color=#62BDFF>basılı tut</color>. Aynı anda yalnızca bir eşyayı gizleyebilirsin.",
+    "tags": [
+      "<color=#62BDFF>",
+      "</color>",
+      "<color=#62BDFF>",
+      "</color>",
+      "<color=#62BDFF>",
+      "</color>"
+    ]
+  },
+  {
+    "id": "1261049995264",
+    "key": "short_tutorial",
+    "en": "Conceal illicit item",
+    "tr": "Yasa dışı eşyayı gizle"
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "id": "689555103744",
+    "key": "potential_value",
+    "en": "Potential value: {Min} - {Max}",
+    "tr": "Potansiyel değer: {Min} - {Max}",
+    "tags": [
+      "{Min}",
+      "{Max}"
+    ]
+  },
+  {
+    "id": "831985278976",
+    "key": "insert_items",
+    "en": "Insert items for appraisal (legal items only)",
+    "tr": "Değerleme için eşya koy (yalnızca yasal eşyalar)"
+  },
+  {
+    "id": "1070527930368",
+    "key": "accept_or_counter",
+    "en": "Accept the offer or counter",
+    "tr": "Teklifi kabul et veya karşı teklif ver"
+  },
+  {
+    "id": "1284793950208",
+    "key": "button_counter",
+    "en": "Counter",
+    "tr": "Karşı Teklif"
+  },
+  {
+    "id": "1373893550080",
+    "key": "micks_temper",
+    "en": "Mick's Temper",
+    "tr": "Mick'in Öfkesi"
+  },
+  {
+    "id": "431362854084608",
+    "key": "pawn_shop_blocked",
+    "en": "{Name} doesn't want to do business with you right now.",
+    "tr": "{Name} şu anda seninle iş yapmak istemiyor.",
+    "tags": [
+      "{Name}"
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "3832573952",
+    "key": "564dac16-9e3f-4695-bdc3-fe21a270e568",
+    "en": "Hmmm... I guess there's some <color=red>RDX</color> down at the plant. That would definitely get the job done.",
+    "tr": "Hmmm... Sanırım fabrikada biraz <color=red>RDX</color> vardır. İşi kesinlikle halleder.",
+    "tags": [
+      "<color=red>",
+      "</color>"
+    ]
+  },
+  {
+    "id": "3857739776",
+    "key": "2acc8df5-8ebe-41bc-801d-2b86cf7f876c",
+    "en": "You'd need some heavy paperwork to get your hands on any of that stuff. Unless we could work out a special deal... ",
+    "tr": "O şeylerden alabilmek için epey ağır evrak işi gerekir. Özel bir anlaşma yapamazsak tabii..."
+  },
+  {
+    "id": "3857739777",
+    "key": "3980dc89-2705-441e-8a5b-eb4ce812d11c",
+    "en": "Let's say, <color=blue>20 grams of the white stuff</color>. Pure - no additives or shit. You bring me that, and you've got your RDX.",
+    "tr": "Diyelim ki, <color=blue>20 gram beyaz şey</color>. Saf - katkı maddesi falan yok. Bunu bana getir, RDX senin olsun.",
+    "tags": [
+      "<color=blue>",
+      "</color>"
+    ]
+  },
+  {
+    "id": "3857739778",
+    "key": "3980dc89-2705-441e-8a5b-eb4ce812d11c/a50c95d1-9efc-44d7-88a9-68945ef42c30",
+    "en": "I'll think about it",
+    "tr": "Düşüneceğim"
+  }
+]

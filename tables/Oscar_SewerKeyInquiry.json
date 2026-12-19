@@ -1,0 +1,30 @@
+[
+  {
+    "id": "3794825216",
+    "key": "adee36c1-d1b1-4e20-8636-40666bdc706e",
+    "en": "Hmm... Oscar seen one lying around somewhere in <color=blue>{Region}</color> I think...",
+    "tr": "Hmm... Oscar <color=blue>{Region}</color> içinde bir yerde bir tane gördü sanırım...",
+    "tags": [
+      "<color=blue>",
+      "</color>",
+      "{Region}"
+    ]
+  },
+  {
+    "id": "3815796736",
+    "key": "7cd9db1b-81c5-4fb3-bb7c-855c22043e88",
+    "en": "Oh! And I remember hearing <color=blue>{NpcDescription}</color> has one! Sorry, Oscar isn't very good with names. Hope this helps.",
+    "tr": "Ah! Ve duyduğuma göre <color=blue>{NpcDescription}</color> kişisinde bir tane varmış! Kusura bakma, Oscar isimlerde pek iyi değil. Umarım işe yarar.",
+    "tags": [
+      "<color=blue>",
+      "</color>",
+      "{NpcDescription}"
+    ]
+  },
+  {
+    "id": "3815796737",
+    "key": "7cd9db1b-81c5-4fb3-bb7c-855c22043e88/d1cd11a8-0297-4bd8-9b83-cf8c1b7d255c",
+    "en": "Thanks",
+    "tr": "Sağ ol"
+  }
+]

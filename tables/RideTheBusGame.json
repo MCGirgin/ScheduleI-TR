@@ -1,0 +1,123 @@
+[
+  {
+    "id": "17229180928",
+    "key": "ride_the_bus_title",
+    "en": "Ride the Bus",
+    "tr": "Otobüse Bin"
+  },
+  {
+    "id": "20974694400",
+    "key": "waiting_for_players.Description",
+    "en": "Waiting for players... ({Current}/{Max})",
+    "tr": "Oyuncular bekleniyor... ({Current}/{Max})",
+    "tags": [
+      "{Current}",
+      "{Max}"
+    ]
+  },
+  {
+    "id": "21004054528",
+    "key": "red_or_black.Description",
+    "en": "Predict if the next card will be red or black.\nYou can also forfeit and cash out.",
+    "tr": "Sıradaki kartın kırmızı mı siyah mı olacağını tahmin et.\nPas geçip kazancını da alabilirsin."
+  },
+  {
+    "id": "21033414656",
+    "key": "higher_or_lower.Description",
+    "en": "Predict if the next card will be higher or lower than the previous card.\nYou can also forfeit and cash out.",
+    "tr": "Sıradaki kartın önceki karttan yüksek mi düşük mü olacağını tahmin et.\nPas geçip kazancını da alabilirsin."
+  },
+  {
+    "id": "21062774784",
+    "key": "inside_or_outside.Description",
+    "en": "Predict if the next card will be inside or outside the previous two cards (Ace counts as 11).\nYou can also forfeit and cash out.",
+    "tr": "Sıradaki kartın önceki iki kartın arasında mı dışında mı olacağını tahmin et (As 11 sayılır).\nPas geçip kazancını da alabilirsin."
+  },
+  {
+    "id": "21092134912",
+    "key": "suit.Description",
+    "en": "Predict the suit of the next card.\nYou can also forfeit and cash out.",
+    "tr": "Sıradaki kartın türünü tahmin et.\nPas geçip kazancını da alabilirsin."
+  },
+  {
+    "id": "21121495040",
+    "key": "red_or_black.Question",
+    "en": "What will the next card be?",
+    "tr": "Sıradaki kart ne olacak?"
+  },
+  {
+    "id": "21150855168",
+    "key": "higher_or_lower.Question",
+    "en": "Will the next card be higher or lower?",
+    "tr": "Sıradaki kart yüksek mi düşük mü olacak?"
+  },
+  {
+    "id": "21180215296",
+    "key": "inside_or_outside.Question",
+    "en": "Will the next card be inside or outside?",
+    "tr": "Sıradaki kart içeride mi dışarıda mı olacak?"
+  },
+  {
+    "id": "21209575424",
+    "key": "suit.Question",
+    "en": "What will the suit of the next card be?",
+    "tr": "Sıradaki kartın türü ne olacak?"
+  },
+  {
+    "id": "2121293393920",
+    "key": "button_higher",
+    "en": "Higher",
+    "tr": "Yüksek"
+  },
+  {
+    "id": "2145985261568",
+    "key": "button_lower",
+    "en": "Lower",
+    "tr": "Düşük"
+  },
+  {
+    "id": "2158983409664",
+    "key": "button_inside_range",
+    "en": "Inside",
+    "tr": "İçeride"
+  },
+  {
+    "id": "2184765796352",
+    "key": "button_outside_range",
+    "en": "Outside",
+    "tr": "Dışarıda"
+  },
+  {
+    "id": "2322510934016",
+    "key": "forfeit_collect",
+    "en": "Forfeit and collect {Amount}",
+    "tr": "Pas geç ve {Amount} al",
+    "tags": [
+      "{Amount}"
+    ]
+  },
+  {
+    "id": "4158986940416",
+    "key": "ride_the_bus.Description",
+    "en": "Predict the next card to multiply your winnings!",
+    "tr": "Kazancını katlamak için sıradaki kartı tahmin et!"
+  },
+  {
+    "id": "4856835239936",
+    "key": "answer_correct",
+    "en": "Correct!",
+    "tr": "Doğru!"
+  },
+  {
+    "id": "4870563196928",
+    "key": "current_bet_multiplier",
+    "en": "Bet Multiplier",
+    "tr": "Bahis Çarpanı"
+  },
+  {
+    "id": "4955825008640",
+    "key": "better_luck_next_time",
+    "en": "Better luck next time...",
+    "tr": "Belki bir dahaki sefere..."
+  }
+]

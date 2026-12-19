@@ -1,0 +1,143 @@
+[
+  {
+    "id": "153057521664",
+    "key": "Employee/greeting/0",
+    "en": "Hello boss",
+    "tr": "Merhaba patron"
+  },
+  {
+    "id": "153082687489",
+    "key": "Employee/no_locker/0",
+    "en": "I haven't been assigned a locker.",
+    "tr": "Bana dolap atanmadı."
+  },
+  {
+    "id": "153082687490",
+    "key": "Employee/no_locker_fix/0",
+    "en": "You can use your management clipboard to assign me a locker.",
+    "tr": "Yönetim panonu kullanarak bana bir dolap atayabilirsin."
+  },
+  {
+    "id": "153082687491",
+    "key": "Employee/shift_over/0",
+    "en": "Sorry boss, my shift ends at {ShiftEndTime}.",
+    "tr": "Kusura bakma patron, vardiyam {ShiftEndTime} saatinde bitiyor.",
+    "tags": [
+      "{ShiftEndTime}"
+    ]
+  },
+  {
+    "id": "153082687492",
+    "key": "Employee/unpaid/0",
+    "en": "I haven't been paid to work today.",
+    "tr": "Bugün çalıştığım için ödeme almadım."
+  },
+  {
+    "id": "153082687493",
+    "key": "Employee/unpaid_fix/0",
+    "en": "You can place cash in my locker.",
+    "tr": "Dolabıma nakit koyabilirsin."
+  },
+  {
+    "id": "153082687494",
+    "key": "Employee/no_tasks_assigned/0",
+    "en": "I haven't been assigned any tasks.",
+    "tr": "Bana hiçbir görev atanmadı."
+  },
+  {
+    "id": "153082687495",
+    "key": "Employee/no_tasks_assigned_fix/0",
+    "en": "You can use your management clipboard to assign me tasks.",
+    "tr": "Yönetim panonu kullanarak bana görev atayabilirsin."
+  },
+  {
+    "id": "153082687496",
+    "key": "Employee/nothing_to_do/0",
+    "en": "There's nothing for me to do right now.",
+    "tr": "Şu an benim yapacağım bir şey yok."
+  },
+  {
+    "id": "153082687497",
+    "key": "Employee/assign_stash_and_provide_item/0",
+    "en": "Use your management clipboard to assign me a supplies stash, and make sure it contains {Item}.",
+    "tr": "Yönetim panonu kullanarak bana bir malzeme zulası ata ve içinde {Item} olduğundan emin ol.",
+    "tags": [
+      "{Item}"
+    ]
+  },
+  {
+    "id": "153082687498",
+    "key": "Employee/put_item_in_stash/0",
+    "en": "Make sure my supplies stash contains {Item}.",
+    "tr": "Malzeme zulamda {Item} olduğundan emin ol.",
+    "tags": [
+      "{Item}"
+    ]
+  },
+  {
+    "id": "153082687499",
+    "key": "Employee/botanist_no_soil/0",
+    "en": "There's an empty pot, but I don't have any soil for it.",
+    "tr": "Boş bir saksı var ama onun için hiç toprağım yok."
+  },
+  {
+    "id": "153082687500",
+    "key": "Employee/botanist_no_seeds/0",
+    "en": "There's a pot ready for sowing, but I don't have any seeds for it.",
+    "tr": "Ekime hazır bir saksı var ama onun için hiç tohumum yok."
+  },
+  {
+    "id": "153082687501",
+    "key": "Employee/botanist_no_shroom_spawn/0",
+    "en": "There's a free mushroom bed, but I don't have any shroom spawn for it.",
+    "tr": "Boş bir mantar yatağı var ama onun için hiç miselyumum yok."
+  },
+  {
+    "id": "153082687502",
+    "key": "Employee/entity_ready_for_harvest_but_no_destination/0",
+    "en": "There's a {Entity} ready for harvest, but it doesn't have a destination, or its destination is full.",
+    "tr": "Hasada hazır bir {Entity} var ama hedefi yok ya da hedefi dolu.",
+    "tags": [
+      "{Entity}"
+    ]
+  },
+  {
+    "id": "153082687503",
+    "key": "Employee/entity_ready_for_harvest_but_no_destination_fix/0",
+    "en": "Make sure the {Entity} destination is assigned and has enough space.",
+    "tr": "{Entity} hedefinin atandığından ve yeterli yeri olduğundan emin ol.",
+    "tags": [
+      "{Entity}"
+    ]
+  },
+  {
+    "id": "188654579712",
+    "key": "Employee/greeting/1",
+    "en": "Hi boss",
+    "tr": "Merhaba patron"
+  },
+  {
+    "id": "2630070857728",
+    "key": "Employee/botanist_no_soil_fix/0",
+    "en": "Make sure my supplies stash contains the right type of soil.",
+    "tr": "Malzeme zulamda doğru türde toprak olduğundan emin ol."
+  },
+  {
+    "id": "2630079246336",
+    "key": "Employee/botanist_no_seeds_fix/0",
+    "en": "Make sure my supplies stash contains the right type of seed.",
+    "tr": "Malzeme zulamda doğru türde tohum olduğundan emin ol."
+  },
+  {
+    "id": "2630079246337",
+    "key": "Employee/botanist_no_shroom_spawn_fix/0",
+    "en": "Make sure my supplies stash contains shroom spawn.",
+    "tr": "Malzeme zulamda miselyum olduğundan emin ol."
+  },
+  {
+    "id": "21321610580451328",
+    "key": "Employee/confirm_transfer/0",
+    "en": "Ok boss, I'll transfer to that location shortly.",
+    "tr": "Tamam patron, kısa süre içinde o konuma transfer olacağım."
+  }
+]

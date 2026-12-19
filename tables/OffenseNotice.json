@@ -1,0 +1,26 @@
+[
+  {
+    "id": "130710233088",
+    "key": "offense_notice_title",
+    "en": "Offense Notice",
+    "tr": "Suç Bildirimi"
+  },
+  {
+    "id": "368724402176",
+    "key": "convicted_of",
+    "en": "You have been convicted of the following:",
+    "tr": "Aşağıdaki suçlardan mahkum edildin:"
+  },
+  {
+    "id": "409409150976",
+    "key": "penalty",
+    "en": "Penalty:",
+    "tr": "Ceza:"
+  },
+  {
+    "id": "440186953728",
+    "key": "police_chief",
+    "en": "Police Chief",
+    "tr": "Polis Şefi"
+  }
+]

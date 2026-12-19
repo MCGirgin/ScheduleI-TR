@@ -1,0 +1,12 @@
+[
+  {
+    "id": "7678713856",
+    "key": "wage_explanation",
+    "en": "{Name} will draw a daily wage of {Amount} from here.",
+    "tr": "{Name}, buradan günlük {Amount} ücret çekecek.",
+    "tags": [
+      "{Name}",
+      "{Amount}"
+    ]
+  }
+]

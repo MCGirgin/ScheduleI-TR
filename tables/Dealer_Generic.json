@@ -1,0 +1,41 @@
+[
+  {
+    "id": "3778048000",
+    "key": "d619c69a-f4f3-4b8b-ac62-36a6e0242fd9",
+    "en": "Hey, boss.",
+    "tr": "Selam, patron."
+  },
+  {
+    "id": "3799019520",
+    "key": "d619c69a-f4f3-4b8b-ac62-36a6e0242fd9/835bd294-596e-4d21-b7ad-835d67b3f04f",
+    "en": "I need to manage your deals",
+    "tr": "Anlaşmalarını yönetmem lazım"
+  },
+  {
+    "id": "3799019521",
+    "key": "d619c69a-f4f3-4b8b-ac62-36a6e0242fd9/46fcef17-5503-4a8e-ad8a-b5353cdf3d65",
+    "en": "I need to trade some items with you",
+    "tr": "Seninle birkaç eşya takas etmem lazım"
+  },
+  {
+    "id": "3799019522",
+    "key": "d619c69a-f4f3-4b8b-ac62-36a6e0242fd9/ceb95846-9ea9-43e3-9924-37cc93a17274",
+    "en": "I'd like to collect your earnings ({Amount})",
+    "tr": "Kazancını ({Amount}) toplamak istiyorum",
+    "tags": [
+      "{Amount}"
+    ]
+  },
+  {
+    "id": "3799019523",
+    "key": "d619c69a-f4f3-4b8b-ac62-36a6e0242fd9/5eb8533f-7c66-487e-aa15-da1b13198e78",
+    "en": "Nevermind",
+    "tr": "Boş ver"
+  },
+  {
+    "id": "3799019524",
+    "key": "da0e07ec-8f4d-49c0-a01f-95eaaf042a0b",
+    "en": "Sure, here's the money.",
+    "tr": "Tabii, buyur para."
+  }
+]

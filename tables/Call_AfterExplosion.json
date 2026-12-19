@@ -1,0 +1,40 @@
+[
+  {
+    "id": "3312205824",
+    "key": "0",
+    "en": "Well shit... that ain't ideal.",
+    "tr": "Hassiktir... bu hiç ideal değil."
+  },
+  {
+    "id": "3324788736",
+    "key": "1",
+    "en": "There's a powerful cartel in town, the <h1>Benzies family.</h> I figured they'd eventually be a problem, but didn't think they'd find you this quickly...",
+    "tr": "Kasabada güçlü bir kartel var, <h1>Benzies ailesi.</h> Eninde sonunda sorun olacaklarını biliyordum ama seni bu kadar çabuk bulacaklarını düşünmemiştim...",
+    "tags": [
+      "<h1>",
+      "</h>"
+    ]
+  },
+  {
+    "id": "3324788737",
+    "key": "2",
+    "en": "Looks like you're gonna need somewhere low-key to stay for a while. Head over to the <h1>motel</h> and ask about getting a room.",
+    "tr": "Görünüşe göre bir süre düşük profil takılacağın bir yere ihtiyacın olacak. <h1>Motele</h> git ve bir oda ayarlamayı sor.",
+    "tags": [
+      "<h1>",
+      "</h>"
+    ]
+  },
+  {
+    "id": "3324788738",
+    "key": "3",
+    "en": "After that, you'll be needing some new equipment. There's a hardware store just northeast of the motel. Grab a <h1>grow tent, soil</h>, and <h1>watering can.</h>",
+    "tr": "Ondan sonra yeni ekipmana ihtiyacın olacak. Motelin hemen kuzeydoğusunda bir hırdavatçı var. Bir <h1>yetiştirme çadırı, toprak</h> ve <h1>sulama kabı</h> al.",
+    "tags": [
+      "<h1>",
+      "</h>",
+      "<h1>",
+      "</h>"
+    ]
+  }
+]

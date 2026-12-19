@@ -1,0 +1,32 @@
+[
+  {
+    "id": "12716072960",
+    "key": "tattoo_shop",
+    "en": "Tattoo Shop",
+    "tr": "Dövme Dükkanı"
+  },
+  {
+    "id": "163325140992",
+    "key": "category_face_tattoos",
+    "en": "Face",
+    "tr": "Yüz"
+  },
+  {
+    "id": "201510084608",
+    "key": "category_chest_tattoos",
+    "en": "Chest",
+    "tr": "Göğüs"
+  },
+  {
+    "id": "237061005312",
+    "key": "category_left_arm_tattoos",
+    "en": "Left Arm",
+    "tr": "Sol Kol"
+  },
+  {
+    "id": "276072226816",
+    "key": "category_right_arm_tattoos",
+    "en": "Right Arm",
+    "tr": "Sağ Kol"
+  }
+]

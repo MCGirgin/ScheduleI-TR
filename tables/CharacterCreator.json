@@ -1,0 +1,182 @@
+[
+  {
+    "id": "801559797760",
+    "key": "customize_appearance",
+    "en": "Customize Appearance",
+    "tr": "Görünümü Özelleştir"
+  },
+  {
+    "id": "829909098496",
+    "key": "category_body",
+    "en": "Body",
+    "tr": "Vücut"
+  },
+  {
+    "id": "849681047552",
+    "key": "category_hair",
+    "en": "Hair",
+    "tr": "Saç"
+  },
+  {
+    "id": "874557464576",
+    "key": "category_face",
+    "en": "Face",
+    "tr": "Yüz"
+  },
+  {
+    "id": "890449682432",
+    "key": "category_eyes",
+    "en": "Eyes",
+    "tr": "Gözler"
+  },
+  {
+    "id": "905830195200",
+    "key": "category_eyebrows",
+    "en": "Eyebrows",
+    "tr": "Kaşlar"
+  },
+  {
+    "id": "937958563840",
+    "key": "category_clothing",
+    "en": "Clothing",
+    "tr": "Kıyafet"
+  },
+  {
+    "id": "962851758080",
+    "key": "category_finalize",
+    "en": "Finalize",
+    "tr": "Tamamla"
+  },
+  {
+    "id": "2198258835456",
+    "key": "gender",
+    "en": "Gender",
+    "tr": "Cinsiyet"
+  },
+  {
+    "id": "2358992953344",
+    "key": "button_male",
+    "en": "Male",
+    "tr": "Erkek"
+  },
+  {
+    "id": "2369839423488",
+    "key": "button_female",
+    "en": "Female",
+    "tr": "Kadın"
+  },
+  {
+    "id": "2383777095680",
+    "key": "weight",
+    "en": "Weight",
+    "tr": "Kilo"
+  },
+  {
+    "id": "2397496664064",
+    "key": "skin_color",
+    "en": "Skin Color",
+    "tr": "Ten Rengi"
+  },
+  {
+    "id": "2452756619264",
+    "key": "hair_style",
+    "en": "Hair Style",
+    "tr": "Saç Stili"
+  },
+  {
+    "id": "2468095188992",
+    "key": "hair_color",
+    "en": "Hair Color",
+    "tr": "Saç Rengi"
+  },
+  {
+    "id": "2563712737280",
+    "key": "facial_hair",
+    "en": "Facial Hair",
+    "tr": "Sakal ve Bıyık"
+  },
+  {
+    "id": "2581244928000",
+    "key": "facial_details",
+    "en": "Facial Details",
+    "tr": "Yüz Detayları"
+  },
+  {
+    "id": "2595375538176",
+    "key": "facial_detail_intensity",
+    "en": "Facial Detail Intensity",
+    "tr": "Yüz Detay Yoğunluğu"
+  },
+  {
+    "id": "2619291459584",
+    "key": "eyeball_color",
+    "en": "Eyeball Color",
+    "tr": "Göz Rengi"
+  },
+  {
+    "id": "2630276341760",
+    "key": "pupil_dilation",
+    "en": "Pupil Dilation",
+    "tr": "Göz Bebeği Genişliği"
+  },
+  {
+    "id": "2649716940800",
+    "key": "upper_eyelid_resting_position",
+    "en": "Upper Eyelid Resting Position",
+    "tr": "Üst Göz Kapağı Dinlenme Konumu"
+  },
+  {
+    "id": "2672110329856",
+    "key": "lower_eyelid_resting_position",
+    "en": "Lower Eyelid Resting Position",
+    "tr": "Alt Göz Kapağı Dinlenme Konumu"
+  },
+  {
+    "id": "2694776348672",
+    "key": "eyebrow_scale",
+    "en": "Eyebrow Scale",
+    "tr": "Kaş Boyutu"
+  },
+  {
+    "id": "2711679393792",
+    "key": "eyebrow_thickness",
+    "en": "Eyebrow Thickness",
+    "tr": "Kaş Kalınlığı"
+  },
+  {
+    "id": "2766977097728",
+    "key": "eyebrow_resting_height",
+    "en": "Eyebrow Resting Height",
+    "tr": "Kaş Dinlenme Yüksekliği"
+  },
+  {
+    "id": "2860199698432",
+    "key": "eyebrow_resting_angle",
+    "en": "Eyebrow Resting Angle",
+    "tr": "Kaş Dinlenme Açısı"
+  },
+  {
+    "id": "2966726631424",
+    "key": "clothing_top",
+    "en": "Top",
+    "tr": "Üst"
+  },
+  {
+    "id": "3088088817664",
+    "key": "clothing_bottom",
+    "en": "Bottom",
+    "tr": "Alt"
+  },
+  {
+    "id": "3117696409600",
+    "key": "clothing_shoes",
+    "en": "Shoes",
+    "tr": "Ayakkabı"
+  },
+  {
+    "id": "3167788982272",
+    "key": "confirm_appearance",
+    "en": "Confirm appearance?",
+    "tr": "Görünüm onaylansın mı?"
+  }
+]

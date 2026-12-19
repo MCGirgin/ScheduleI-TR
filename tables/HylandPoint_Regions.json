@@ -1,0 +1,44 @@
+[
+  {
+    "id": "108748857344",
+    "key": "northtown",
+    "en": "Northtown",
+    "tr": "Northtown"
+  },
+  {
+    "id": "151526563840",
+    "key": "westville",
+    "en": "Westville",
+    "tr": "Westville"
+  },
+  {
+    "id": "163954286592",
+    "key": "downtown",
+    "en": "Downtown",
+    "tr": "Şehir Merkezi"
+  },
+  {
+    "id": "200784470016",
+    "key": "docks",
+    "en": "Docks",
+    "tr": "Liman"
+  },
+  {
+    "id": "211320561664",
+    "key": "suburbia",
+    "en": "Suburbia",
+    "tr": "Suburbia"
+  },
+  {
+    "id": "236708683776",
+    "key": "uptown",
+    "en": "Uptown",
+    "tr": "Yukarı Şehir"
+  },
+  {
+    "id": "251153866752",
+    "key": "lowlands",
+    "en": "Lowlands",
+    "tr": "Ovalar"
+  }
+]

@@ -1,0 +1,208 @@
+[
+  {
+    "id": "11306462638080",
+    "key": "Curfew",
+    "en": "There is a <b>curfew</b> between {StartTime} and {EndTime}. Police will <color=red>arrest</color> you if you're seen outside.",
+    "tr": "{StartTime} ile {EndTime} arasında <b>sokağa çıkma yasağı</b> var. Dışarıda görülürsen polis seni <color=red>tutuklar</color>.",
+    "tags": [
+      "<b>",
+      "</b>",
+      "<color=red>",
+      "</color>",
+      "{StartTime}",
+      "{EndTime}"
+    ]
+  },
+  {
+    "id": "10292296708096",
+    "key": "PickUpObject",
+    "en": "Hold {InputAction_SecondaryClick} while looking at an object to pick it up.",
+    "tr": "Bir nesneye bakarken onu almak için {InputAction_SecondaryClick} tuşunu basılı tut.",
+    "tags": [
+      "{InputAction_SecondaryClick}"
+    ]
+  },
+  {
+    "id": "10063367401472",
+    "key": "ACUnitToggleMode",
+    "en": "Use {InputAction_SecondaryClick} to toggle between <color=red>heating</color> and <color=blue>cooling</color>.",
+    "tr": "<color=red>ısıtma</color> ile <color=blue>soğutma</color> arasında geçiş yapmak için {InputAction_SecondaryClick} kullan.",
+    "tags": [
+      "<color=red>",
+      "</color>",
+      "<color=blue>",
+      "</color>",
+      "{InputAction_SecondaryClick}"
+    ]
+  },
+  {
+    "id": "10194955300864",
+    "key": "DealerAvailableToHire",
+    "en": "You can now hire {Name} as a dealer.",
+    "tr": "Artık {Name} kişisini satıcı olarak işe alabilirsin.",
+    "tags": [
+      "{Name}"
+    ]
+  },
+  {
+    "id": "10308658688000",
+    "key": "SupplierUnlocked",
+    "en": "You can now buy {DrugType} supplies from {Name}.",
+    "tr": "{DrugType} malzemelerini artık {Name} kişisinden satın alabilirsin.",
+    "tags": [
+      "{DrugType}",
+      "{Name}"
+    ]
+  },
+  {
+    "id": "10251834257408",
+    "key": "MushroomTemperature",
+    "en": "Mushrooms only grow in <color=blue>cold temperatures</color>. You can use an {ItemName(acunit)} to keep an area cool.",
+    "tr": "Mantarlar yalnızca <color=blue>soğuk sıcaklıklarda</color> büyür. Bir alanı serin tutmak için {ItemName(acunit)} kullanabilirsin.",
+    "tags": [
+      "<color=blue>",
+      "</color>",
+      "{ItemName(acunit)}"
+    ]
+  },
+  {
+    "id": "10222604152832",
+    "key": "DealWindows",
+    "en": "You can complete deals at any time within the window you choose.",
+    "tr": "Anlaşmaları seçtiğin zaman aralığında istediğin zaman tamamlayabilirsin."
+  },
+  {
+    "id": "10234402729984",
+    "key": "ItemQuickMove",
+    "en": "Use {InputAction_QuickMove} to quick-move items.",
+    "tr": "Eşyaları hızlı taşımak için {InputAction_QuickMove} kullan.",
+    "tags": [
+      "{InputAction_QuickMove}"
+    ]
+  },
+  {
+    "id": "10330989162496",
+    "key": "TaskClickAndDrag",
+    "en": "Use {InputAction_PrimaryClick} to grab items.",
+    "tr": "Eşyaları tutmak için {InputAction_PrimaryClick} kullan.",
+    "tags": [
+      "{InputAction_PrimaryClick}"
+    ]
+  },
+  {
+    "id": "10344448684032",
+    "key": "WarehouseLevelRequirement",
+    "en": "Reach the rank of {RequiredRank} to access this area.",
+    "tr": "Bu alana erişmek için {RequiredRank} rütbesine ulaş.",
+    "tags": [
+      "{RequiredRank}"
+    ]
+  },
+  {
+    "id": "10270700236800",
+    "key": "OnlineBalanceDisplay",
+    "en": "Your <color=blue>online balance</color> is displayed in the top-right corner.",
+    "tr": "<color=blue>Çevrimiçi bakiyen</color> sağ üst köşede gösterilir.",
+    "tags": [
+      "<color=blue>",
+      "</color>"
+    ]
+  },
+  {
+    "id": "10181055377408",
+    "key": "CurrencyTypes",
+    "en": "Most legal shops only accept <color=blue>card</color>, while most illegal shops only take <color=green>cash</color>.",
+    "tr": "Çoğu yasal dükkan yalnızca <color=blue>kart</color> kabul eder, çoğu yasa dışı dükkan ise yalnızca <color=green>nakit</color> alır.",
+    "tags": [
+      "<color=blue>",
+      "</color>",
+      "<color=green>",
+      "</color>"
+    ]
+  },
+  {
+    "id": "15265722036224",
+    "key": "ContactsApp",
+    "en": "The <color=blue>contacts app</color> displays all customers, dealers, and suppliers in the world. A line between two characters indicates they are friends.",
+    "tr": "<color=blue>Kişiler uygulaması</color> dünyadaki tüm müşterileri, satıcıları ve tedarikçileri gösterir. İki karakter arasındaki çizgi onların arkadaş olduğunu gösterir.",
+    "tags": [
+      "<color=blue>",
+      "</color>"
+    ]
+  },
+  {
+    "id": "16467834728448",
+    "key": "FreeSamples",
+    "en": "You can unlock new customers by giving a <b>free sample</b> to a friend of an existing customer.",
+    "tr": "Mevcut bir müşterinin arkadaşına <b>ücretsiz numune</b> vererek yeni müşteriler açabilirsin.",
+    "tags": [
+      "<b>",
+      "</b>"
+    ]
+  },
+  {
+    "id": "17027828838400",
+    "key": "CustomerUnlocked",
+    "en": "You've unlocked {Name} as a customer. Customers will occasionally text you to request deals.",
+    "tr": "{Name} kişisini müşteri olarak açtın. Müşteriler ara sıra anlaşma istemek için sana mesaj atacak.",
+    "tags": [
+      "{Name}"
+    ]
+  },
+  {
+    "id": "17357299806208",
+    "key": "OpenPhone",
+    "en": "Use {InputAction_TogglePhone} to access your phone.",
+    "tr": "Telefonuna erişmek için {InputAction_TogglePhone} kullan.",
+    "tags": [
+      "{InputAction_TogglePhone}"
+    ]
+  },
+  {
+    "id": "18802254311424",
+    "key": "PhoneMap",
+    "en": "There is a <b>map</b> on your phone. Use {InputAction_OpenMap} to quickly open it.",
+    "tr": "Telefonunda bir <b>harita</b> var. Hızlıca açmak için {InputAction_OpenMap} kullan.",
+    "tags": [
+      "<b>",
+      "</b>",
+      "{InputAction_OpenMap}"
+    ]
+  },
+  {
+    "id": "19120211914752",
+    "key": "DeadDrops",
+    "en": "Dead drops take time to fulfill, depending on the size of the order. The supplier will message you when it's ready.",
+    "tr": "Gizli noktalar siparişin büyüklüğüne bağlı olarak zaman alır. Hazır olduğunda tedarikçi sana mesaj atar."
+  },
+  {
+    "id": "19344129028096",
+    "key": "ProductManagerApp",
+    "en": "Use the <b>product manager app</b> on your phone to list products for sale.",
+    "tr": "Ürünleri satışa sunmak için telefonundaki <b>ürün yöneticisi uygulamasını</b> kullan.",
+    "tags": [
+      "<b>",
+      "</b>"
+    ]
+  },
+  {
+    "id": "19798980325376",
+    "key": "PotentialCustomerArea",
+    "en": "The pink area indicates the <b>approximate position</b> of the customer.",
+    "tr": "Pembe alan müşterinin <b>yaklaşık konumunu</b> gösterir.",
+    "tags": [
+      "<b>",
+      "</b>"
+    ]
+  },
+  {
+    "id": "20140946124800",
+    "key": "DealerManagementApp",
+    "en": "Use the <b>dealer management app</b> to assign customers to dealers.",
+    "tr": "Müşterileri satıcılara atamak için <b>satıcı yönetimi uygulamasını</b> kullan.",
+    "tags": [
+      "<b>",
+      "</b>"
+    ]
+  }
+]

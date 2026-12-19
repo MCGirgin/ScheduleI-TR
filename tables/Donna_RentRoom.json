@@ -1,0 +1,29 @@
+[
+  {
+    "id": "3899682816",
+    "key": "c1b8de72-7389-4c61-9fc7-2f4f1c1c4eed",
+    "en": "Great. It'll be {Price} for the week, ok?",
+    "tr": "Harika. Haftalığı {Price}, tamam mı?",
+    "tags": [
+      "{Price}"
+    ]
+  },
+  {
+    "id": "3920654336",
+    "key": "c1b8de72-7389-4c61-9fc7-2f4f1c1c4eed/0a1619da-c09f-43f7-ab71-eef13ec19de2",
+    "en": "Deal",
+    "tr": "Anlaştık"
+  },
+  {
+    "id": "3920654337",
+    "key": "c1b8de72-7389-4c61-9fc7-2f4f1c1c4eed/05f194b5-182e-436e-95af-5f7e7e9d803f",
+    "en": "Never mind",
+    "tr": "Boş ver"
+  },
+  {
+    "id": "3920654338",
+    "key": "db33d269-e40e-482f-b201-c6d5f658d766",
+    "en": "Thank you. You're in Room 1, closest to the office.",
+    "tr": "Sağ ol. 1 numaralı odadasın, ofise en yakın olanı."
+  }
+]

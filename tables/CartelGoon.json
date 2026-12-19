@@ -1,0 +1,20 @@
+[
+  {
+    "id": "9872334848",
+    "key": "CartelGoon/ambush_start/0",
+    "en": "You're dead!",
+    "tr": "İşin bitti!"
+  },
+  {
+    "id": "64717053952",
+    "key": "CartelGoon/ambush_start/1",
+    "en": "Get over here!",
+    "tr": "Buraya gel!"
+  },
+  {
+    "id": "102709059584",
+    "key": "CartelGoon/ambush_start/2",
+    "en": "Gonna mess you up!",
+    "tr": "Ağzını burnunu kıracağım!"
+  }
+]

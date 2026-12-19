@@ -1,0 +1,83 @@
+[
+  {
+    "id": "4197478400",
+    "key": "recently_completed_deal",
+    "en": "Customer recently completed a deal",
+    "tr": "Müşteri yakın zamanda bir anlaşma tamamladı"
+  },
+  {
+    "id": "4226838528",
+    "key": "has_pending_offer",
+    "en": "Customer already has a pending deal request",
+    "tr": "Müşterinin zaten bekleyen bir anlaşma isteği var"
+  },
+  {
+    "id": "4256198656",
+    "key": "deal_recently_offered",
+    "en": "Customer has already been offered a deal",
+    "tr": "Müşteriye zaten bir anlaşma teklif edildi"
+  },
+  {
+    "id": "4285558784",
+    "key": "waiting_for_dealer",
+    "en": "Waiting for a dealer ({Name})",
+    "tr": "Bir satıcı bekleniyor ({Name})",
+    "tags": [
+      "{Name}"
+    ]
+  },
+  {
+    "id": "4314918912",
+    "key": "waiting_for_rival_dealer",
+    "en": "Waiting for a rival dealer",
+    "tr": "Rakip bir satıcı bekleniyor"
+  },
+  {
+    "id": "4344279040",
+    "key": "region_locked",
+    "en": "'{Region}' must be unlocked",
+    "tr": "'{Region}' bölgesi açılmalı",
+    "tags": [
+      "{Region}"
+    ]
+  },
+  {
+    "id": "4373639168",
+    "key": "requires_mutual_recommendation",
+    "en": "Must be recommended by a mutual connection",
+    "tr": "Ortak bir bağlantı tarafından önerilmesi gerekiyor"
+  },
+  {
+    "id": "4402999296",
+    "key": "connections_locked",
+    "en": "Must unlock one of {Name}'s connections",
+    "tr": "{Name} kişisinin bağlantılarından birini açmalısın",
+    "tags": [
+      "{Name}"
+    ]
+  },
+  {
+    "id": "4432359424",
+    "key": "mutual_relationship_too_low",
+    "en": "Mutual relationship too low",
+    "tr": "Ortak ilişki seviyesi çok düşük"
+  },
+  {
+    "id": "4461719552",
+    "key": "sample_already_offered_today",
+    "en": "{Name} has already tried a sample today",
+    "tr": "{Name} bugün zaten bir numune denedi",
+    "tags": [
+      "{Name}"
+    ]
+  },
+  {
+    "id": "326763451281408",
+    "key": "must_be_recommended",
+    "en": "Must be recommended by one of {Name}'s connections",
+    "tr": "{Name} kişisinin bağlantılarından biri tarafından önerilmesi gerekiyor",
+    "tags": [
+      "{Name}"
+    ]
+  }
+]

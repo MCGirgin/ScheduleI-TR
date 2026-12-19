@@ -1,0 +1,28 @@
+[
+  {
+    "id": "3400286208",
+    "key": "0",
+    "en": "Oscar will sell everything you need to make meth, with the exception of <h1>pseudo</h>. For that, you're gonna need to hook yourself up with a supplier.",
+    "tr": "Oscar met yapmak için ihtiyacın olan her şeyi satar, <h1>pseudo</h> hariç. Onun için kendine bir tedarikçi bulman gerekecek.",
+    "tags": [
+      "<h1>",
+      "</h>"
+    ]
+  },
+  {
+    "id": "3421257728",
+    "key": "1",
+    "en": "I don't know any pseudo suppliers, so you're on your own for this one. There ought to be someone in <h1>Westville</h> that can get you what you need.",
+    "tr": "Pseudo tedarikçisi tanımıyorum, o yüzden bu konuda yalnızsın. <h1>Westville</h> içinde ihtiyacın olanı verebilecek biri olmalı.",
+    "tags": [
+      "<h1>",
+      "</h>"
+    ]
+  },
+  {
+    "id": "3421257729",
+    "key": "2",
+    "en": "Open up your contacts app and look for a supplier in Westville. Keep unlocking customers in that region, and you'll get their attention in no time.",
+    "tr": "Kişiler uygulamanı aç ve Westville'de bir tedarikçi ara. O bölgede müşteri açmaya devam et, kısa sürede dikkatlerini çekersin."
+  }
+]

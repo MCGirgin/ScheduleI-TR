@@ -1,0 +1,99 @@
+[
+  {
+    "id": "121898000384",
+    "key": "Supplier/unlocked/0",
+    "en": "Hey, I'm {Name}. Message me if you want to buy {DrugType} supplies.",
+    "tr": "Selam, ben {Name}. {DrugType} malzemeleri almak istersen bana mesaj at.",
+    "tags": [
+      "{Name}",
+      "{DrugType}"
+    ]
+  },
+  {
+    "id": "1260328574976",
+    "key": "Supplier/dead_drop_requested/0",
+    "en": "Got it. The drop will be ready in about {Time}.",
+    "tr": "Anlaşıldı. Gizli nokta yaklaşık {Time} içinde hazır olacak.",
+    "tags": [
+      "{Time}"
+    ]
+  },
+  {
+    "id": "1996202434560",
+    "key": "Supplier/dead_drop_ready/0",
+    "en": "The dead drop is ready. You can find it {LocationDescription}.",
+    "tr": "Gizli nokta hazır. {LocationDescription} bulabilirsin.",
+    "tags": [
+      "{LocationDescription}"
+    ]
+  },
+  {
+    "id": "2089244680192",
+    "key": "Supplier/request_repayment/0",
+    "en": "You're in {Amount} debt. Please repay me via my stash when you get the chance.",
+    "tr": "{Amount} borcun var. Fırsatın olduğunda lütfen zulam üzerinden öde.",
+    "tags": [
+      "{Amount}"
+    ]
+  },
+  {
+    "id": "2484775936000",
+    "key": "Supplier/meetings_unlocked/0",
+    "en": "I'm now offering in-person meetings where you can buy larger quantities of supplies. Send me a message to organize one.",
+    "tr": "Artık yüz yüze görüşmeler sunuyorum; burada daha büyük miktarlarda malzeme alabilirsin. Ayarlamak için bana mesaj at."
+  },
+  {
+    "id": "2702565171200",
+    "key": "Supplier/agree_to_meeting/0",
+    "en": "Got it. I'll meet you {LocationDescription}",
+    "tr": "Anlaşıldı. Seninle {LocationDescription} buluşacağım",
+    "tags": [
+      "{LocationDescription}"
+    ]
+  },
+  {
+    "id": "2764179496960",
+    "key": "Supplier/meeting_greeting/0",
+    "en": "Looking for some supplies?",
+    "tr": "Malzeme mi arıyorsun?"
+  },
+  {
+    "id": "2927556026368",
+    "key": "Supplier/deliveries_unlocked/0",
+    "en": "I'm now offering deliveries. You can get supplies delivered straight to one of your properties. Use the deliveries app to order one.",
+    "tr": "Artık teslimat sunuyorum. Malzemeleri doğrudan mülklerinden birine teslim alabilirsin. Sipariş vermek için teslimatlar uygulamasını kullan."
+  },
+  {
+    "id": "3077275901952",
+    "key": "Supplier/repayment_explanation/0",
+    "en": "You can repay your debt by putting cash in my stash box. You can find it {LocationDescription}.",
+    "tr": "Borcunu zulama nakit koyarak ödeyebilirsin. Onu {LocationDescription} bulabilirsin.",
+    "tags": [
+      "{LocationDescription}"
+    ]
+  },
+  {
+    "id": "3209430032384",
+    "key": "Supplier/received_repayment/0",
+    "en": "I've received a repayment of {Amount}.",
+    "tr": "{Amount} tutarında geri ödeme aldım.",
+    "tags": [
+      "{Amount}"
+    ]
+  },
+  {
+    "id": "3281068744704",
+    "key": "Supplier/debt_cleared/0",
+    "en": "Your debt is now fully paid off.",
+    "tr": "Borcun artık tamamen ödendi."
+  },
+  {
+    "id": "3333304606720",
+    "key": "Supplier/debt_reduced/0",
+    "en": "Your debt is now {Amount}.",
+    "tr": "Borcun artık {Amount}.",
+    "tags": [
+      "{Amount}"
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "86657458176",
+    "key": "insert_product",
+    "en": "Insert {Quantity} product",
+    "tr": "{Quantity} ürün koy",
+    "tags": [
+      "{Quantity}"
+    ]
+  },
+  {
+    "id": "1881840541696",
+    "key": "item_wont_fit_in_output",
+    "en": "Item won't fit in output slot",
+    "tr": "Eşya çıkış yuvasına sığmıyor"
+  }
+]

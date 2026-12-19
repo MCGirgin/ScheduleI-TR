@@ -1,0 +1,71 @@
+[
+  {
+    "id": "7594827776",
+    "key": "category_all",
+    "en": "All",
+    "tr": "Tümü"
+  },
+  {
+    "id": "659922345984",
+    "key": "cart",
+    "en": "Cart",
+    "tr": "Sepet"
+  },
+  {
+    "id": "714746093568",
+    "key": "order_total_cost",
+    "en": "Total: {Amount}",
+    "tr": "Toplam: {Amount}",
+    "tags": [
+      "{Amount}"
+    ]
+  },
+  {
+    "id": "763349688320",
+    "key": "toggle_load_into_vehicle",
+    "en": "Load into vehicle",
+    "tr": "Araca yükle"
+  },
+  {
+    "id": "2851009978369",
+    "key": "order_wont_fit_in_inventory",
+    "en": "Order won't fit in inventory",
+    "tr": "Sipariş envantere sığmıyor"
+  },
+  {
+    "id": "2851009978370",
+    "key": "insufficient_cash",
+    "en": "Insufficient cash. Visit an ATM to withdraw cash.",
+    "tr": "Yetersiz nakit. Nakit çekmek için bir ATM'ye git."
+  },
+  {
+    "id": "2851009978371",
+    "key": "insufficient_online_balance",
+    "en": "Insufficient balance. Visit an ATM to deposit cash.",
+    "tr": "Yetersiz bakiye. Nakit yatırmak için bir ATM'ye git."
+  },
+  {
+    "id": "2851009978372",
+    "key": "vehicle_overflow",
+    "en": "Order won't fit in vehicle. Some items will be placed on the pallets.",
+    "tr": "Sipariş araca sığmıyor. Bazı eşyalar paletlere konulacak."
+  },
+  {
+    "id": "2851009978373",
+    "key": "inventory_overflow",
+    "en": "Order won't fit in inventory. Some items will be placed on the pallets.",
+    "tr": "Sipariş envantere sığmıyor. Bazı eşyalar paletlere konulacak."
+  },
+  {
+    "id": "292183746797568",
+    "key": "select_color",
+    "en": "Choose Color",
+    "tr": "Renk Seç"
+  },
+  {
+    "id": "2177811195355136",
+    "key": "out_of_stock",
+    "en": "Out of stock",
+    "tr": "Stokta yok"
+  }
+]

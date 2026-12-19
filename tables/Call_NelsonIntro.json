@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3530309632",
+    "key": "0",
+    "en": "Goddamn, good to hear your voice, buddy! Looks like our luck finally ran out - the feds have got me locked up while I wait for a trial. Glad to hear you managed to slip out, though.",
+    "tr": "Lanet olsun, sesini duymak ne güzel, dostum! Görünüşe göre sonunda şansımız tükendi - yargılamayı beklerken federaller beni kilit altına aldı. Senin kaçmayı başarmana sevindim."
+  },
+  {
+    "id": "3551281152",
+    "key": "1",
+    "en": "Back before I moved to Serena Flats, I used to live out there in Hyland Point. Not the nicest town around, but plenty of opportunity for a dru-... someone in your line of work.",
+    "tr": "Serena Flats'e taşınmadan önce Hyland Point'te yaşardım. Etrafın en güzel kasabası değil ama bir uyu-... senin mesleğinden biri için bolca fırsat var."
+  },
+  {
+    "id": "3551281153",
+    "key": "2",
+    "en": "If memory serves, I've got some cash stashed out there. It ain't much, but it'll be enough to get you back on your feet.",
+    "tr": "Hafızam beni yanıltmıyorsa orada saklı bir miktar param var. Çok değil ama seni yeniden ayağa kaldırmaya yeter."
+  },
+  {
+    "id": "3551281154",
+    "key": "3",
+    "en": "You can find it stashed near the <h1>town hall fountain, in the canal,</h> and <h1>behind the supermarket</h>. Go grab it, head back to the RV, and we'll go from there.",
+    "tr": "Onu <h1>belediye binası fıskiyesinin yakınında, kanalda,</h> ve <h1>süpermarketin arkasında</h> saklı bulabilirsin. Git al, karavana dön, gerisini oradan hallederiz.",
+    "tags": [
+      "<h1>",
+      "</h>",
+      "<h1>",
+      "</h>"
+    ]
+  }
+]

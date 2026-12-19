@@ -1,0 +1,59 @@
+[
+  {
+    "id": "4194304000",
+    "key": "none",
+    "en": "Loading...",
+    "tr": "Yükleniyor..."
+  },
+  {
+    "id": "8388608000",
+    "key": "loadingscene",
+    "en": "Loading world...",
+    "tr": "Dünya yükleniyor..."
+  },
+  {
+    "id": "12582912000",
+    "key": "initializing",
+    "en": "Initializing...",
+    "tr": "Başlatılıyor..."
+  },
+  {
+    "id": "16777216000",
+    "key": "loadingdata",
+    "en": "Loading data...",
+    "tr": "Veriler yükleniyor..."
+  },
+  {
+    "id": "20971520000",
+    "key": "spawningplayer",
+    "en": "Spawning player...",
+    "tr": "Oyuncu oluşturuluyor..."
+  },
+  {
+    "id": "25165824000",
+    "key": "waitingforhost",
+    "en": "Waiting for host to finish loading...",
+    "tr": "Oda sahibinin yüklemeyi bitirmesi bekleniyor..."
+  },
+  {
+    "id": "29360128000",
+    "key": "waitingforauth",
+    "en": "Authenticating with host...",
+    "tr": "Oda sahibiyle kimlik doğrulanıyor..."
+  },
+  {
+    "id": "33554432000",
+    "key": "syncing",
+    "en": "Syncing...",
+    "tr": "Senkronize ediliyor..."
+  },
+  {
+    "id": "37748736000",
+    "key": "syncing_task",
+    "en": "Syncing {Task}...",
+    "tr": "{Task} senkronize ediliyor...",
+    "tags": [
+      "{Task}"
+    ]
+  }
+]

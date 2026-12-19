@@ -1,0 +1,59 @@
+[
+  {
+    "id": "175970967552",
+    "key": "laundering",
+    "en": "Laundering",
+    "tr": "Para Aklama"
+  },
+  {
+    "id": "793653534720",
+    "key": "button_launder",
+    "en": "Launder",
+    "tr": "Akla"
+  },
+  {
+    "id": "1521520467968",
+    "key": "location_label",
+    "en": "Location",
+    "tr": "Konum"
+  },
+  {
+    "id": "1555997646848",
+    "key": "amount_label",
+    "en": "Amount",
+    "tr": "Tutar"
+  },
+  {
+    "id": "1604102119424",
+    "key": "time_remaining_label",
+    "en": "Time Remaining",
+    "tr": "Kalan Süre"
+  },
+  {
+    "id": "1779692462080",
+    "key": "start_new_laundering_operation_label",
+    "en": "Start Laundering Operation",
+    "tr": "Yeni Para Aklama İşlemi Başlat"
+  },
+  {
+    "id": "2229158273024",
+    "key": "no_active_operations",
+    "en": "None",
+    "tr": "Yok"
+  },
+  {
+    "id": "4415913189376",
+    "key": "business_at_capacity",
+    "en": "This business is already at max launder capacity",
+    "tr": "Bu işletme zaten maksimum para aklama kapasitesinde"
+  },
+  {
+    "id": "2537924460535808",
+    "key": "amount_laundered",
+    "en": "{Amount} Laundered",
+    "tr": "{Amount} Aklandı",
+    "tags": [
+      "{Amount}"
+    ]
+  }
+]

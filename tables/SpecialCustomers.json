@@ -1,0 +1,92 @@
+[
+  {
+    "id": "274960736256",
+    "key": "bikers.Name",
+    "en": "Bikers",
+    "tr": "Motorcular"
+  },
+  {
+    "id": "314815012864",
+    "key": "bikers.IncomingMessage",
+    "en": "The Bikers are coming to town.",
+    "tr": "Motorcular kasabaya geliyor."
+  },
+  {
+    "id": "336713474048",
+    "key": "bikers.ArrivalMessage",
+    "en": "The Bikers have arrived.",
+    "tr": "Motorcular geldi."
+  },
+  {
+    "id": "861173440512",
+    "key": "businessmen.Name",
+    "en": "Businessmen",
+    "tr": "İş Adamları"
+  },
+  {
+    "id": "893507330048",
+    "key": "businessmen.IncomingMessage",
+    "en": "The Businessmen are coming to town.",
+    "tr": "İş adamları kasabaya geliyor."
+  },
+  {
+    "id": "945952907264",
+    "key": "businessmen.ArrivalMessage",
+    "en": "The Businessmen have arrived.",
+    "tr": "İş adamları geldi."
+  },
+  {
+    "id": "2478677417984",
+    "key": "hippies.Name",
+    "en": "Hippies",
+    "tr": "Hippiler"
+  },
+  {
+    "id": "2591428698112",
+    "key": "hippies.IncomingMessage",
+    "en": "The Hippies are coming to town.",
+    "tr": "Hippiler kasabaya geliyor."
+  },
+  {
+    "id": "2656671096832",
+    "key": "hippies.ArrivalMessage",
+    "en": "The Hippies have arrived.",
+    "tr": "Hippiler geldi."
+  },
+  {
+    "id": "2931779690496",
+    "key": "partybus.Name",
+    "en": "Party Bus",
+    "tr": "Parti Otobüsü"
+  },
+  {
+    "id": "2982144892928",
+    "key": "partybus.IncomingMessage",
+    "en": "The Party Bus is coming to town.",
+    "tr": "Parti Otobüsü kasabaya geliyor."
+  },
+  {
+    "id": "3027695034368",
+    "key": "partybus.ArrivalMessage",
+    "en": "The Party Bus has arrived.",
+    "tr": "Parti Otobüsü geldi."
+  },
+  {
+    "id": "3222528843776",
+    "key": "rockband.Name",
+    "en": "Rock Band",
+    "tr": "Rock Grubu"
+  },
+  {
+    "id": "3263138095104",
+    "key": "rockband.IncomingMessage",
+    "en": "The Rock Band is coming to town.",
+    "tr": "Rock grubu kasabaya geliyor."
+  },
+  {
+    "id": "3281983102976",
+    "key": "rockband.ArrivalMessage",
+    "en": "The Rock Band has arrived.",
+    "tr": "Rock grubu geldi."
+  }
+]

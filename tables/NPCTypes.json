@@ -1,0 +1,38 @@
+[
+  {
+    "id": "8047812608",
+    "key": "customer",
+    "en": "Customer",
+    "tr": "Müşteri"
+  },
+  {
+    "id": "41228951552",
+    "key": "dealer",
+    "en": "Dealer",
+    "tr": "Satıcı"
+  },
+  {
+    "id": "64884826112",
+    "key": "supplier",
+    "en": "Supplier",
+    "tr": "Tedarikçi"
+  },
+  {
+    "id": "85239783424",
+    "key": "employee",
+    "en": "Employee",
+    "tr": "Çalışan"
+  },
+  {
+    "id": "691367939436544",
+    "key": "potential_customer",
+    "en": "Potential Customer",
+    "tr": "Potansiyel Müşteri"
+  },
+  {
+    "id": "691396766887936",
+    "key": "potential_dealer",
+    "en": "Potential Dealer",
+    "tr": "Potansiyel Satıcı"
+  }
+]

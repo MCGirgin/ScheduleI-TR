@@ -1,0 +1,18 @@
+[
+  {
+    "id": "15115214848",
+    "key": "time_until_next_quality_tier",
+    "en": "{Time} until {NextQualityTier}",
+    "tr": "{NextQualityTier} seviyesine {Time} kaldı",
+    "tags": [
+      "{Time}",
+      "{NextQualityTier}"
+    ]
+  },
+  {
+    "id": "3559293706240",
+    "key": "insert_items_into_input_slot",
+    "en": "Insert items into input slot",
+    "tr": "Eşyaları giriş yuvasına koy"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "4194304000",
+    "key": "unknown",
+    "en": "Unknown",
+    "tr": "Bilinmeyen"
+  },
+  {
+    "id": "8388608000",
+    "key": "truced",
+    "en": "Truced",
+    "tr": "Ateşkeste"
+  },
+  {
+    "id": "12582912000",
+    "key": "hostile",
+    "en": "Hostile",
+    "tr": "Düşmanca"
+  },
+  {
+    "id": "16777216000",
+    "key": "defeated",
+    "en": "Defeated",
+    "tr": "Yenilmiş"
+  },
+  {
+    "id": "3617114026926080",
+    "key": "influence_in_region",
+    "en": "Benzies' influence in {RegionName}",
+    "tr": "{RegionName} bölgesinde Benzies etkisi",
+    "tags": [
+      "{RegionName}"
+    ]
+  },
+  {
+    "id": "4716826805133312",
+    "key": "cancel_agreement_warning",
+    "en": "Calling off the agreement with the Benzies is irreversible. They will immediately become hostile.",
+    "tr": "Benzies ile anlaşmayı iptal etmek geri alınamaz. Anında düşman haline gelirler."
+  }
+]

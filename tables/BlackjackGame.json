@@ -1,0 +1,68 @@
+[
+  {
+    "id": "72984064000",
+    "key": "blackjack_title",
+    "en": "Blackjack",
+    "tr": "Blackjack"
+  },
+  {
+    "id": "312290078720",
+    "key": "blackjack.Description",
+    "en": "Get as close as possible to 21 without going bust.",
+    "tr": "21'e mümkün olduğunca yaklaş, ama 21'i geçme."
+  },
+  {
+    "id": "456221814784",
+    "key": "dealer_score_label",
+    "en": "Dealer",
+    "tr": "Krupiye"
+  },
+  {
+    "id": "481152757760",
+    "key": "your_score_label",
+    "en": "You",
+    "tr": "Sen"
+  },
+  {
+    "id": "520893788160",
+    "key": "button_hit",
+    "en": "Hit",
+    "tr": "Kart Çek"
+  },
+  {
+    "id": "546026057728",
+    "key": "button_stand",
+    "en": "Stand",
+    "tr": "Dur"
+  },
+  {
+    "id": "567068880896",
+    "key": "blackjack_win",
+    "en": "Blackjack!",
+    "tr": "Blackjack!"
+  },
+  {
+    "id": "865791406080",
+    "key": "outcome_push",
+    "en": "Push",
+    "tr": "Berabere"
+  },
+  {
+    "id": "892525899776",
+    "key": "outcome_bust",
+    "en": "Bust!",
+    "tr": "Battı!"
+  },
+  {
+    "id": "1401580187648",
+    "key": "your_turn",
+    "en": "Your turn!",
+    "tr": "Senin sıran!"
+  },
+  {
+    "id": "1508186812416",
+    "key": "dealers_turn",
+    "en": "Dealer's turn...",
+    "tr": "Krupiyenin sırası..."
+  }
+]

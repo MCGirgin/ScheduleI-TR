@@ -1,0 +1,150 @@
+[
+  {
+    "id": "8475806523392",
+    "key": "nearby_vehicle_label",
+    "en": "Nearby Vehicle",
+    "tr": "Yakındaki Araç"
+  },
+  {
+    "id": "9059938852864",
+    "key": "special_customer_accepted_drugs_types",
+    "en": "Accepted Drugs",
+    "tr": "Kabul Edilen Uyuşturucular"
+  },
+  {
+    "id": "9103580585984",
+    "key": "special_customer_bonus_effects",
+    "en": "Bonus Effects",
+    "tr": "Bonus Etkiler"
+  },
+  {
+    "id": "9905271463936",
+    "key": "percentage_chance_success",
+    "en": "{Chance} chance of success",
+    "tr": "Başarı şansı {Chance}",
+    "tags": [
+      "{Chance}"
+    ]
+  },
+  {
+    "id": "10742022529024",
+    "key": "base_payment_label",
+    "en": "Base payment:",
+    "tr": "Temel ödeme:"
+  },
+  {
+    "id": "10963544694784",
+    "key": "bonus_payment_label",
+    "en": "Bonus payment:",
+    "tr": "Bonus ödeme:"
+  },
+  {
+    "id": "11858441396224",
+    "key": "daily_buy_limit_label",
+    "en": "Daily Buy Limit",
+    "tr": "Günlük Alım Limiti"
+  },
+  {
+    "id": "12566574129152",
+    "key": "fair_price",
+    "en": "Fair price: {Amount}",
+    "tr": "Adil fiyat: {Amount}",
+    "tags": [
+      "{Amount}"
+    ]
+  },
+  {
+    "id": "12865275682816",
+    "key": "asking_price_title",
+    "en": "Asking Price",
+    "tr": "İstenen Fiyat"
+  },
+  {
+    "id": "13465480585216",
+    "key": "complete_deal_title",
+    "en": "Complete Deal",
+    "tr": "Anlaşmayı Tamamla"
+  },
+  {
+    "id": "13505682989056",
+    "key": "offer_deal_title",
+    "en": "Offer Deal",
+    "tr": "Teklif Sun"
+  },
+  {
+    "id": "13558623494144",
+    "key": "offer_free_sample_title",
+    "en": "Offer Free Sample",
+    "tr": "Ücretsiz Numune Sun"
+  },
+  {
+    "id": "15471976898560",
+    "key": "insert_items_to_offer",
+    "en": "Insert items to offer to {Name}",
+    "tr": "{Name} kişisine teklif için eşya koy",
+    "tags": [
+      "{Name}"
+    ]
+  },
+  {
+    "id": "15579292360704",
+    "key": "insert_free_sample",
+    "en": "Provide a free sample for {Name} to try",
+    "tr": "{Name} kişisinin denemesi için ücretsiz numune sağla",
+    "tags": [
+      "{Name}"
+    ]
+  },
+  {
+    "id": "15668660396032",
+    "key": "insert_expected_items",
+    "en": "Insert the expected items",
+    "tr": "Beklenen eşyaları yerleştir"
+  },
+  {
+    "id": "18790485057536",
+    "key": "problem_product_not_packaged",
+    "en": "Product must be packaged",
+    "tr": "Ürün paketlenmiş olmalı"
+  },
+  {
+    "id": "18790489251840",
+    "key": "problem_customer_expectations_not_met",
+    "en": "Customer expectations not met",
+    "tr": "Müşteri beklentileri karşılanmadı"
+  },
+  {
+    "id": "18790493446144",
+    "key": "problem_excess_items_provided",
+    "en": "You are providing more items than required",
+    "tr": "Gereğinden fazla eşya veriyorsun"
+  },
+  {
+    "id": "18790497640448",
+    "key": "problem_excess_sample_provided",
+    "en": "Only 1 sample product is required",
+    "tr": "Yalnızca 1 numune ürün gerekli"
+  },
+  {
+    "id": "18790501834752",
+    "key": "problem_product_type_not_wanted",
+    "en": "Drug type not wanted",
+    "tr": "İstenmeyen uyuşturucu türü"
+  },
+  {
+    "id": "18790506029056",
+    "key": "problem_buy_limit_exceeded",
+    "en": "Buy limit exceeded",
+    "tr": "Alım limiti aşıldı"
+  },
+  {
+    "id": "21541570994176",
+    "key": "contract_description_title",
+    "en": "{Name} is paying {Amount} for:",
+    "tr": "{Name}, şunun için {Amount} ödüyor:",
+    "tags": [
+      "{Name}",
+      "{Amount}"
+    ]
+  }
+]

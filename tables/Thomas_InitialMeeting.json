@@ -1,0 +1,146 @@
+[
+  {
+    "id": "3861934080",
+    "key": "cefca98e-9ce1-4aba-82ca-dadc7fb7631d",
+    "en": "Yes?",
+    "tr": "Evet?"
+  },
+  {
+    "id": "3878711296",
+    "key": "cefca98e-9ce1-4aba-82ca-dadc7fb7631d/3502bb19-c435-421c-a4c0-3bccf9dbf731",
+    "en": "You wanted to meet?",
+    "tr": "Buluşmak istemiştin?"
+  },
+  {
+    "id": "3878711297",
+    "key": "6068554a-5ed9-434d-8a09-04786890e17a",
+    "en": "Oh, it's you... I'm Thomas. I believe we share a similar line of work.",
+    "tr": "Ah, sensin... Ben Thomas. Sanırım benzer bir iş kolundayız."
+  },
+  {
+    "id": "3878711298",
+    "key": "5ec68539-26d3-4d24-99ed-6b6e02970165",
+    "en": "I'd like to apologise for the minor altercation we had earlier... involving your RV. It's just the nature of the business, nothing personal.",
+    "tr": "Daha önce yaşadığımız küçük olay için özür dilemek istiyorum... karavanınla ilgili olan. Bu sadece işin doğası, kişisel bir şey değil."
+  },
+  {
+    "id": "3878711300",
+    "key": "8cf06c42-ac75-4ac5-bab9-468c02eb0a90",
+    "en": "I'd like to extend an offer. You will supply us with product on an ongoing basis; 2-3 times per week. Large quantities and wholesale prices.",
+    "tr": "Bir teklif sunmak istiyorum. Bize düzenli olarak ürün tedarik edeceksin; haftada 2-3 kez. Büyük miktarlarda ve toptan fiyatlara."
+  },
+  {
+    "id": "3878711301",
+    "key": "e08555f1-e018-4964-89dd-aece37c983a2",
+    "en": "Additionally, you will limit your personal operations to Northtown and Westville. The rest of Hyland Point is our territory - end of story.",
+    "tr": "Ayrıca, kişisel operasyonlarını Northtown ve Westville ile sınırlayacaksın. Hyland Point'in geri kalanı bizim bölgemiz - nokta."
+  },
+  {
+    "id": "3878711302",
+    "key": "e08555f1-e018-4964-89dd-aece37c983a2/ef2178fd-89af-469e-891d-1c3c509a3d71",
+    "en": "What's in it for me?",
+    "tr": "Benim ne çıkarım var?"
+  },
+  {
+    "id": "3878711303",
+    "key": "c3a35e6a-6485-4721-a0b5-9f580c347c27",
+    "en": "In return, we won't blow up any more of your property, and will not harass you in any way. You're free to continue operating in your corner of the market, as long as you uphold your end of the deal.",
+    "tr": "Karşılığında, artık mülkünü havaya uçurmayacağız ve sana hiçbir şekilde tacizde bulunmayacağız. Anlaşmadaki payına uyduğun sürece pazarın kendi köşende faaliyet göstermekte özgürsün."
+  },
+  {
+    "id": "3878711304",
+    "key": "c3a35e6a-6485-4721-a0b5-9f580c347c27/32e1093f-685d-424a-a5dd-70b8b2378491",
+    "en": "How much will you pay me?",
+    "tr": "Bana ne kadar ödeyeceksin?"
+  },
+  {
+    "id": "3878711305",
+    "key": "c3a35e6a-6485-4721-a0b5-9f580c347c27/40a5b931-36e3-4fe8-8ff1-e9501c9d9893",
+    "en": "How much product do you need?",
+    "tr": "Ne kadar ürüne ihtiyacınız var?"
+  },
+  {
+    "id": "3878711306",
+    "key": "c3a35e6a-6485-4721-a0b5-9f580c347c27/03fbdabc-1965-4241-b856-1119993f1170",
+    "en": "[AGREE TO DEAL]",
+    "tr": "[ANLAŞMAYI KABUL ET]"
+  },
+  {
+    "id": "3878711307",
+    "key": "c3a35e6a-6485-4721-a0b5-9f580c347c27/4bbbe89d-4177-404b-81c7-27cb31b2ccee",
+    "en": "[REFUSE DEAL]",
+    "tr": "[ANLAŞMAYI REDDET]"
+  },
+  {
+    "id": "3878711308",
+    "key": "782ec8e7-dc09-42d4-a680-e1e59d7ccb8e",
+    "en": "Anything else?",
+    "tr": "Başka bir şey?"
+  },
+  {
+    "id": "3878711309",
+    "key": "782ec8e7-dc09-42d4-a680-e1e59d7ccb8e/45198b21-e426-4201-bdd1-20678e34115e",
+    "en": "How much will you pay me?",
+    "tr": "Bana ne kadar ödeyeceksin?"
+  },
+  {
+    "id": "3878711310",
+    "key": "782ec8e7-dc09-42d4-a680-e1e59d7ccb8e/419aff26-0449-42bd-9b77-d9c0c9506479",
+    "en": "How much product do you need?",
+    "tr": "Ne kadar ürüne ihtiyacınız var?"
+  },
+  {
+    "id": "3878711311",
+    "key": "782ec8e7-dc09-42d4-a680-e1e59d7ccb8e/b4ad937b-3e6c-458a-acca-ff6d742218d4",
+    "en": "[AGREE TO DEAL]",
+    "tr": "[ANLAŞMAYI KABUL ET]"
+  },
+  {
+    "id": "3878711312",
+    "key": "782ec8e7-dc09-42d4-a680-e1e59d7ccb8e/6ff551c2-f99c-428e-ad85-d3ab2bd357da",
+    "en": "[REFUSE DEAL]",
+    "tr": "[ANLAŞMAYI REDDET]"
+  },
+  {
+    "id": "3878711313",
+    "key": "5d55dcc4-3674-4f40-9e54-978ff07080c9",
+    "en": "Are you sure about that? If you're not working with us, then you're a competitor.",
+    "tr": "Emin misin? Bizimle çalışmıyorsan rakipsin."
+  },
+  {
+    "id": "3878711314",
+    "key": "5d55dcc4-3674-4f40-9e54-978ff07080c9/2c59dbb3-21e0-4aeb-b92e-b331f7a42ba1",
+    "en": "Fine, you've got a deal.",
+    "tr": "Peki, anlaştık."
+  },
+  {
+    "id": "3878711315",
+    "key": "5d55dcc4-3674-4f40-9e54-978ff07080c9/be18c245-f99e-49a7-acd6-d402ebff9fe2",
+    "en": "I'm sure. No deal.",
+    "tr": "Eminim. Anlaşma yok."
+  },
+  {
+    "id": "3878711316",
+    "key": "7be629ed-c10b-45b0-b500-87639de3f343",
+    "en": "Certainly not market prices - about half of what you'd usually get. I've got to make money too, don't I?",
+    "tr": "Kesinlikle piyasa fiyatı değil - normalde alacağının yaklaşık yarısı. Ben de para kazanmalıyım, değil mi?"
+  },
+  {
+    "id": "3878711317",
+    "key": "3d00a2c6-707f-499c-b184-7a4b0c0008ad",
+    "en": "Not much right away, but once you've proven yourself, the quantity will increase.",
+    "tr": "Hemen pek değil ama kendini kanıtladığında miktar artacak."
+  },
+  {
+    "id": "3878711318",
+    "key": "7fc80968-b352-41b2-af43-f4368ca0c57b",
+    "en": "Smart choice. You keep that product coming, stay out of our territory, and we'll get along just fine. You'll be hearing from us soon.",
+    "tr": "Akıllıca bir seçim. O ürünü getirmeye devam et, bizim bölgemizden uzak dur, anlaşırız. Yakında senden haber alacaksın."
+  },
+  {
+    "id": "3878711319",
+    "key": "70d2a7f4-3969-4130-9889-612fa56bccf4",
+    "en": "Very well...",
+    "tr": "Pekala..."
+  }
+]

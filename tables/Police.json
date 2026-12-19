@@ -1,0 +1,98 @@
+[
+  {
+    "id": "56445923328",
+    "key": "Police/bodysearch_begin/0",
+    "en": "Stand still. You're being searched",
+    "tr": "Kıpırdama. Üstün aranıyor."
+  },
+  {
+    "id": "56466894849",
+    "key": "Police/bodysearch_clear/0",
+    "en": "Thank you.",
+    "tr": "Teşekkürler."
+  },
+  {
+    "id": "103237578752",
+    "key": "Police/bodysearch_begin/1",
+    "en": "Hold still while I search you",
+    "tr": "Seni ararken kıpırdama"
+  },
+  {
+    "id": "122715926528",
+    "key": "Police/bodysearch_begin/2",
+    "en": "Stand still while you are searched",
+    "tr": "Aranırken kıpırdama"
+  },
+  {
+    "id": "138985631744",
+    "key": "Police/bodysearch_begin/3",
+    "en": "Come here, you're being searched",
+    "tr": "Buraya gel, üstün aranacak"
+  },
+  {
+    "id": "329063100416",
+    "key": "Police/bodysearch_clear/1",
+    "en": "You're clean.",
+    "tr": "Temizsin."
+  },
+  {
+    "id": "348432396288",
+    "key": "Police/bodysearch_clear/2",
+    "en": "All clear.",
+    "tr": "Her şey temiz."
+  },
+  {
+    "id": "365427716096",
+    "key": "Police/bodysearch_clear/3",
+    "en": "On your way.",
+    "tr": "Geç bakalım."
+  },
+  {
+    "id": "386927718400",
+    "key": "Police/bodysearch_clear/4",
+    "en": "Thanks, we're done.",
+    "tr": "Sağ ol, işimiz bitti."
+  },
+  {
+    "id": "1652969992192",
+    "key": "Police/arrest/0",
+    "en": "You're under arrest!",
+    "tr": "Tutuklusun!"
+  },
+  {
+    "id": "1652969992193",
+    "key": "Police/search_vehicle/0",
+    "en": "Please wait while I search your vehicle",
+    "tr": "Aracını ararken lütfen bekle"
+  },
+  {
+    "id": "1948911693824",
+    "key": "Police/arrest/1",
+    "en": "You're coming with me!",
+    "tr": "Benimle geliyorsun!"
+  },
+  {
+    "id": "1960525721600",
+    "key": "Police/arrest/2",
+    "en": "Stand still - you're under arrest.",
+    "tr": "Kıpırdama - tutuklusun."
+  },
+  {
+    "id": "1979605610496",
+    "key": "Police/arrest/3",
+    "en": "Hold still - you are under arrest!",
+    "tr": "Kıpırdama - tutuklusun!"
+  },
+  {
+    "id": "2029593325568",
+    "key": "Police/arrest/4",
+    "en": "Wait! You're under arrest",
+    "tr": "Dur! Tutuklusun"
+  },
+  {
+    "id": "2058617909248",
+    "key": "Police/search_vehicle/1",
+    "en": "I'll need to search your vehicle",
+    "tr": "Aracını aramam gerekecek"
+  }
+]

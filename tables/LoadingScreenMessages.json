@@ -1,0 +1,236 @@
+[
+  {
+    "id": "358247067648",
+    "key": "Curfew",
+    "en": "When curfew is active, all citizens are legally required to remain within their residences from 9pm to 5am.",
+    "tr": "Sokağa çıkma yasağı aktifken tüm vatandaşların yasal olarak 21.00 ile 05.00 arasında evlerinde kalması zorunludur."
+  },
+  {
+    "id": "388467027968",
+    "key": "ResistArrest",
+    "en": "Resisting arrest will result in law enforcement utilizing tasers. Continue to resist, and they'll eventually switch to lethal weapons.",
+    "tr": "Tutuklamaya direnmek, kolluk kuvvetlerinin elektroşok tabancası kullanmasına yol açar. Direnmeye devam edersen sonunda ölümcül silahlara geçerler."
+  },
+  {
+    "id": "411179184128",
+    "key": "ATMs",
+    "en": "There are a number of ATMs scattered throughout Hyland Point for your convenience.",
+    "tr": "Kolaylık olsun diye Hyland Point'in dört bir yanına dağılmış bir sürü ATM var."
+  },
+  {
+    "id": "430514925568",
+    "key": "DansHardware",
+    "en": "Speak to the friendly folk at Dan's Hardware for all your 'home improvement' needs!",
+    "tr": "Tüm 'ev geliştirme' ihtiyaçların için Dan's Hardware'deki candan insanlarla konuş!"
+  },
+  {
+    "id": "457685626880",
+    "key": "StaffWages",
+    "en": "Staff don't work for free! They will automatically draw their daily wage from their locker. If it's empty at the start of a new shift, they won't work.",
+    "tr": "Personel bedavaya çalışmaz! Günlük ücretlerini otomatik olarak dolaplarından alırlar. Yeni vardiya başında dolap boşsa çalışmazlar."
+  },
+  {
+    "id": "509980209152",
+    "key": "RaysRealty",
+    "en": "Head to Ray's Realty to purchase properties and businesses.",
+    "tr": "Mülk ve işletme satın almak için Ray's Realty'ye uğra."
+  },
+  {
+    "id": "555819757568",
+    "key": "RepaintVehicles",
+    "en": "You can repaint your vehicles at the body shop.",
+    "tr": "Araçlarını kaporta atölyesinde yeniden boyayabilirsin."
+  },
+  {
+    "id": "596340928512",
+    "key": "VehicleStuck",
+    "en": "Vehicle stuck? Head to the body shop to get it towed.",
+    "tr": "Araç mı sıkıştı? Çekilmesi için kaporta atölyesine git."
+  },
+  {
+    "id": "626669940736",
+    "key": "Graveyard",
+    "en": "Visit the graveyard and ponder your mortality!",
+    "tr": "Mezarlığı ziyaret et ve ölümlülüğün üzerine düşün!"
+  },
+  {
+    "id": "644713836544",
+    "key": "Saving",
+    "en": "Your progress is automatically saved when you sleep. You can also manually save at the save panel in any of your properties.",
+    "tr": "İlerlemen uyuduğunda otomatik olarak kaydedilir. Ayrıca mülklerinden herhangi birindeki kayıt panelinden manuel olarak da kaydedebilirsin."
+  },
+  {
+    "id": "669191794688",
+    "key": "Death",
+    "en": "If you die in singleplayer, you'll go back to your last save. If you die in multiplayer, you'll pay an expensive visit to the medical clinic.",
+    "tr": "Tek oyunculu modda ölürsen son kaydına dönersin. Çok oyunculu modda ölürsen tıp kliniğine pahalı bir ziyaret yaparsın."
+  },
+  {
+    "id": "690574356480",
+    "key": "EmployeeLimit",
+    "en": "Each property has a limit to the number of employees that can work there.",
+    "tr": "Her mülkün orada çalışabilecek çalışan sayısı için bir sınırı vardır."
+  },
+  {
+    "id": "718160293888",
+    "key": "PoliceNoticeDealing",
+    "en": "Be wary of your surroundings when you're dealing! Police will notice when you're handing over product or providing samples to customers.",
+    "tr": "Satış yaparken çevrene dikkat et! Müşterilere ürün verirken veya numune sağlarken polis seni fark eder."
+  },
+  {
+    "id": "787538276352",
+    "key": "HylandEstablished",
+    "en": "Hyland Point was first established in 1903 thanks to the efforts of P.P. Hyland.",
+    "tr": "Hyland Point ilk olarak 1903'te P.P. Hyland'in çabaları sayesinde kuruldu."
+  },
+  {
+    "id": "843318325248",
+    "key": "ViewTrackQuests",
+    "en": "You can view and track/untrack all of your current quests and contracts in your Journal.",
+    "tr": "Güncel tüm görevlerini ve sözleşmelerini Günlüğünde görüntüleyebilir, takip edebilir veya takibi bırakabilirsin."
+  },
+  {
+    "id": "883097104384",
+    "key": "CocaPlant",
+    "en": "A coca plant will display distinctive red berries when it is ready for harvest.",
+    "tr": "Koka bitkisi hasada hazır olduğunda karakteristik kırmızı meyveler verir."
+  },
+  {
+    "id": "907545702400",
+    "key": "Hiding",
+    "en": "Need to hide from the authorities? Try a bush, dumpster, or large tree.",
+    "tr": "Yetkililerden mi saklanman lazım? Bir çalı, çöp konteyneri veya büyük bir ağacı dene."
+  },
+  {
+    "id": "942584918016",
+    "key": "PropertyEntryBlocked",
+    "en": "You won't be able to enter your property while wanted if you're within sight of police.",
+    "tr": "Aranıyorken polisin görüş alanındaysan mülküne giremezsin."
+  },
+  {
+    "id": "1023107166208",
+    "key": "GiveLessProduct",
+    "en": "Feeling stingy? Customers sometimes won't notice if you give them slightly less product than requested.",
+    "tr": "Cimrilik mi yapıyorsun? Bazen müşteriler istediklerinden biraz daha az ürün verdiğini fark etmez."
+  },
+  {
+    "id": "1108670967808",
+    "key": "TrashForCash",
+    "en": "Need some extra cash? Grab some trash and take it to a 'Trash for Cash' machine.",
+    "tr": "Biraz ekstra nakde mi ihtiyacın var? Biraz çöp topla ve bir 'Çöpe Karşılık Nakit' makinesine götür."
+  },
+  {
+    "id": "1142082793472",
+    "key": "DealerInventorySelling",
+    "en": "Dealers will sell whatever is in their inventory, whether it's listed for sale or not.",
+    "tr": "Satıcılar envanterlerindeki her şeyi satar, satışta olsun ya da olmasın."
+  },
+  {
+    "id": "1206326947840",
+    "key": "DealerSplitting",
+    "en": "Dealers will automatically split up bricks/jars when necessary.",
+    "tr": "Satıcılar gerektiğinde tuğlaları/kavanozları otomatik olarak böler."
+  },
+  {
+    "id": "1241638793216",
+    "key": "CheckpointRevisit",
+    "en": "If you've recently been searched at a checkpoint, you're free to pass through that checkpoint multiple times without another search.",
+    "tr": "Yakın zamanda bir kontrol noktasında arandıysan, başka bir arama olmadan o kontrol noktasından birden çok kez geçebilirsin."
+  },
+  {
+    "id": "1281790865408",
+    "key": "LazyEmployees",
+    "en": "Employees slacking off? Try punching them!",
+    "tr": "Çalışanlar mı kaytarıyor? Onları yumruklamayı dene!"
+  },
+  {
+    "id": "1316645531648",
+    "key": "MethExplosion",
+    "en": "Be careful when cooking meth - applying too much heat to the mixture may cause an explosion.",
+    "tr": "Met yaparken dikkatli ol - karışıma fazla ısı uygulamak patlamaya neden olabilir."
+  },
+  {
+    "id": "1354171969536",
+    "key": "DealersRobbed",
+    "en": "Dealers keep getting robbed? Give them a weapon to defend themselves with.",
+    "tr": "Satıcılar mı sürekli soyuluyor? Kendilerini savunmaları için onlara bir silah ver."
+  },
+  {
+    "id": "1388170997760",
+    "key": "DeaddropStolen",
+    "en": "Don't leave items attended for too long in dead drops, otherwise they might be stolen...",
+    "tr": "Eşyaları gizli noktalarda çok uzun süre sahipsiz bırakma, yoksa çalınabilirler..."
+  },
+  {
+    "id": "1441828728832",
+    "key": "CartelTruce",
+    "en": "While you're truced with the Benzies family, you can only sell to customers in Northtown or Westville.",
+    "tr": "Benzies ailesiyle ateşkes halindeyken yalnızca Northtown veya Westville'deki müşterilere satış yapabilirsin."
+  },
+  {
+    "id": "1470740066304",
+    "key": "CartelInfluence",
+    "en": "Reduce the Benzies' influence in a region by defeating ambushes, interrupting their deals, unlocking customers, and spraying graffiti.",
+    "tr": "Pusuları bozguna uğratarak, anlaşmalarını keserek, müşteriler açarak ve grafiti sıkarak Benzies'in bir bölgedeki etkisini azalt."
+  },
+  {
+    "id": "1521222709248",
+    "key": "SprayPaintUnlock",
+    "en": "Each time you rank up, you can purchase another Spray Paint can at a gas station.",
+    "tr": "Her rütbe atladığında bir benzinciden bir adet daha Sprey Boya satın alabilirsin."
+  },
+  {
+    "id": "1553363660800",
+    "key": "SprayPaintAward",
+    "en": "Spraying graffiti will give you XP and reduce cartel influence in that region.",
+    "tr": "Grafiti sıkmak sana XP kazandırır ve o bölgedeki kartel etkisini azaltır."
+  },
+  {
+    "id": "1597638733824",
+    "key": "PlantsWarmGrow",
+    "en": "Most plants will grow faster in warm temperatures.",
+    "tr": "Çoğu bitki sıcak sıcaklıklarda daha hızlı büyür."
+  },
+  {
+    "id": "1638138933248",
+    "key": "ManagementRename",
+    "en": "You can rename stations, pots, storage racks, etc, using your management clipboard.",
+    "tr": "Yönetim panonla istasyonları, saksıları, depolama raflarını vb. yeniden adlandırabilirsin."
+  },
+  {
+    "id": "1682997014528",
+    "key": "ItemSlotFilters",
+    "en": "You can set filters on item slots to tell employees which items can or can't go in a particular slot.",
+    "tr": "Eşya yuvalarına filtre koyarak çalışanlara belirli bir yuvaya hangi eşyaların girip giremeyeceğini söyleyebilirsin."
+  },
+  {
+    "id": "1709962194944",
+    "key": "ACUnit",
+    "en": "You can use an AC unit to warm or cool an area.",
+    "tr": "Bir alanı ısıtmak veya soğutmak için klima ünitesi kullanabilirsin."
+  },
+  {
+    "id": "1732930203648",
+    "key": "CorrectDealerQuality",
+    "en": "Make sure you are providing the right quality product to your dealers for their assigned customers.",
+    "tr": "Atanmış müşterileri için satıcılarına doğru kalitede ürün verdiğinden emin ol."
+  },
+  {
+    "id": "1808805163008",
+    "key": "DryFastWhenWarm",
+    "en": "Buds/leaves will dry faster in warm temperatures.",
+    "tr": "Tomurcuklar/yapraklar sıcak sıcaklıklarda daha hızlı kurur."
+  },
+  {
+    "id": "1851503177728",
+    "key": "CleanCartelGraffiti",
+    "en": "Clean off cartel graffiti to reduce the Benzies' influence.",
+    "tr": "Benzies'in etkisini azaltmak için kartel grafitilerini temizle."
+  },
+  {
+    "id": "1877734354944",
+    "key": "EmployeesConsumeProduct",
+    "en": "Your employees (excluding dealers) will consume any bagged product that you place in their inventory.",
+    "tr": "Çalışanların (satıcılar hariç) envanterlerine koyduğun paketlenmiş ürünleri tüketir."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "4194304000",
+    "key": "none",
+    "en": "None",
+    "tr": "Yok"
+  },
+  {
+    "id": "8388608000",
+    "key": "investigating",
+    "en": "Investigating",
+    "tr": "Araştırıyor"
+  },
+  {
+    "id": "12582912000",
+    "key": "arresting",
+    "en": "Under Arrest",
+    "tr": "Tutuklanıyor"
+  },
+  {
+    "id": "16777216000",
+    "key": "nonlethal",
+    "en": "Wanted",
+    "tr": "Aranıyor"
+  },
+  {
+    "id": "20971520000",
+    "key": "lethal",
+    "en": "Wanted Dead or Alive",
+    "tr": "Ölü ya da Diri Aranıyor"
+  }
+]

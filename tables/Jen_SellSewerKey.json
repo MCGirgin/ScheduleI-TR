@@ -1,0 +1,38 @@
+[
+  {
+    "id": "3773853696",
+    "key": "c1b8de72-7389-4c61-9fc7-2f4f1c1c4eed",
+    "en": "I've got a couple spare keys lying around, but you really shouldn't be down there unless on official city business...",
+    "tr": "Etrafta birkaç yedek anahtar var ama resmi şehir işi olmadan oraya inmen pek doğru olmaz..."
+  },
+  {
+    "id": "3807408128",
+    "key": "431c374c-3883-4663-9663-63fe62f267b1",
+    "en": "I wanna help you, but I'll be out of a job if the mayor finds out. I'll need {Price} for it to be worth the risk.",
+    "tr": "Sana yardım etmek isterim ama belediye başkanı öğrenirse işimden olurum. Riske değmesi için {Price} lazım.",
+    "tags": [
+      "{Price}"
+    ]
+  },
+  {
+    "id": "3807408129",
+    "key": "431c374c-3883-4663-9663-63fe62f267b1/d9d67f21-2790-43a5-b988-62d012be49b8",
+    "en": "Deal {Price}",
+    "tr": "Anlaştık {Price}",
+    "tags": [
+      "{Price}"
+    ]
+  },
+  {
+    "id": "3807408130",
+    "key": "431c374c-3883-4663-9663-63fe62f267b1/e9b2d33d-d1c4-40be-b240-e261cfe58ed1",
+    "en": "Nevermind",
+    "tr": "Boş ver"
+  },
+  {
+    "id": "3807408131",
+    "key": "db33d269-e40e-482f-b201-c6d5f658d766",
+    "en": "Here you are - that'll work on any access door or manhole. Have fun down there, I guess...",
+    "tr": "Buyur - herhangi bir giriş kapısında veya rögar kapağında çalışır. Aşağıda iyi eğlenceler, artık..."
+  }
+]

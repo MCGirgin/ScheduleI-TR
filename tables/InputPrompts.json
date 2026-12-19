@@ -1,0 +1,266 @@
+[
+  {
+    "id": "17406792556544",
+    "key": "Descriptor_Gun_Reload",
+    "en": "Reload",
+    "tr": "Şarjör Değiştir"
+  },
+  {
+    "id": "17351461298176",
+    "key": "Descriptor_Graffiti_Undo",
+    "en": "Undo",
+    "tr": "Geri Al"
+  },
+  {
+    "id": "17339067129856",
+    "key": "Descriptor_Graffiti_Spray",
+    "en": "Spray",
+    "tr": "Sık"
+  },
+  {
+    "id": "17237674024960",
+    "key": "Descriptor_Building_Rotate",
+    "en": "Rotate",
+    "tr": "Döndür"
+  },
+  {
+    "id": "17186587402240",
+    "key": "Descriptor_Vehicle_MoveCamera",
+    "en": "Move Camera",
+    "tr": "Kamerayı Oynat"
+  },
+  {
+    "id": "17170003124224",
+    "key": "Descriptor_Vehicle_Headlights",
+    "en": "Headlights",
+    "tr": "Farlar"
+  },
+  {
+    "id": "17151355248640",
+    "key": "Descriptor_Vehicle_Handbrake",
+    "en": "Handbrake",
+    "tr": "El Freni"
+  },
+  {
+    "id": "16853203148800",
+    "key": "Descriptor_TrashGrabber_DumpContents",
+    "en": "Dump Contents",
+    "tr": "İçindekileri Boşalt"
+  },
+  {
+    "id": "16837692612608",
+    "key": "Descriptor_ToggleTemperature",
+    "en": "Toggle Heating / Cooling",
+    "tr": "Isıtma / Soğutmayı Aç/Kapat"
+  },
+  {
+    "id": "16821083168768",
+    "key": "Descriptor_ToggleHeatmap",
+    "en": "Toggle Heatmap",
+    "tr": "Isı Haritasını Aç/Kapat"
+  },
+  {
+    "id": "16800916955136",
+    "key": "Descriptor_Task_MoveItem",
+    "en": "Move",
+    "tr": "Taşı"
+  },
+  {
+    "id": "16661250826240",
+    "key": "Descriptor_SprayMist",
+    "en": "Spray",
+    "tr": "Sık"
+  },
+  {
+    "id": "16546020712448",
+    "key": "Descriptor_SpeedUpBodySearch",
+    "en": "Speed Up Search",
+    "tr": "Aramayı Hızlandır"
+  },
+  {
+    "id": "16529922973696",
+    "key": "Descriptor_Snort",
+    "en": "Snort",
+    "tr": "Çek"
+  },
+  {
+    "id": "16518996811776",
+    "key": "Descriptor_Smoke",
+    "en": "Smoke",
+    "tr": "Tüttür"
+  },
+  {
+    "id": "16498461499392",
+    "key": "Descriptor_Skateboard_Push",
+    "en": "Accelerate / Brake",
+    "tr": "Hızlan / Frenle"
+  },
+  {
+    "id": "16441142140928",
+    "key": "Descriptor_Skateboard_Mount",
+    "en": "Mount",
+    "tr": "Bin"
+  },
+  {
+    "id": "16401375944704",
+    "key": "Descriptor_Skateboard_Jump",
+    "en": "Jump",
+    "tr": "Zıpla"
+  },
+  {
+    "id": "16382786789376",
+    "key": "Descriptor_Skateboard_Dismount",
+    "en": "Dismount",
+    "tr": "İn"
+  },
+  {
+    "id": "16374230409216",
+    "key": "Descriptor_ShroomSpawn_MixChunks",
+    "en": "Mix",
+    "tr": "Karıştır"
+  },
+  {
+    "id": "16350297710592",
+    "key": "Descriptor_SelectDeselect",
+    "en": "Select / Deselect",
+    "tr": "Seç / Seçimi Kaldır"
+  },
+  {
+    "id": "16296501567488",
+    "key": "Descriptor_RotatePot",
+    "en": "Rotate Pot",
+    "tr": "Saksıyı Döndür"
+  },
+  {
+    "id": "16242927722496",
+    "key": "Descriptor_PackagingStation_RotateConveyor",
+    "en": "Rotate Conveyor",
+    "tr": "Konveyörü Döndür"
+  },
+  {
+    "id": "15846603743232",
+    "key": "Descriptor_QuickMoveItems",
+    "en": "Quick-Move",
+    "tr": "Hızlı Taşı"
+  },
+  {
+    "id": "15702755893248",
+    "key": "Descriptor_Building_PlaceItem",
+    "en": "Place Object",
+    "tr": "Nesne Yerleştir"
+  },
+  {
+    "id": "15574464716800",
+    "key": "Descriptor_PackagingStation_DispenseItem",
+    "en": "Dispense",
+    "tr": "Ver"
+  },
+  {
+    "id": "15507649454080",
+    "key": "Descriptor_MoveSelect",
+    "en": "Move / Select",
+    "tr": "Taşı / Seç"
+  },
+  {
+    "id": "15216317292544",
+    "key": "Descriptor_Jump",
+    "en": "Jump",
+    "tr": "Zıpla"
+  },
+  {
+    "id": "15128111079424",
+    "key": "Descriptor_InteractWithOrDragItem",
+    "en": "Interact / Drag",
+    "tr": "Etkileşim / Sürükle"
+  },
+  {
+    "id": "14953456066560",
+    "key": "Descriptor_Interact",
+    "en": "Interact",
+    "tr": "Etkileşim"
+  },
+  {
+    "id": "14845645676544",
+    "key": "Descriptor_HarvestPlant",
+    "en": "Harvest",
+    "tr": "Hasat Et"
+  },
+  {
+    "id": "14804751212544",
+    "key": "Descriptor_GrabItem",
+    "en": "Grab",
+    "tr": "Tut"
+  },
+  {
+    "id": "14652179210240",
+    "key": "Descriptor_Gun_CockFIre",
+    "en": "Cock / Fire",
+    "tr": "Kur / Ateş Et"
+  },
+  {
+    "id": "14638052794368",
+    "key": "Descriptor_Gun_Aim",
+    "en": "Aim",
+    "tr": "Nişan Al"
+  },
+  {
+    "id": "14626694619136",
+    "key": "Descriptor_GrabMultipleItems",
+    "en": "Multi-Grab",
+    "tr": "Çoklu Tut"
+  },
+  {
+    "id": "13875146645504",
+    "key": "Descriptor_DeselectAll",
+    "en": "Deselect All",
+    "tr": "Tüm Seçimi Kaldır"
+  },
+  {
+    "id": "13848147910656",
+    "key": "Descriptor_Crouch",
+    "en": "Crouch",
+    "tr": "Çömel"
+  },
+  {
+    "id": "13715821813760",
+    "key": "Descriptor_ConsumeItem",
+    "en": "Consume",
+    "tr": "Tüket"
+  },
+  {
+    "id": "13395771252736",
+    "key": "Descriptor_ChangeItemQuantity",
+    "en": "Change Quantity",
+    "tr": "Miktarı Değiştir"
+  },
+  {
+    "id": "13383276421120",
+    "key": "Descriptor_ChangeCashAmount",
+    "en": "Change Amount",
+    "tr": "Tutarı Değiştir"
+  },
+  {
+    "id": "12810288357376",
+    "key": "Descriptor_ApplyShroomSpawn_BreakChunks",
+    "en": "Break Chunks",
+    "tr": "Parçala"
+  },
+  {
+    "id": "12740167983104",
+    "key": "Descriptor_BagTrash",
+    "en": "Bag Trash",
+    "tr": "Çöpü Poşetle"
+  },
+  {
+    "id": "12516317978624",
+    "key": "Descriptor_RotateHeldItem",
+    "en": "Rotate Held Item",
+    "tr": "Tutulan Eşyayı Döndür"
+  },
+  {
+    "id": "6846984676696064",
+    "key": "input_prompts_hint",
+    "en": "Input hints can be seen in the bottom-left corner.",
+    "tr": "Giriş ipuçları sol alt köşede görülebilir."
+  }
+]

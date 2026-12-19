@@ -1,0 +1,1465 @@
+[
+  {
+    "id": "56349417472",
+    "key": "contract.Title",
+    "en": "Deal for {CustomerName} {Status}",
+    "tr": "{CustomerName} için Anlaşma {Status}",
+    "tags": [
+      "{CustomerName}",
+      "{Status}"
+    ]
+  },
+  {
+    "id": "157868351488",
+    "key": "contract.Description",
+    "en": "{CustomerName} is paying {Payment} for {Items}.",
+    "tr": "{CustomerName}, {Items} için {Payment} ödüyor.",
+    "tags": [
+      "{CustomerName}",
+      "{Payment}",
+      "{Items}"
+    ]
+  },
+  {
+    "id": "372369252352",
+    "key": "dead_drop_collection.Title",
+    "en": "Collect Dead Drop",
+    "tr": "Gizli Noktayı Topla"
+  },
+  {
+    "id": "530989441024",
+    "key": "dead_drop_collection.Description",
+    "en": "Collect the dead drop {LocationDescription}.",
+    "tr": "Gizli noktayı topla ({LocationDescription}).",
+    "tags": [
+      "{LocationDescription}"
+    ]
+  },
+  {
+    "id": "2086635823104",
+    "key": "dead_drop_collection.1",
+    "en": "{LocationName}",
+    "tr": "{LocationName}",
+    "tags": [
+      "{LocationName}"
+    ]
+  },
+  {
+    "id": "26591961800704",
+    "key": "quest_expiring_soon",
+    "en": "Expiring Soon",
+    "tr": "Süresi Dolmak Üzere"
+  },
+  {
+    "id": "26632013209600",
+    "key": "quest_expired",
+    "en": "Expired",
+    "tr": "Süresi Doldu"
+  },
+  {
+    "id": "26691370999808",
+    "key": "quest_overdue",
+    "en": "Overdue",
+    "tr": "Gecikti"
+  },
+  {
+    "id": "26725109981184",
+    "key": "quest_starts_in",
+    "en": "Starts in {Time}",
+    "tr": "{Time} içinde başlıyor",
+    "tags": [
+      "{Time}"
+    ]
+  },
+  {
+    "id": "26831280398336",
+    "key": "quest_expires_in",
+    "en": "Expires in {Time}",
+    "tr": "{Time} içinde sona eriyor",
+    "tags": [
+      "{Time}"
+    ]
+  },
+  {
+    "id": "29427349053440",
+    "key": "billy_trade_for_rdx",
+    "en": "Trade for {Item}",
+    "tr": "{Item} ile Takas",
+    "tags": [
+      "{Item}"
+    ]
+  },
+  {
+    "id": "295914643120128",
+    "key": "Quest_57540e44-dcb9-49d1-99e1-8c35783bbdc0.Title",
+    "en": "Finishing the Job",
+    "tr": "İşi Bitirmek"
+  },
+  {
+    "id": "295914668285952",
+    "key": "Quest_57540e44-dcb9-49d1-99e1-8c35783bbdc0.Description",
+    "en": "You've severely weakened the Benzies, but they'll continue to pester you until they're defeated. Time to take out the trash.",
+    "tr": "Benzies'i fena zayıflattın ama yenilene kadar seni rahatsız etmeye devam edecekler. Çöpü dışarı atma vakti."
+  },
+  {
+    "id": "295914668285953",
+    "key": "Quest_57540e44-dcb9-49d1-99e1-8c35783bbdc0.Entry0.Title",
+    "en": "Talk to {NPCShortName(uncle_nelson)} at a payphone",
+    "tr": "{NPCShortName(uncle_nelson)} ile bir ankesörlü telefondan konuş",
+    "tags": [
+      "{NPCShortName(uncle_nelson)}"
+    ]
+  },
+  {
+    "id": "295914668285954",
+    "key": "Quest_57540e44-dcb9-49d1-99e1-8c35783bbdc0.Entry1.Title",
+    "en": "Talk to {NPCShortName(billy_kramer)} at the chemical plant about buying explosives",
+    "tr": "Kimyasal tesiste {NPCShortName(billy_kramer)} ile patlayıcı satın almayı konuş",
+    "tags": [
+      "{NPCShortName(billy_kramer)}"
+    ]
+  },
+  {
+    "id": "295914668285955",
+    "key": "Quest_57540e44-dcb9-49d1-99e1-8c35783bbdc0.Entry2.Title",
+    "en": "Trade {NPCShortName(billy_kramer)} {Amount} {Item} in return for {ItemName(rdx)}",
+    "tr": "{NPCShortName(billy_kramer)} ile {ItemName(rdx)} karşılığında {Amount} {Item} takas et",
+    "tags": [
+      "{NPCShortName(billy_kramer)}",
+      "{Amount}",
+      "{Item}",
+      "{ItemName(rdx)}"
+    ]
+  },
+  {
+    "id": "296593696743424",
+    "key": "Quest_1aec12d5-4d6d-46b5-bab8-c12bafe91390.Title",
+    "en": "Welcome to Hyland Point",
+    "tr": "Hyland Point'e Hoş Geldin"
+  },
+  {
+    "id": "296593700937728",
+    "key": "Quest_1aec12d5-4d6d-46b5-bab8-c12bafe91390.Entry0.Title",
+    "en": "Open your phone and read your messages",
+    "tr": "Telefonunu aç ve mesajlarını oku"
+  },
+  {
+    "id": "296593700937729",
+    "key": "Quest_1aec12d5-4d6d-46b5-bab8-c12bafe91390.Entry1.Title",
+    "en": "Talk to 'U.N.' at a payphone",
+    "tr": "Ankesörlü telefondan 'U.N.' ile konuş"
+  },
+  {
+    "id": "296593700937730",
+    "key": "Quest_1aec12d5-4d6d-46b5-bab8-c12bafe91390.Entry2.Title",
+    "en": "Collect the stash near the fountain",
+    "tr": "Fıskiyenin yanındaki zulayı topla"
+  },
+  {
+    "id": "296593700937731",
+    "key": "Quest_1aec12d5-4d6d-46b5-bab8-c12bafe91390.Entry3.Title",
+    "en": "Collect the stash near the canal",
+    "tr": "Kanalın yanındaki zulayı topla"
+  },
+  {
+    "id": "296593700937732",
+    "key": "Quest_1aec12d5-4d6d-46b5-bab8-c12bafe91390.Entry4.Title",
+    "en": "Collect the stash behind the supermarket",
+    "tr": "Süpermarketin arkasındaki zulayı topla"
+  },
+  {
+    "id": "296593700937733",
+    "key": "Quest_1aec12d5-4d6d-46b5-bab8-c12bafe91390.Entry5.Title",
+    "en": "Head back to the RV",
+    "tr": "Karavana geri dön"
+  },
+  {
+    "id": "296593700937734",
+    "key": "Quest_1aec12d5-4d6d-46b5-bab8-c12bafe91390.Entry6.Title",
+    "en": "Investigate the explosion",
+    "tr": "Patlamayı araştır"
+  },
+  {
+    "id": "296593700937735",
+    "key": "Quest_1aec12d5-4d6d-46b5-bab8-c12bafe91390.Entry7.Title",
+    "en": "Read the note",
+    "tr": "Notu oku"
+  },
+  {
+    "id": "296593700937736",
+    "key": "Quest_1aec12d5-4d6d-46b5-bab8-c12bafe91390.Entry8.Title",
+    "en": "Talk to {NPCShortName(uncle_nelson)} at a payphone",
+    "tr": "{NPCShortName(uncle_nelson)} ile bir ankesörlü telefondan konuş",
+    "tags": [
+      "{NPCShortName(uncle_nelson)}"
+    ]
+  },
+  {
+    "id": "296609396023296",
+    "key": "Quest_57540e44-dcb9-49d1-99e1-8c35783bbdc0.Entry3.Title",
+    "en": "Get {NPCShortName(sam_thompson)} to dig access to the tunnel under Hyland Manor",
+    "tr": "{NPCShortName(sam_thompson)} kişisine Hyland Manor altındaki tünele giriş kazdır",
+    "tags": [
+      "{NPCShortName(sam_thompson)}"
+    ]
+  },
+  {
+    "id": "296609396023297",
+    "key": "Quest_57540e44-dcb9-49d1-99e1-8c35783bbdc0.Entry4.Title",
+    "en": "Wait for {NPCShortName(sam_thompson)} to dig access to the tunnel",
+    "tr": "{NPCShortName(sam_thompson)} kişisinin tünele giriş kazmasını bekle",
+    "tags": [
+      "{NPCShortName(sam_thompson)}"
+    ]
+  },
+  {
+    "id": "296609396023298",
+    "key": "Quest_57540e44-dcb9-49d1-99e1-8c35783bbdc0.Entry5.Title",
+    "en": "Talk to {NPCShortName(stan_carney)} about turning {ItemName(rdx)} into a bomb",
+    "tr": "{NPCShortName(stan_carney)} ile {ItemName(rdx)} maddesini bombaya çevirmeyi konuş",
+    "tags": [
+      "{NPCShortName(stan_carney)}",
+      "{ItemName(rdx)}"
+    ]
+  },
+  {
+    "id": "296609396023299",
+    "key": "Quest_57540e44-dcb9-49d1-99e1-8c35783bbdc0.Entry6.Title",
+    "en": "Kill the thief who keeps stealing the supplies. He is often seen at the docks at night.",
+    "tr": "Malzemeleri sürekli çalan hırsızı öldür. Geceleri sık sık limanda görülür."
+  },
+  {
+    "id": "296609396023300",
+    "key": "Quest_57540e44-dcb9-49d1-99e1-8c35783bbdc0.Entry7.Title",
+    "en": "Get {NPCShortName(stan_carney)} to create a bomb",
+    "tr": "{NPCShortName(stan_carney)} kişisine bomba yaptır",
+    "tags": [
+      "{NPCShortName(stan_carney)}"
+    ]
+  },
+  {
+    "id": "296609396023301",
+    "key": "Quest_57540e44-dcb9-49d1-99e1-8c35783bbdc0.Entry8.Title",
+    "en": "Plant the bomb under Hyland Manor",
+    "tr": "Bombayı Hyland Manor'un altına yerleştir"
+  },
+  {
+    "id": "296609396023302",
+    "key": "Quest_57540e44-dcb9-49d1-99e1-8c35783bbdc0.Entry9.Title",
+    "en": "Wait for the bomb to detonate",
+    "tr": "Bombanın patlamasını bekle"
+  },
+  {
+    "id": "331661593010176",
+    "key": "Quest_329acb06-4c99-49f6-a209-4577d7edcc43.Title",
+    "en": "Deal for the Benzies Family {Status}",
+    "tr": "Benzies Ailesi için Anlaşma {Status}",
+    "tags": [
+      "{Status}"
+    ]
+  },
+  {
+    "id": "331661609787392",
+    "key": "Quest_329acb06-4c99-49f6-a209-4577d7edcc43.Description",
+    "en": "Fulfill your ongoing obligation to the Benzies Family.",
+    "tr": "Benzies Ailesi'ne karşı süregelen yükümlülüğünü yerine getir."
+  },
+  {
+    "id": "331661613981696",
+    "key": "Quest_329acb06-4c99-49f6-a209-4577d7edcc43.Entry0.Title",
+    "en": "Deliver {Quantity} {Item} to {Location}",
+    "tr": "{Quantity} {Item} ürününü {Location} konumuna teslim et",
+    "tags": [
+      "{Quantity}",
+      "{Item}",
+      "{Location}"
+    ]
+  },
+  {
+    "id": "331661613981697",
+    "key": "Quest_329acb06-4c99-49f6-a209-4577d7edcc43.Entry1.Title",
+    "en": "(Optional) Message {NPCShortName(thomas_benzies)} to call off the truce",
+    "tr": "(İsteğe bağlı) Ateşkesi iptal etmek için {NPCShortName(thomas_benzies)} kişisine mesaj at",
+    "tags": [
+      "{NPCShortName(thomas_benzies)}"
+    ]
+  },
+  {
+    "id": "331863162871808",
+    "key": "Quest_1a5e1096-bf76-4f61-8564-8217665dc943.Title",
+    "en": "Unfavourable Agreements",
+    "tr": "Elverişsiz Anlaşmalar"
+  },
+  {
+    "id": "331863162871809",
+    "key": "Quest_1a5e1096-bf76-4f61-8564-8217665dc943.Description",
+    "en": "You've received a message from someone offering you a deal.",
+    "tr": "Sana anlaşma teklif eden birinden mesaj aldın."
+  },
+  {
+    "id": "331863162871810",
+    "key": "Quest_1a5e1096-bf76-4f61-8564-8217665dc943.Entry0.Title",
+    "en": "Read the message from the unknown contact",
+    "tr": "Bilinmeyen kişiden gelen mesajı oku"
+  },
+  {
+    "id": "331863162871811",
+    "key": "Quest_1a5e1096-bf76-4f61-8564-8217665dc943.Entry1.Title",
+    "en": "Meet the stranger at the parking lot next to Taco Ticklers",
+    "tr": "Yabancıyla Taco Ticklers yanındaki otoparkta buluş"
+  },
+  {
+    "id": "334080980803584",
+    "key": "Quest_e5314966-09b3-42a0-9757-cb1a09acf999.Title",
+    "en": "Needin' the Green",
+    "tr": "Paraya İhtiyaç Var"
+  },
+  {
+    "id": "334080984997888",
+    "key": "Quest_e5314966-09b3-42a0-9757-cb1a09acf999.Description",
+    "en": "Time to make some MONEY!!!",
+    "tr": "PARA kazanma zamanı!!!"
+  },
+  {
+    "id": "334080984997889",
+    "key": "Quest_e5314966-09b3-42a0-9757-cb1a09acf999.Entry0.Title",
+    "en": "Earn {Total} ({Count}/{Total})",
+    "tr": "{Total} kazan ({Count}/{Total})",
+    "tags": [
+      "{Total}",
+      "{Count}",
+      "{Total}"
+    ]
+  },
+  {
+    "id": "334122785431552",
+    "key": "Quest_830e2efe-b98f-495d-a44e-c17c7c94f517.Title",
+    "en": "Making the Rounds",
+    "tr": "Ziyaret Turları"
+  },
+  {
+    "id": "334122785431553",
+    "key": "Quest_830e2efe-b98f-495d-a44e-c17c7c94f517.Description",
+    "en": "Explore Hyland Point and talk to some people of interest.",
+    "tr": "Hyland Point'i keşfet ve ilginç insanlarla konuş."
+  },
+  {
+    "id": "334122785431554",
+    "key": "Quest_830e2efe-b98f-495d-a44e-c17c7c94f517.Entry0.Title",
+    "en": "Talk to the real estate agent",
+    "tr": "Emlakçıyla konuş"
+  },
+  {
+    "id": "334122785431555",
+    "key": "Quest_830e2efe-b98f-495d-a44e-c17c7c94f517.Entry1.Title",
+    "en": "Talk to the dealership manager",
+    "tr": "Galeri müdürüyle konuş"
+  },
+  {
+    "id": "334122789625856",
+    "key": "Quest_830e2efe-b98f-495d-a44e-c17c7c94f517.Entry2.Title",
+    "en": "Talk to the mechanic",
+    "tr": "Tamirciyle konuş"
+  },
+  {
+    "id": "357816089960448",
+    "key": "Quest_0de99478-27ef-4cc5-83a0-d6c62cb7001d.Title",
+    "en": "Tutorial: Chemists",
+    "tr": "Eğitim: Kimyagerler"
+  },
+  {
+    "id": "357816094154752",
+    "key": "Quest_0de99478-27ef-4cc5-83a0-d6c62cb7001d.Description",
+    "en": "Learn how to manage chemists.",
+    "tr": "Kimyagerleri nasıl yöneteceğini öğren."
+  },
+  {
+    "id": "357816094154753",
+    "key": "Quest_0de99478-27ef-4cc5-83a0-d6c62cb7001d.Entry0.Title",
+    "en": "Use the {ItemName(managementclipboard)} to assign the chemist a locker",
+    "tr": "Kimyagere dolap atamak için {ItemName(managementclipboard)} kullan",
+    "tags": [
+      "{ItemName(managementclipboard)}"
+    ]
+  },
+  {
+    "id": "357816094154754",
+    "key": "Quest_0de99478-27ef-4cc5-83a0-d6c62cb7001d.Entry1.Title",
+    "en": "Assign a station to the chemist",
+    "tr": "Kimyagere bir istasyon ata"
+  },
+  {
+    "id": "357816094154755",
+    "key": "Quest_0de99478-27ef-4cc5-83a0-d6c62cb7001d.Entry2.Title",
+    "en": "Put cash in the chemist's locker",
+    "tr": "Kimyagerin dolabına nakit koy"
+  },
+  {
+    "id": "357825288069120",
+    "key": "Quest_8e9bf6c1-9c89-4abe-9ac2-f01602e03404.Title",
+    "en": "Tutorial: Handlers",
+    "tr": "Eğitim: Taşıyıcılar"
+  },
+  {
+    "id": "357825292263424",
+    "key": "Quest_8e9bf6c1-9c89-4abe-9ac2-f01602e03404.Description",
+    "en": "Learn how to manage handlers.",
+    "tr": "Taşıyıcıları nasıl yöneteceğini öğren."
+  },
+  {
+    "id": "357825292263425",
+    "key": "Quest_8e9bf6c1-9c89-4abe-9ac2-f01602e03404.Entry0.Title",
+    "en": "Use the {ItemName(managementclipboard)} to assign the handler a locker",
+    "tr": "Taşıyıcıya dolap atamak için {ItemName(managementclipboard)} kullan",
+    "tags": [
+      "{ItemName(managementclipboard)}"
+    ]
+  },
+  {
+    "id": "357825292263426",
+    "key": "Quest_8e9bf6c1-9c89-4abe-9ac2-f01602e03404.Entry1.Title",
+    "en": "Assign a packaging station to the handler",
+    "tr": "Taşıyıcıya bir paketleme istasyonu ata"
+  },
+  {
+    "id": "357825292263427",
+    "key": "Quest_8e9bf6c1-9c89-4abe-9ac2-f01602e03404.Entry2.Title",
+    "en": "Put cash in the handler's locker",
+    "tr": "Taşıyıcının dolabına nakit koy"
+  },
+  {
+    "id": "357833320161280",
+    "key": "Quest_c7c962c4-e486-4161-95e2-49ba01f49e49.Title",
+    "en": "Tutorial: Botanists",
+    "tr": "Eğitim: Botanikçiler"
+  },
+  {
+    "id": "357833320161281",
+    "key": "Quest_c7c962c4-e486-4161-95e2-49ba01f49e49.Description",
+    "en": "Learn how to manage botanists.",
+    "tr": "Botanikçileri nasıl yöneteceğini öğren."
+  },
+  {
+    "id": "357833320161282",
+    "key": "Quest_c7c962c4-e486-4161-95e2-49ba01f49e49.Entry0.Title",
+    "en": "Use the {ItemName(managementclipboard)} to assign the botanist a locker",
+    "tr": "Botanikçiye dolap atamak için {ItemName(managementclipboard)} kullan",
+    "tags": [
+      "{ItemName(managementclipboard)}"
+    ]
+  },
+  {
+    "id": "357833320161283",
+    "key": "Quest_c7c962c4-e486-4161-95e2-49ba01f49e49.Entry1.Title",
+    "en": "Assign a supplies source to the botanist",
+    "tr": "Botanikçiye bir malzeme kaynağı ata"
+  },
+  {
+    "id": "357833320161284",
+    "key": "Quest_c7c962c4-e486-4161-95e2-49ba01f49e49.Entry2.Title",
+    "en": "Assign a pot or grow tent to the botanist",
+    "tr": "Botanikçiye bir saksı veya yetiştirme çadırı ata"
+  },
+  {
+    "id": "357833320161285",
+    "key": "Quest_c7c962c4-e486-4161-95e2-49ba01f49e49.Entry3.Title",
+    "en": "Set the pot/grow tent destination",
+    "tr": "Saksının/yetiştirme çadırının hedefini ayarla"
+  },
+  {
+    "id": "357833320161286",
+    "key": "Quest_c7c962c4-e486-4161-95e2-49ba01f49e49.Entry4.Title",
+    "en": "Put cash in the botanist's locker",
+    "tr": "Botanikçinin dolabına nakit koy"
+  },
+  {
+    "id": "357841746518016",
+    "key": "Quest_85bc22f9-c4c9-438c-b38d-e046e84330b6.Title",
+    "en": "Tutorial: Cleaners",
+    "tr": "Eğitim: Temizlikçiler"
+  },
+  {
+    "id": "357841746518017",
+    "key": "Quest_85bc22f9-c4c9-438c-b38d-e046e84330b6.Description",
+    "en": "Learn how to manage cleaners.",
+    "tr": "Temizlikçileri nasıl yöneteceğini öğren."
+  },
+  {
+    "id": "357841746518018",
+    "key": "Quest_85bc22f9-c4c9-438c-b38d-e046e84330b6.Entry0.Title",
+    "en": "Use the {ItemName(managementclipboard)} to assign the cleaner a locker",
+    "tr": "Temizlikçiye dolap atamak için {ItemName(managementclipboard)} kullan",
+    "tags": [
+      "{ItemName(managementclipboard)}"
+    ]
+  },
+  {
+    "id": "357841746518019",
+    "key": "Quest_85bc22f9-c4c9-438c-b38d-e046e84330b6.Entry1.Title",
+    "en": "Assign a trash can to the cleaner",
+    "tr": "Temizlikçiye bir çöp kutusu ata"
+  },
+  {
+    "id": "357841746518020",
+    "key": "Quest_85bc22f9-c4c9-438c-b38d-e046e84330b6.Entry2.Title",
+    "en": "Put cash in the cleaner's locker",
+    "tr": "Temizlikçinin dolabına nakit koy"
+  },
+  {
+    "id": "359522588680192",
+    "key": "Quest_a63d0e02-84fa-4922-96a3-18cad4c05fc9.Title",
+    "en": "We Need To Cook",
+    "tr": "Pişirmemiz Lazım"
+  },
+  {
+    "id": "359522588680193",
+    "key": "Quest_a63d0e02-84fa-4922-96a3-18cad4c05fc9.Description",
+    "en": "You're not going to get too far if you're only pushing weed. Time to move onto something a bit harder.",
+    "tr": "Sadece ot satarak çok ileri gidemezsin. Biraz daha sert bir şeye geçme vakti."
+  },
+  {
+    "id": "359522588680194",
+    "key": "Quest_a63d0e02-84fa-4922-96a3-18cad4c05fc9.Entry0.Title",
+    "en": "Talk to {NPCShortName(uncle_nelson)} at a payphone",
+    "tr": "{NPCShortName(uncle_nelson)} ile bir ankesörlü telefondan konuş",
+    "tags": [
+      "{NPCShortName(uncle_nelson)}"
+    ]
+  },
+  {
+    "id": "359522588680195",
+    "key": "Quest_a63d0e02-84fa-4922-96a3-18cad4c05fc9.Entry1.Title",
+    "en": "Unlock the supplier in Westville (see contacts app for more info)",
+    "tr": "Westville'deki tedarikçiyi aç (daha fazla bilgi için kişiler uygulamasına bak)"
+  },
+  {
+    "id": "359522588680196",
+    "key": "Quest_a63d0e02-84fa-4922-96a3-18cad4c05fc9.Entry2.Title",
+    "en": "Purchase a chemistry station from {NPCShortName(oscar_holland)}",
+    "tr": "{NPCShortName(oscar_holland)} kişisinden bir kimya istasyonu satın al",
+    "tags": [
+      "{NPCShortName(oscar_holland)}"
+    ]
+  },
+  {
+    "id": "359522588680197",
+    "key": "Quest_a63d0e02-84fa-4922-96a3-18cad4c05fc9.Entry3.Title",
+    "en": "Purchase a lab oven from {NPCShortName(oscar_holland)}",
+    "tr": "{NPCShortName(oscar_holland)} kişisinden bir laboratuvar fırını satın al",
+    "tags": [
+      "{NPCShortName(oscar_holland)}"
+    ]
+  },
+  {
+    "id": "359522588680198",
+    "key": "Quest_a63d0e02-84fa-4922-96a3-18cad4c05fc9.Entry4.Title",
+    "en": "Purchase acid from {NPCShortName(oscar_holland)}",
+    "tr": "{NPCShortName(oscar_holland)} kişisinden asit satın al",
+    "tags": [
+      "{NPCShortName(oscar_holland)}"
+    ]
+  },
+  {
+    "id": "359522588680199",
+    "key": "Quest_a63d0e02-84fa-4922-96a3-18cad4c05fc9.Entry5.Title",
+    "en": "Purchase phosphorus from {NPCShortName(oscar_holland)}",
+    "tr": "{NPCShortName(oscar_holland)} kişisinden fosfor satın al",
+    "tags": [
+      "{NPCShortName(oscar_holland)}"
+    ]
+  },
+  {
+    "id": "359522588680200",
+    "key": "Quest_a63d0e02-84fa-4922-96a3-18cad4c05fc9.Entry6.Title",
+    "en": "Order a dead drop from {NPCShortName(shirley_watts)}",
+    "tr": "{NPCShortName(shirley_watts)} kişisinden bir gizli nokta sipariş et",
+    "tags": [
+      "{NPCShortName(shirley_watts)}"
+    ]
+  },
+  {
+    "id": "359522588680201",
+    "key": "Quest_a63d0e02-84fa-4922-96a3-18cad4c05fc9.Entry7.Title",
+    "en": "Cook liquid meth at the chemistry station",
+    "tr": "Kimya istasyonunda sıvı met pişir"
+  },
+  {
+    "id": "359522588680202",
+    "key": "Quest_a63d0e02-84fa-4922-96a3-18cad4c05fc9.Entry8.Title",
+    "en": "Bake the liquid meth in the lab oven",
+    "tr": "Sıvı meti laboratuvar fırınında pişir"
+  },
+  {
+    "id": "359614653652992",
+    "key": "Quest_9b192cde-b87f-4ee7-8f43-b8e3775a04c7.Title",
+    "en": "Wretched Hive of Scum and Villainy",
+    "tr": "Alçaklar ve Şerefsizler Yuvası"
+  },
+  {
+    "id": "359614653652993",
+    "key": "Quest_9b192cde-b87f-4ee7-8f43-b8e3775a04c7.Description",
+    "en": "Acquaint yourself with the inhabitants of the warehouse.",
+    "tr": "Deponun sakinleriyle tanış."
+  },
+  {
+    "id": "359614653652994",
+    "key": "Quest_9b192cde-b87f-4ee7-8f43-b8e3775a04c7.Entry0.Title",
+    "en": "Talk to {NPCShortName(uncle_nelson)} at a payphone",
+    "tr": "{NPCShortName(uncle_nelson)} ile bir ankesörlü telefondan konuş",
+    "tags": [
+      "{NPCShortName(uncle_nelson)}"
+    ]
+  },
+  {
+    "id": "359614653652995",
+    "key": "Quest_9b192cde-b87f-4ee7-8f43-b8e3775a04c7.Entry1.Title",
+    "en": "Gain access to the warehouse",
+    "tr": "Depoya erişim sağla"
+  },
+  {
+    "id": "359614653652996",
+    "key": "Quest_9b192cde-b87f-4ee7-8f43-b8e3775a04c7.Entry2.Title",
+    "en": "Talk to the merchant",
+    "tr": "Tüccarla konuş"
+  },
+  {
+    "id": "359614653652997",
+    "key": "Quest_9b192cde-b87f-4ee7-8f43-b8e3775a04c7.Entry3.Title",
+    "en": "Talk to the arms dealer",
+    "tr": "Silah satıcısıyla konuş"
+  },
+  {
+    "id": "359614653652998",
+    "key": "Quest_9b192cde-b87f-4ee7-8f43-b8e3775a04c7.Entry4.Title",
+    "en": "Talk to the fixer",
+    "tr": "Ayarlayıcıyla konuş"
+  },
+  {
+    "id": "359750733651968",
+    "key": "Quest_a3f6ef26-47eb-462a-ad58-8767d45a1737.Title",
+    "en": "Clean Cash",
+    "tr": "Temiz Para"
+  },
+  {
+    "id": "359750733651969",
+    "key": "Quest_a3f6ef26-47eb-462a-ad58-8767d45a1737.Description",
+    "en": "You've reached your ATM weekly deposit limit. If you want to convert more cash to online balance, you'll need to start laundering cash through a business.",
+    "tr": "ATM haftalık yatırma limitine ulaştın. Daha fazla nakdi çevrimiçi bakiyeye çevirmek istiyorsan bir işletme üzerinden para aklamaya başlaman gerekecek."
+  },
+  {
+    "id": "359750733651970",
+    "key": "Quest_a3f6ef26-47eb-462a-ad58-8767d45a1737.Entry0.Title",
+    "en": "Talk to {NPCShortName(uncle_nelson)} at a payphone",
+    "tr": "{NPCShortName(uncle_nelson)} ile bir ankesörlü telefondan konuş",
+    "tags": [
+      "{NPCShortName(uncle_nelson)}"
+    ]
+  },
+  {
+    "id": "359750733651971",
+    "key": "Quest_a3f6ef26-47eb-462a-ad58-8767d45a1737.Entry1.Title",
+    "en": "Purchase a business at Ray's Realty",
+    "tr": "Ray's Realty'den bir işletme satın al"
+  },
+  {
+    "id": "359750733651972",
+    "key": "Quest_a3f6ef26-47eb-462a-ad58-8767d45a1737.Entry2.Title",
+    "en": "Go to your new business",
+    "tr": "Yeni işletmene git"
+  },
+  {
+    "id": "359750733651973",
+    "key": "Quest_a3f6ef26-47eb-462a-ad58-8767d45a1737.Entry3.Title",
+    "en": "Use the laundering station to start a new laundering operation",
+    "tr": "Yeni bir para aklama işlemi başlatmak için para aklama istasyonunu kullan"
+  },
+  {
+    "id": "359750733651974",
+    "key": "Quest_a3f6ef26-47eb-462a-ad58-8767d45a1737.Entry4.Title",
+    "en": "Wait for the laundering operation to complete",
+    "tr": "Para aklama işleminin tamamlanmasını bekle"
+  },
+  {
+    "id": "361572714143744",
+    "key": "Quest_7187a66d-0359-4caa-93bc-8dcae901e679.Title",
+    "en": "Mixing Mania",
+    "tr": "Karıştırma Çılgınlığı"
+  },
+  {
+    "id": "361572714143745",
+    "key": "Quest_7187a66d-0359-4caa-93bc-8dcae901e679.Description",
+    "en": "Purchase a mixing station and make your first custom mix.",
+    "tr": "Bir karıştırma istasyonu satın al ve ilk özel karışımını yap."
+  },
+  {
+    "id": "361572714143746",
+    "key": "Quest_7187a66d-0359-4caa-93bc-8dcae901e679.Entry0.Title",
+    "en": "Talk to {NPCShortName(uncle_nelson)} at a payphone",
+    "tr": "{NPCShortName(uncle_nelson)} ile bir ankesörlü telefondan konuş",
+    "tags": [
+      "{NPCShortName(uncle_nelson)}"
+    ]
+  },
+  {
+    "id": "361572714143747",
+    "key": "Quest_7187a66d-0359-4caa-93bc-8dcae901e679.Entry1.Title",
+    "en": "Purchase a mixing station from the hardware store",
+    "tr": "Hırdavatçıdan bir karıştırma istasyonu satın al"
+  },
+  {
+    "id": "361572714143748",
+    "key": "Quest_7187a66d-0359-4caa-93bc-8dcae901e679.Entry2.Title",
+    "en": "Place the mixing station",
+    "tr": "Karıştırma istasyonunu yerleştir"
+  },
+  {
+    "id": "361572714143749",
+    "key": "Quest_7187a66d-0359-4caa-93bc-8dcae901e679.Entry3.Title",
+    "en": "Go to Gas-Mart",
+    "tr": "Gas-Mart'a git"
+  },
+  {
+    "id": "361572714143750",
+    "key": "Quest_7187a66d-0359-4caa-93bc-8dcae901e679.Entry4.Title",
+    "en": "Buy a mixing ingredient from Gas-Mart",
+    "tr": "Gas-Mart'tan bir karışım malzemesi satın al"
+  },
+  {
+    "id": "361572714143751",
+    "key": "Quest_7187a66d-0359-4caa-93bc-8dcae901e679.Entry5.Title",
+    "en": "Start a new mix at the mixing station",
+    "tr": "Karıştırma istasyonunda yeni bir karışım başlat"
+  },
+  {
+    "id": "361572714143752",
+    "key": "Quest_7187a66d-0359-4caa-93bc-8dcae901e679.Entry6.Title",
+    "en": "Wait for the mix to complete",
+    "tr": "Karışımın tamamlanmasını bekle"
+  },
+  {
+    "id": "361572714143753",
+    "key": "Quest_7187a66d-0359-4caa-93bc-8dcae901e679.Entry7.Title",
+    "en": "Collect the new product",
+    "tr": "Yeni ürünü topla"
+  },
+  {
+    "id": "361572714143754",
+    "key": "Quest_7187a66d-0359-4caa-93bc-8dcae901e679.Entry8.Title",
+    "en": "Talk to {NPCShortName(uncle_nelson)} at a payphone",
+    "tr": "{NPCShortName(uncle_nelson)} ile bir ankesörlü telefondan konuş",
+    "tags": [
+      "{NPCShortName(uncle_nelson)}"
+    ]
+  },
+  {
+    "id": "361572714143755",
+    "key": "Quest_7187a66d-0359-4caa-93bc-8dcae901e679.Entry9.Title",
+    "en": "Mix a strain worth at least $60",
+    "tr": "En az 60$ değerinde bir tür karıştır"
+  },
+  {
+    "id": "362677137301504",
+    "key": "Quest_04b6e82d-fb51-4caa-baf1-4724e16cf155.Title",
+    "en": "Dodgy Dealing",
+    "tr": "Şüpheli İşler"
+  },
+  {
+    "id": "362677137301505",
+    "key": "Quest_04b6e82d-fb51-4caa-baf1-4724e16cf155.Description",
+    "en": "Recruit and manage your first dealer to handle distribution for you.",
+    "tr": "Dağıtımı senin için halledecek ilk satıcını işe al ve yönet."
+  },
+  {
+    "id": "362677137301506",
+    "key": "Quest_04b6e82d-fb51-4caa-baf1-4724e16cf155.Entry0.Title",
+    "en": "Talk to {NPCShortName(uncle_nelson)} at a payphone",
+    "tr": "{NPCShortName(uncle_nelson)} ile bir ankesörlü telefondan konuş",
+    "tags": [
+      "{NPCShortName(uncle_nelson)}"
+    ]
+  },
+  {
+    "id": "362677141495808",
+    "key": "Quest_04b6e82d-fb51-4caa-baf1-4724e16cf155.Entry1.Title",
+    "en": "Unlock {NPCShortName(chloe_bowers)}, {NPCShortName(ludwig_meyer)}, or {NPCShortName(beth_penn)}",
+    "tr": "{NPCShortName(chloe_bowers)}, {NPCShortName(ludwig_meyer)} veya {NPCShortName(beth_penn)} kişisini aç",
+    "tags": [
+      "{NPCShortName(chloe_bowers)}",
+      "{NPCShortName(ludwig_meyer)}",
+      "{NPCShortName(beth_penn)}"
+    ]
+  },
+  {
+    "id": "362677141495809",
+    "key": "Quest_04b6e82d-fb51-4caa-baf1-4724e16cf155.Entry2.Title",
+    "en": "Reach 'friendly' relationship status with {NPCShortName(chloe_bowers)}, {NPCShortName(ludwig_meyer)}, or {NPCShortName(beth_penn)}",
+    "tr": "{NPCShortName(chloe_bowers)}, {NPCShortName(ludwig_meyer)} veya {NPCShortName(beth_penn)} ile 'dost' ilişki seviyesine ulaş",
+    "tags": [
+      "{NPCShortName(chloe_bowers)}",
+      "{NPCShortName(ludwig_meyer)}",
+      "{NPCShortName(beth_penn)}"
+    ]
+  },
+  {
+    "id": "362677141495810",
+    "key": "Quest_04b6e82d-fb51-4caa-baf1-4724e16cf155.Entry3.Title",
+    "en": "Talk to {NPCFullName(benji_coleman)} in motel room #2",
+    "tr": "2 numaralı motel odasında {NPCFullName(benji_coleman)} ile konuş",
+    "tags": [
+      "{NPCFullName(benji_coleman)}"
+    ]
+  },
+  {
+    "id": "362677141495811",
+    "key": "Quest_04b6e82d-fb51-4caa-baf1-4724e16cf155.Entry4.Title",
+    "en": "Recruit {NPCFullName(benji_coleman)}",
+    "tr": "{NPCFullName(benji_coleman)} kişisini işe al",
+    "tags": [
+      "{NPCFullName(benji_coleman)}"
+    ]
+  },
+  {
+    "id": "362677141495812",
+    "key": "Quest_04b6e82d-fb51-4caa-baf1-4724e16cf155.Entry5.Title",
+    "en": "Provide {NPCShortName(benji_coleman)} with at least 10x weed",
+    "tr": "{NPCShortName(benji_coleman)} kişisine en az 10x ot sağla",
+    "tags": [
+      "{NPCShortName(benji_coleman)}"
+    ]
+  },
+  {
+    "id": "362677141495813",
+    "key": "Quest_04b6e82d-fb51-4caa-baf1-4724e16cf155.Entry6.Title",
+    "en": "Assign at least 3 customers to {NPCShortName(benji_coleman)}",
+    "tr": "{NPCShortName(benji_coleman)} kişisine en az 3 müşteri ata",
+    "tags": [
+      "{NPCShortName(benji_coleman)}"
+    ]
+  },
+  {
+    "id": "362677141495814",
+    "key": "Quest_04b6e82d-fb51-4caa-baf1-4724e16cf155.Entry7.Title",
+    "en": "Wait for {NPCShortName(benji_coleman)} to complete a deal",
+    "tr": "{NPCShortName(benji_coleman)} kişisinin bir anlaşma tamamlamasını bekle",
+    "tags": [
+      "{NPCShortName(benji_coleman)}"
+    ]
+  },
+  {
+    "id": "362677141495815",
+    "key": "Quest_04b6e82d-fb51-4caa-baf1-4724e16cf155.Entry8.Title",
+    "en": "Collect the cash from {NPCShortName(benji_coleman)}",
+    "tr": "{NPCShortName(benji_coleman)} kişisinden nakdi topla",
+    "tags": [
+      "{NPCShortName(benji_coleman)}"
+    ]
+  },
+  {
+    "id": "363535681970176",
+    "key": "Quest_9ada39cf-8ad7-48b7-ad56-b81847650e4d.Title",
+    "en": "Moving Up",
+    "tr": "Bir Üst Kademe"
+  },
+  {
+    "id": "363535686164480",
+    "key": "Quest_9ada39cf-8ad7-48b7-ad56-b81847650e4d.Description",
+    "en": "You'll need more space if you're looking to get serious. Time to save for a new property.",
+    "tr": "Ciddiye binmek istiyorsan daha fazla alana ihtiyacın olacak. Yeni bir mülk için para biriktirme vakti."
+  },
+  {
+    "id": "363535686164481",
+    "key": "Quest_9ada39cf-8ad7-48b7-ad56-b81847650e4d.Entry0.Title",
+    "en": "Save {Amount} for a new property",
+    "tr": "Yeni bir mülk için {Amount} biriktir",
+    "tags": [
+      "{Amount}"
+    ]
+  },
+  {
+    "id": "363535686164482",
+    "key": "Quest_9ada39cf-8ad7-48b7-ad56-b81847650e4d.Entry1.Title",
+    "en": "Talk to {NPCFullName(ming)} at the Chinese restaurant",
+    "tr": "Çin restoranında {NPCFullName(ming)} ile konuş",
+    "tags": [
+      "{NPCFullName(ming)}"
+    ]
+  },
+  {
+    "id": "363535686164483",
+    "key": "Quest_9ada39cf-8ad7-48b7-ad56-b81847650e4d.Entry2.Title",
+    "en": "Purchase the room above the Chinese Restaurant",
+    "tr": "Çin Restoranı'nın üstündeki odayı satın al"
+  },
+  {
+    "id": "363535686164484",
+    "key": "Quest_9ada39cf-8ad7-48b7-ad56-b81847650e4d.Entry3.Title",
+    "en": "Move the grow tents and packaging station to the new room",
+    "tr": "Yetiştirme çadırlarını ve paketleme istasyonunu yeni odaya taşı"
+  },
+  {
+    "id": "363535686164485",
+    "key": "Quest_9ada39cf-8ad7-48b7-ad56-b81847650e4d.Entry4.Title",
+    "en": "Unlock {Total} customers ({Count}/{Total})",
+    "tr": "{Total} müşteriyi aç ({Count}/{Total})",
+    "tags": [
+      "{Total}",
+      "{Count}",
+      "{Total}"
+    ]
+  },
+  {
+    "id": "365666631671808",
+    "key": "contract.Entry0.Title",
+    "en": "{Location}",
+    "tr": "{Location}",
+    "tags": [
+      "{Location}"
+    ]
+  },
+  {
+    "id": "694381626515456",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Title",
+    "en": "Another Day in Paradise",
+    "tr": "Cennette Bir Başka Gün"
+  },
+  {
+    "id": "694381647486976",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry0.Title",
+    "en": "Grab the trimmers from the storage rack and harvest the fully-grown weed plant",
+    "tr": "Depolama rafından budayıcıları al ve tamamen büyümüş ot bitkisini hasat et"
+  },
+  {
+    "id": "694381647486977",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry1.Title",
+    "en": "Package the weed at the packaging station",
+    "tr": "Ot'u paketleme istasyonunda paketle"
+  },
+  {
+    "id": "694381647486978",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry2.Title",
+    "en": "Move the {ItemName(ogkush)} into your inventory",
+    "tr": "{ItemName(ogkush)} ürününü envanterine taşı",
+    "tags": [
+      "{ItemName(ogkush)}"
+    ]
+  },
+  {
+    "id": "694381647486979",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry3.Title",
+    "en": "Grab the watering can from the storage rack",
+    "tr": "Depolama rafından sulama kabını al"
+  },
+  {
+    "id": "694381647486980",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry4.Title",
+    "en": "Fill up the watering can at the sink and water the other weed plant",
+    "tr": "Sulama kabını lavaboda doldur ve diğer ot bitkisini sula"
+  },
+  {
+    "id": "694381647486981",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry5.Title",
+    "en": "Respond to your customers in the messages app",
+    "tr": "Mesajlar uygulamasında müşterilerine yanıt ver"
+  },
+  {
+    "id": "694381647486982",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry6.Title",
+    "en": "Talk to {NPCShortName(uncle_nelson)} outside",
+    "tr": "Dışarıda {NPCShortName(uncle_nelson)} ile konuş",
+    "tags": [
+      "{NPCShortName(uncle_nelson)}"
+    ]
+  },
+  {
+    "id": "694381647486983",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry7.Title",
+    "en": "Drive into town",
+    "tr": "Kasabaya doğru sür"
+  },
+  {
+    "id": "694381647486984",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry8.Title",
+    "en": "Park the car",
+    "tr": "Arabayı park et"
+  },
+  {
+    "id": "694381647486985",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry9.Title",
+    "en": "Complete all deals",
+    "tr": "Tüm anlaşmaları tamamla"
+  },
+  {
+    "id": "694381647486986",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry10.Title",
+    "en": "Open the contacts app",
+    "tr": "Kişiler uygulamasını aç"
+  },
+  {
+    "id": "694381647486987",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry11.Title",
+    "en": "Give a free sample to {NPCShortName(chelsey_milson)} near the doctor's office",
+    "tr": "Doktor muayenehanesinin yanındaki {NPCShortName(chelsey_milson)} kişisine ücretsiz numune ver",
+    "tags": [
+      "{NPCShortName(chelsey_milson)}"
+    ]
+  },
+  {
+    "id": "694381647486988",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry12.Title",
+    "en": "Purchase {ItemQuantity(2)} soil from the hardware store",
+    "tr": "Hırdavatçıdan {ItemQuantity(2)} toprak satın al",
+    "tags": [
+      "{ItemQuantity(2)}"
+    ]
+  },
+  {
+    "id": "694381647486989",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry13.Title",
+    "en": "Talk to Uncle Nelson's contact at the motel",
+    "tr": "Motelde Uncle Nelson'ın bağlantısıyla konuş"
+  },
+  {
+    "id": "694381647486990",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry14.Title",
+    "en": "Drive back to the ranch",
+    "tr": "Çiftliğe geri sür"
+  },
+  {
+    "id": "694381647486991",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry15.Title",
+    "en": "Return to {NPCShortName(uncle_nelson)}",
+    "tr": "{NPCShortName(uncle_nelson)} kişisine dön",
+    "tags": [
+      "{NPCShortName(uncle_nelson)}"
+    ]
+  },
+  {
+    "id": "694381647486992",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry16.Title",
+    "en": "Sow a weed seed in the empty pot",
+    "tr": "Boş saksıya bir ot tohumu ek"
+  },
+  {
+    "id": "694381647486993",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry17.Title",
+    "en": "Water the seed",
+    "tr": "Tohumu sula"
+  },
+  {
+    "id": "694381647486994",
+    "key": "Quest_45a3ebee-59cb-4b8b-9e35-353e310f19f5.Entry18.Title",
+    "en": "Go to sleep",
+    "tr": "Uyumaya git"
+  },
+  {
+    "id": "696531203121152",
+    "key": "Quest_a1c3b3d6-e9ec-4153-9ee4-da7e93349f3b.Title",
+    "en": "On the Grind",
+    "tr": "İş Başında"
+  },
+  {
+    "id": "696531232481280",
+    "key": "Quest_a1c3b3d6-e9ec-4153-9ee4-da7e93349f3b.Description",
+    "en": "Get some deals done, and start expanding your customer base.",
+    "tr": "Birkaç anlaşma tamamla ve müşteri tabanını genişletmeye başla."
+  },
+  {
+    "id": "696531236675584",
+    "key": "Quest_a1c3b3d6-e9ec-4153-9ee4-da7e93349f3b.Entry0.Title",
+    "en": "Wait for a message from a customer",
+    "tr": "Bir müşteriden mesaj bekle"
+  },
+  {
+    "id": "696531236675585",
+    "key": "Quest_a1c3b3d6-e9ec-4153-9ee4-da7e93349f3b.Entry1.Title",
+    "en": "Schedule your first deal",
+    "tr": "İlk anlaşmanı planla"
+  },
+  {
+    "id": "696531236675586",
+    "key": "Quest_a1c3b3d6-e9ec-4153-9ee4-da7e93349f3b.Entry2.Title",
+    "en": "Complete your first deal",
+    "tr": "İlk anlaşmanı tamamla"
+  },
+  {
+    "id": "696531236675587",
+    "key": "Quest_a1c3b3d6-e9ec-4153-9ee4-da7e93349f3b.Entry3.Title",
+    "en": "Buy and place another grow tent",
+    "tr": "Bir yetiştirme çadırı daha satın al ve yerleştir"
+  },
+  {
+    "id": "696531236675588",
+    "key": "Quest_a1c3b3d6-e9ec-4153-9ee4-da7e93349f3b.Entry4.Title",
+    "en": "Complete {Total} deals ({Count}/{Total})",
+    "tr": "{Total} anlaşma tamamla ({Count}/{Total})",
+    "tags": [
+      "{Total}",
+      "{Count}",
+      "{Total}"
+    ]
+  },
+  {
+    "id": "696531236675589",
+    "key": "Quest_a1c3b3d6-e9ec-4153-9ee4-da7e93349f3b.Entry5.Title",
+    "en": "Talk to {NPCShortName(uncle_nelson)} at a payphone",
+    "tr": "{NPCShortName(uncle_nelson)} ile bir ankesörlü telefondan konuş",
+    "tags": [
+      "{NPCShortName(uncle_nelson)}"
+    ]
+  },
+  {
+    "id": "696531236675590",
+    "key": "Quest_a1c3b3d6-e9ec-4153-9ee4-da7e93349f3b.Entry6.Title",
+    "en": "Open the contacts app",
+    "tr": "Kişiler uygulamasını aç"
+  },
+  {
+    "id": "696531236675591",
+    "key": "Quest_a1c3b3d6-e9ec-4153-9ee4-da7e93349f3b.Entry7.Title",
+    "en": "Select a friend of an unlocked customer in your contacts app",
+    "tr": "Kişiler uygulamanda açılmış bir müşterinin arkadaşını seç"
+  },
+  {
+    "id": "696531236675592",
+    "key": "Quest_a1c3b3d6-e9ec-4153-9ee4-da7e93349f3b.Entry8.Title",
+    "en": "Open the map app to see your potential customers",
+    "tr": "Potansiyel müşterilerini görmek için harita uygulamasını aç"
+  },
+  {
+    "id": "696531236675593",
+    "key": "Quest_a1c3b3d6-e9ec-4153-9ee4-da7e93349f3b.Entry9.Title",
+    "en": "Offer a free sample to a potential customer",
+    "tr": "Potansiyel bir müşteriye ücretsiz numune teklif et"
+  },
+  {
+    "id": "696549964242944",
+    "key": "Quest_4c3a4a78-5697-4b68-a8fd-8bfbe7ee57e0.Title",
+    "en": "Keeping it Fresh",
+    "tr": "Taze Tutalım"
+  },
+  {
+    "id": "696549964242945",
+    "key": "Quest_4c3a4a78-5697-4b68-a8fd-8bfbe7ee57e0.Entry0.Title",
+    "en": "Put the trash in the trash can",
+    "tr": "Çöpü çöp kutusuna at"
+  },
+  {
+    "id": "696549964242946",
+    "key": "Quest_4c3a4a78-5697-4b68-a8fd-8bfbe7ee57e0.Entry1.Title",
+    "en": "Buy a trash bag from the hardware store",
+    "tr": "Hırdavatçıdan bir çöp poşeti satın al"
+  },
+  {
+    "id": "696549964242947",
+    "key": "Quest_4c3a4a78-5697-4b68-a8fd-8bfbe7ee57e0.Entry2.Title",
+    "en": "Bag the contents of the trash can",
+    "tr": "Çöp kutusunun içindekileri poşetle"
+  },
+  {
+    "id": "696549964242948",
+    "key": "Quest_4c3a4a78-5697-4b68-a8fd-8bfbe7ee57e0.Entry3.Title",
+    "en": "Dispose of the trash bag",
+    "tr": "Çöp poşetini at"
+  },
+  {
+    "id": "696564669472768",
+    "key": "Quest_948de7e1-6b87-49ba-bf84-4e56217817e3.Title",
+    "en": "Packin'",
+    "tr": "Paketleme Zamanı"
+  },
+  {
+    "id": "696564669472769",
+    "key": "Quest_948de7e1-6b87-49ba-bf84-4e56217817e3.Entry0.Title",
+    "en": "Buy {ItemName(trimmers)}",
+    "tr": "{ItemName(trimmers)} satın al",
+    "tags": [
+      "{ItemName(trimmers)}"
+    ]
+  },
+  {
+    "id": "696564669472770",
+    "key": "Quest_948de7e1-6b87-49ba-bf84-4e56217817e3.Entry1.Title",
+    "en": "Buy {ItemName(packagingstation)}",
+    "tr": "{ItemName(packagingstation)} satın al",
+    "tags": [
+      "{ItemName(packagingstation)}"
+    ]
+  },
+  {
+    "id": "696564669472771",
+    "key": "Quest_948de7e1-6b87-49ba-bf84-4e56217817e3.Entry2.Title",
+    "en": "Buy {ItemQuantity(10)} {ItemName(baggie)}",
+    "tr": "{ItemQuantity(10)} {ItemName(baggie)} satın al",
+    "tags": [
+      "{ItemQuantity(10)}",
+      "{ItemName(baggie)}"
+    ]
+  },
+  {
+    "id": "696564669472772",
+    "key": "Quest_948de7e1-6b87-49ba-bf84-4e56217817e3.Entry3.Title",
+    "en": "Place the packaging station in the motel room",
+    "tr": "Paketleme istasyonunu motel odasına yerleştir"
+  },
+  {
+    "id": "696573825638400",
+    "key": "Quest_004e1462-b447-4c46-a8b8-74a4f48ff6a9.Title",
+    "en": "Money Management",
+    "tr": "Para Yönetimi"
+  },
+  {
+    "id": "696573825638401",
+    "key": "Quest_004e1462-b447-4c46-a8b8-74a4f48ff6a9.Entry0.Title",
+    "en": "Deposit cash at an ATM",
+    "tr": "Bir ATM'ye nakit yatır"
+  },
+  {
+    "id": "696581937422336",
+    "key": "Quest_8c44ad67-83a8-45c5-aeb1-8fed14cf3d71.Title",
+    "en": "Gearing Up",
+    "tr": "Ekipman Toplama"
+  },
+  {
+    "id": "696581937422337",
+    "key": "Quest_8c44ad67-83a8-45c5-aeb1-8fed14cf3d71.Entry0.Title",
+    "en": "Go to the hardware store",
+    "tr": "Hırdavatçıya git"
+  },
+  {
+    "id": "696581937422338",
+    "key": "Quest_8c44ad67-83a8-45c5-aeb1-8fed14cf3d71.Entry1.Title",
+    "en": "Buy {ItemName(growtent)}",
+    "tr": "{ItemName(growtent)} satın al",
+    "tags": [
+      "{ItemName(growtent)}"
+    ]
+  },
+  {
+    "id": "696581937422339",
+    "key": "Quest_8c44ad67-83a8-45c5-aeb1-8fed14cf3d71.Entry2.Title",
+    "en": "Buy {ItemName(soil)}",
+    "tr": "{ItemName(soil)} satın al",
+    "tags": [
+      "{ItemName(soil)}"
+    ]
+  },
+  {
+    "id": "696581937422340",
+    "key": "Quest_8c44ad67-83a8-45c5-aeb1-8fed14cf3d71.Entry3.Title",
+    "en": "Buy {ItemName(wateringcan)}",
+    "tr": "{ItemName(wateringcan)} satın al",
+    "tags": [
+      "{ItemName(wateringcan)}"
+    ]
+  },
+  {
+    "id": "696581937422341",
+    "key": "Quest_8c44ad67-83a8-45c5-aeb1-8fed14cf3d71.Entry4.Title",
+    "en": "Go back to the motel room",
+    "tr": "Motel odasına dön"
+  },
+  {
+    "id": "696581937422342",
+    "key": "Quest_8c44ad67-83a8-45c5-aeb1-8fed14cf3d71.Entry5.Title",
+    "en": "Place the grow tent and fill it with soil",
+    "tr": "Yetiştirme çadırını yerleştir ve toprakla doldur"
+  },
+  {
+    "id": "696581937422343",
+    "key": "Quest_8c44ad67-83a8-45c5-aeb1-8fed14cf3d71.Entry6.Title",
+    "en": "Talk to {NPCShortName(uncle_nelson)} at a payphone",
+    "tr": "{NPCShortName(uncle_nelson)} ile bir ankesörlü telefondan konuş",
+    "tags": [
+      "{NPCShortName(uncle_nelson)}"
+    ]
+  },
+  {
+    "id": "696581937422344",
+    "key": "Quest_8c44ad67-83a8-45c5-aeb1-8fed14cf3d71.Entry7.Title",
+    "en": "Order {ItemName(ogkushseed)} from {NPCFullName(albert_hoover)}",
+    "tr": "{NPCFullName(albert_hoover)} kişisinden {ItemName(ogkushseed)} sipariş et",
+    "tags": [
+      "{ItemName(ogkushseed)}",
+      "{NPCFullName(albert_hoover)}"
+    ]
+  },
+  {
+    "id": "696581937422345",
+    "key": "Quest_8c44ad67-83a8-45c5-aeb1-8fed14cf3d71.Entry8.Title",
+    "en": "Wait for the dead drop {Countdown}",
+    "tr": "Gizli noktayı bekle {Countdown}",
+    "tags": [
+      "{Countdown}"
+    ]
+  },
+  {
+    "id": "696581937422346",
+    "key": "Quest_8c44ad67-83a8-45c5-aeb1-8fed14cf3d71.Entry9.Title",
+    "en": "Collect the dead drop",
+    "tr": "Gizli noktayı topla"
+  },
+  {
+    "id": "696581937422347",
+    "key": "Quest_8c44ad67-83a8-45c5-aeb1-8fed14cf3d71.Entry10.Title",
+    "en": "Sow a weed seed",
+    "tr": "Bir ot tohumu ek"
+  },
+  {
+    "id": "696581937422348",
+    "key": "Quest_8c44ad67-83a8-45c5-aeb1-8fed14cf3d71.Entry11.Title",
+    "en": "Water the weed plant",
+    "tr": "Ot bitkisini sula"
+  },
+  {
+    "id": "696581937422349",
+    "key": "Quest_8c44ad67-83a8-45c5-aeb1-8fed14cf3d71.Entry12.Title",
+    "en": "Harvest the weed plant once fully grown",
+    "tr": "Tamamen büyüdüğünde ot bitkisini hasat et"
+  },
+  {
+    "id": "696581937422350",
+    "key": "Quest_8c44ad67-83a8-45c5-aeb1-8fed14cf3d71.Entry13.Title",
+    "en": "Package at least 3x weed",
+    "tr": "En az 3x ot paketle"
+  },
+  {
+    "id": "696581937422351",
+    "key": "Quest_8c44ad67-83a8-45c5-aeb1-8fed14cf3d71.Entry14.Title",
+    "en": "List {ItemName(ogkush)} for sale in the product manager app",
+    "tr": "{ItemName(ogkush)} ürününü ürün yöneticisi uygulamasında satışa sun",
+    "tags": [
+      "{ItemName(ogkush)}"
+    ]
+  },
+  {
+    "id": "696594000240640",
+    "key": "Quest_62bc41c0-a130-4b48-b7c9-08574b6dc331.Title",
+    "en": "Getting Started",
+    "tr": "Başlangıç"
+  },
+  {
+    "id": "696594000240641",
+    "key": "Quest_62bc41c0-a130-4b48-b7c9-08574b6dc331.Entry0.Title",
+    "en": "Talk to the manager in the motel office",
+    "tr": "Motel ofisindeki müdürle konuş"
+  },
+  {
+    "id": "696594000240642",
+    "key": "Quest_62bc41c0-a130-4b48-b7c9-08574b6dc331.Entry1.Title",
+    "en": "Rent a motel room",
+    "tr": "Bir motel odası kirala"
+  },
+  {
+    "id": "696594000240643",
+    "key": "Quest_62bc41c0-a130-4b48-b7c9-08574b6dc331.Entry2.Title",
+    "en": "Check out your motel room",
+    "tr": "Motel odana göz at"
+  },
+  {
+    "id": "696602871193600",
+    "key": "Quest_1a719086-5f4b-4495-8153-852994bc65d3.Title",
+    "en": "Vibin' on the 'Cybin",
+    "tr": "Sihirli Mantar Keyfi"
+  },
+  {
+    "id": "696602871193601",
+    "key": "Quest_1a719086-5f4b-4495-8153-852994bc65d3.Description",
+    "en": "Learn how to grow magic mushrooms.",
+    "tr": "Sihirli mantar yetiştirmeyi öğren."
+  },
+  {
+    "id": "696602871193602",
+    "key": "Quest_1a719086-5f4b-4495-8153-852994bc65d3.Entry0.Title",
+    "en": "Purchase {ItemName(grainbag)} from {NPCFullName(fungal_phil)}",
+    "tr": "{NPCFullName(fungal_phil)} kişisinden {ItemName(grainbag)} satın al",
+    "tags": [
+      "{ItemName(grainbag)}",
+      "{NPCFullName(fungal_phil)}"
+    ]
+  },
+  {
+    "id": "696602871193603",
+    "key": "Quest_1a719086-5f4b-4495-8153-852994bc65d3.Entry1.Title",
+    "en": "Purchase {ItemName(sporesyringe)} from {NPCFullName(fungal_phil)}",
+    "tr": "{NPCFullName(fungal_phil)} kişisinden {ItemName(sporesyringe)} satın al",
+    "tags": [
+      "{ItemName(sporesyringe)}",
+      "{NPCFullName(fungal_phil)}"
+    ]
+  },
+  {
+    "id": "696602871193604",
+    "key": "Quest_1a719086-5f4b-4495-8153-852994bc65d3.Entry2.Title",
+    "en": "Purchase a {ItemName(mushroomspawnstation)} from {NPCShortName(oscar_holland)}",
+    "tr": "{NPCShortName(oscar_holland)} kişisinden bir {ItemName(mushroomspawnstation)} satın al",
+    "tags": [
+      "{ItemName(mushroomspawnstation)}",
+      "{NPCShortName(oscar_holland)}"
+    ]
+  },
+  {
+    "id": "696602871193605",
+    "key": "Quest_1a719086-5f4b-4495-8153-852994bc65d3.Entry3.Title",
+    "en": "Use the {ItemName(mushroomspawnstation)} to inocculate a grain bag",
+    "tr": "Bir tahıl poşetini aşılamak için {ItemName(mushroomspawnstation)} kullan",
+    "tags": [
+      "{ItemName(mushroomspawnstation)}"
+    ]
+  },
+  {
+    "id": "696602871193606",
+    "key": "Quest_1a719086-5f4b-4495-8153-852994bc65d3.Entry4.Title",
+    "en": "Purchase {ItemName(mushroombed)} from {NPCShortName(oscar_holland)}",
+    "tr": "{NPCShortName(oscar_holland)} kişisinden {ItemName(mushroombed)} satın al",
+    "tags": [
+      "{ItemName(mushroombed)}",
+      "{NPCShortName(oscar_holland)}"
+    ]
+  },
+  {
+    "id": "696602871193607",
+    "key": "Quest_1a719086-5f4b-4495-8153-852994bc65d3.Entry5.Title",
+    "en": "Purchase {ItemName(mushroomsubstrate)} from {NPCFullName(fungal_phil)}",
+    "tr": "{NPCFullName(fungal_phil)} kişisinden {ItemName(mushroomsubstrate)} satın al",
+    "tags": [
+      "{ItemName(mushroomsubstrate)}",
+      "{NPCFullName(fungal_phil)}"
+    ]
+  },
+  {
+    "id": "696602871193608",
+    "key": "Quest_1a719086-5f4b-4495-8153-852994bc65d3.Entry6.Title",
+    "en": "Combine {ItemName(mushroomsubstrate)} and {ItemName(shroomspawn)} in a {ItemName(mushroombed)}",
+    "tr": "{ItemName(mushroomsubstrate)} ve {ItemName(shroomspawn)} ürünlerini bir {ItemName(mushroombed)} içinde birleştir",
+    "tags": [
+      "{ItemName(mushroomsubstrate)}",
+      "{ItemName(shroomspawn)}",
+      "{ItemName(mushroombed)}"
+    ]
+  },
+  {
+    "id": "696602871193609",
+    "key": "Quest_1a719086-5f4b-4495-8153-852994bc65d3.Entry7.Title",
+    "en": "Purchase {ItemName(acunit)} from a hardware store",
+    "tr": "Bir hırdavatçıdan {ItemName(acunit)} satın al",
+    "tags": [
+      "{ItemName(acunit)}"
+    ]
+  },
+  {
+    "id": "696602871193610",
+    "key": "Quest_1a719086-5f4b-4495-8153-852994bc65d3.Entry8.Title",
+    "en": "Use the {ItemName(acunit)} to cool the {ItemName(mushroombed)}",
+    "tr": "{ItemName(mushroombed)} yatağını soğutmak için {ItemName(acunit)} kullan",
+    "tags": [
+      "{ItemName(acunit)}",
+      "{ItemName(mushroombed)}"
+    ]
+  },
+  {
+    "id": "696602871193611",
+    "key": "Quest_1a719086-5f4b-4495-8153-852994bc65d3.Entry9.Title",
+    "en": "Harvest the shrooms once fully grown",
+    "tr": "Tamamen büyüdüğünde mantarları hasat et"
+  }
+]

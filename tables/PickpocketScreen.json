@@ -1,0 +1,14 @@
+[
+  {
+    "id": "195596115968",
+    "key": "pickpocket_instruction",
+    "en": "Stop the arrow in the green area to unlock item",
+    "tr": "Eşyanın kilidini açmak için oku yeşil alanda durdur"
+  },
+  {
+    "id": "229070856192",
+    "key": "button_stop_arrow",
+    "en": "Stop Arrow",
+    "tr": "Oku Durdur"
+  }
+]

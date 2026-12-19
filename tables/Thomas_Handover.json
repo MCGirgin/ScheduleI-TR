@@ -1,0 +1,26 @@
+[
+  {
+    "id": "3819991040",
+    "key": "124e2de1-4b73-4031-b7ef-4875862f79c4",
+    "en": "Ready to complete this week's delivery?",
+    "tr": "Bu haftaki teslimatı tamamlamaya hazır mısın?"
+  },
+  {
+    "id": "3836768256",
+    "key": "124e2de1-4b73-4031-b7ef-4875862f79c4/ad31cf2d-44b0-45a0-8dda-0288cf78e092",
+    "en": "Yes",
+    "tr": "Evet"
+  },
+  {
+    "id": "3836768257",
+    "key": "124e2de1-4b73-4031-b7ef-4875862f79c4/9561e768-21a8-4c61-8358-d95273d072a8",
+    "en": "Not yet",
+    "tr": "Henüz değil"
+  },
+  {
+    "id": "3836768258",
+    "key": "235377e1-1552-4286-99d5-8684c38dd0a2",
+    "en": "Then don't waste my time.",
+    "tr": "O zaman vaktimi harcama."
+  }
+]

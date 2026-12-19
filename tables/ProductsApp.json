@@ -1,0 +1,65 @@
+[
+  {
+    "id": "10178519040",
+    "key": "app_name",
+    "en": "Products",
+    "tr": "Ürünler"
+  },
+  {
+    "id": "53679016108032",
+    "key": "select_product_view_details",
+    "en": "Select a product to view details",
+    "tr": "Detayları görmek için bir ürün seç"
+  },
+  {
+    "id": "53756589760512",
+    "key": "item_asking_price",
+    "en": "Asking Price",
+    "tr": "İstenen Fiyat"
+  },
+  {
+    "id": "53878706921472",
+    "key": "toggle_list_for_sale",
+    "en": "List For Sale?",
+    "tr": "Satışa Sunulsun mu?"
+  },
+  {
+    "id": "53991462395904",
+    "key": "toggle_favourite",
+    "en": "Favourite",
+    "tr": "Favori"
+  },
+  {
+    "id": "54031316672512",
+    "key": "drug_effects",
+    "en": "Effects",
+    "tr": "Etkiler"
+  },
+  {
+    "id": "54085838430208",
+    "key": "drug_addictiveness",
+    "en": "Addictiveness",
+    "tr": "Bağımlılık Düzeyi"
+  },
+  {
+    "id": "54143132622848",
+    "key": "drug_recipes",
+    "en": "Recipe(s)",
+    "tr": "Tarif(ler)"
+  },
+  {
+    "id": "54362968678400",
+    "key": "category_favourites",
+    "en": "Favourites",
+    "tr": "Favoriler"
+  },
+  {
+    "id": "55479630815232",
+    "key": "item_suggested_price",
+    "en": "Suggested: {Price}",
+    "tr": "Önerilen: {Price}",
+    "tags": [
+      "{Price}"
+    ]
+  }
+]

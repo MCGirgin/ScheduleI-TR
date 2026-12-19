@@ -1,0 +1,2468 @@
+[
+  {
+    "id": "3559669760",
+    "key": "TV.Name",
+    "en": "TV",
+    "tr": "TV"
+  },
+  {
+    "id": "3576446976",
+    "key": "TV.Description",
+    "en": "Television and a TV cabinet. Includes a video game console.",
+    "tr": "Televizyon ve TV sehpası. İçinde bir oyun konsolu var."
+  },
+  {
+    "id": "3576446977",
+    "key": "acid.Name",
+    "en": "Acid",
+    "tr": "Asit"
+  },
+  {
+    "id": "3576446978",
+    "key": "acid.Description",
+    "en": "Common ingredient used in a chemistry station.",
+    "tr": "Kimya istasyonunda kullanılan yaygın malzeme."
+  },
+  {
+    "id": "3576446979",
+    "key": "acunit.Name",
+    "en": "AC Unit",
+    "tr": "Klima Ünitesi"
+  },
+  {
+    "id": "3576446980",
+    "key": "acunit.Description",
+    "en": "Freestanding air conditioning unit that can heat or cool its surroundings.",
+    "tr": "Çevresini ısıtabilen veya soğutabilen bağımsız klima ünitesi."
+  },
+  {
+    "id": "3576446981",
+    "key": "addy.Name",
+    "en": "Addy",
+    "tr": "Addy"
+  },
+  {
+    "id": "3576446982",
+    "key": "addy.Description",
+    "en": "Like meth except legal. Used to stimulate cognition.",
+    "tr": "Met gibi ama yasal. Bilişsel işlevi uyarmak için kullanılır."
+  },
+  {
+    "id": "3576446983",
+    "key": "airpot.Name",
+    "en": "Air Pot",
+    "tr": "Hava Saksısı"
+  },
+  {
+    "id": "3576446984",
+    "key": "airpot.Description",
+    "en": "Fancy hand-woven fabric pot that keeps roots ventilated. Boosts plant growth speed, but also increases moisture drain.",
+    "tr": "Kökleri havalandıran, elle dokunmuş şık kumaş saksı. Bitki büyüme hızını artırır ama nem kaybını da hızlandırır."
+  },
+  {
+    "id": "3576446985",
+    "key": "antiquewalllamp.Name",
+    "en": "Antique Wall Lamp",
+    "tr": "Antik Duvar Lambası"
+  },
+  {
+    "id": "3576446986",
+    "key": "antiquewalllamp.Description",
+    "en": "Antique lamp that can be placed on walls. Can't be used to grow plants, but it's great for seeing stuff.",
+    "tr": "Duvara takılabilen antik lamba. Bitki yetiştirmek için kullanılamaz ama bir şeyleri görmek için harikadır."
+  },
+  {
+    "id": "3576446987",
+    "key": "apron.Name",
+    "en": "Apron",
+    "tr": "Önlük"
+  },
+  {
+    "id": "3576446988",
+    "key": "artworkbeachday.Name",
+    "en": "Artwork (Beach Day)",
+    "tr": "Tablo (Plaj Günü)"
+  },
+  {
+    "id": "3576446989",
+    "key": "artworkbeachday.Description",
+    "en": "Fun day at the beach for everyone.",
+    "tr": "Herkes için plajda eğlenceli bir gün."
+  },
+  {
+    "id": "3576446990",
+    "key": "artworklines.Name",
+    "en": "Artwork (Lines)",
+    "tr": "Tablo (Çizgiler)"
+  },
+  {
+    "id": "3576446991",
+    "key": "artworklines.Description",
+    "en": "What does it all mean?",
+    "tr": "Bütün bunlar ne anlama geliyor?"
+  },
+  {
+    "id": "3576446992",
+    "key": "artworkmenace.Name",
+    "en": "Artwork (Menace)",
+    "tr": "Tablo (Tehdit)"
+  },
+  {
+    "id": "3576446993",
+    "key": "artworkmenace.Description",
+    "en": "Some people just can't be reasoned with...",
+    "tr": "Bazı insanlarla mantık konuşmak mümkün değil..."
+  },
+  {
+    "id": "3576446994",
+    "key": "artworkmillie.Name",
+    "en": "Artwork (Millie)",
+    "tr": "Tablo (Millie)"
+  },
+  {
+    "id": "3576446995",
+    "key": "artworkmillie.Description",
+    "en": "Very good girl.",
+    "tr": "Çok iyi bir kız."
+  },
+  {
+    "id": "3576446996",
+    "key": "artworkoffer.Name",
+    "en": "Artwork (Offer)",
+    "tr": "Tablo (Teklif)"
+  },
+  {
+    "id": "3576446997",
+    "key": "artworkoffer.Description",
+    "en": "It's always nice to help a friend in need.",
+    "tr": "İhtiyacı olan bir arkadaşa yardım etmek her zaman güzeldir."
+  },
+  {
+    "id": "3576446998",
+    "key": "artworkrapscallion.Name",
+    "en": "Artwork (Rapscallion)",
+    "tr": "Tablo (Yaramaz)"
+  },
+  {
+    "id": "3576446999",
+    "key": "artworkrapscallion.Description",
+    "en": "This guy seems enthusiastic.",
+    "tr": "Bu adam hevesli görünüyor."
+  },
+  {
+    "id": "3576447000",
+    "key": "baggie.Name",
+    "en": "Baggie",
+    "tr": "Poşet"
+  },
+  {
+    "id": "3576447001",
+    "key": "baggie.Description",
+    "en": "Small plastic baggie for holding a small amount of product.",
+    "tr": "Az miktarda ürün saklamak için küçük plastik poşet."
+  },
+  {
+    "id": "3576447002",
+    "key": "banana.Name",
+    "en": "Banana",
+    "tr": "Muz"
+  },
+  {
+    "id": "3576447003",
+    "key": "banana.Description",
+    "en": "Elongated yellow fruit, rich in potassium.",
+    "tr": "Uzun sarı meyve, potasyum açısından zengin."
+  },
+  {
+    "id": "3576447004",
+    "key": "baseballbat.Name",
+    "en": "Baseball Bat",
+    "tr": "Beyzbol Sopası"
+  },
+  {
+    "id": "3576447005",
+    "key": "baseballbat.Description",
+    "en": "Metal bat made for whacking baseballs, but also works pretty well as a blunt weapon.",
+    "tr": "Beyzbol topuna vurmak için yapılmış metal sopa, ama künt silah olarak da oldukça iyi iş görür."
+  },
+  {
+    "id": "3576447006",
+    "key": "battery.Name",
+    "en": "Battery",
+    "tr": "Pil"
+  },
+  {
+    "id": "3576447007",
+    "key": "battery.Description",
+    "en": "Small battery used to power stuff.",
+    "tr": "Bir şeylere güç sağlamak için kullanılan küçük pil."
+  },
+  {
+    "id": "3576447008",
+    "key": "beanie.Name",
+    "en": "Beanie",
+    "tr": "Bere"
+  },
+  {
+    "id": "3576447009",
+    "key": "beanie.Description",
+    "en": "Soft fabric headwear to keep your noggin warm.",
+    "tr": "Kafanı sıcak tutmak için yumuşak kumaş başlık."
+  },
+  {
+    "id": "3576447010",
+    "key": "bed.Name",
+    "en": "Bed",
+    "tr": "Yatak"
+  },
+  {
+    "id": "3576447011",
+    "key": "bed.Description",
+    "en": "Cozy single bed to slumber in.",
+    "tr": "Uyumak için rahat tek kişilik yatak."
+  },
+  {
+    "id": "3576447012",
+    "key": "belt.Name",
+    "en": "Belt",
+    "tr": "Kemer"
+  },
+  {
+    "id": "3576447013",
+    "key": "belt.Description",
+    "en": "Very useful for holding up your pants.",
+    "tr": "Pantolonunu tutmak için çok kullanışlı."
+  },
+  {
+    "id": "3576447014",
+    "key": "bigsprinkler.Name",
+    "en": "Big Sprinkler",
+    "tr": "Büyük Fıskiye"
+  },
+  {
+    "id": "3576447015",
+    "key": "bigsprinkler.Description",
+    "en": "When activated, waters the surrounding pots.",
+    "tr": "Etkinleştirildiğinde çevredeki saksıları sular."
+  },
+  {
+    "id": "3576447016",
+    "key": "blazer.Name",
+    "en": "Blazer",
+    "tr": "Blazer"
+  },
+  {
+    "id": "3576447017",
+    "key": "blazer.Description",
+    "en": "Blazer, sports jacket, suit jacket - who knows the difference?",
+    "tr": "Blazer, spor ceket, takım ceketi - farkı kim bilir?"
+  },
+  {
+    "id": "3576447018",
+    "key": "bomb.Name",
+    "en": "Bomb",
+    "tr": "Bomba"
+  },
+  {
+    "id": "3576447019",
+    "key": "bomb.Description",
+    "en": "Improvised yet powerful explosive device.",
+    "tr": "Doğaçlama ama güçlü patlayıcı düzenek."
+  },
+  {
+    "id": "3576447020",
+    "key": "brick.Name",
+    "en": "Brick",
+    "tr": "Tuğla"
+  },
+  {
+    "id": "3576447021",
+    "key": "brick.Description",
+    "en": "Compressed brick of product. Holds far more than a jar.",
+    "tr": "Sıkıştırılmış ürün tuğlası. Kavanozdan çok daha fazla ürün alır."
+  },
+  {
+    "id": "3576447022",
+    "key": "brickpress.Name",
+    "en": "Brick Press",
+    "tr": "Tuğla Presi"
+  },
+  {
+    "id": "3576447023",
+    "key": "brickpress.Description",
+    "en": "Industrial brick press used to squish stuff into bricks.",
+    "tr": "Bir şeyleri tuğlaya sıkıştırmak için kullanılan endüstriyel tuğla presi."
+  },
+  {
+    "id": "3576447024",
+    "key": "brutdugloop.Name",
+    "en": "Brut du Gloop",
+    "tr": "Brut du Gloop"
+  },
+  {
+    "id": "3576447025",
+    "key": "brutdugloop.Description",
+    "en": "Fancy French champagne in a gold-plated bottle.",
+    "tr": "Altın kaplama şişede şık Fransız şampanyası."
+  },
+  {
+    "id": "3576447026",
+    "key": "buckethat.Name",
+    "en": "Bucket Hat",
+    "tr": "Kova Şapka"
+  },
+  {
+    "id": "3576447027",
+    "key": "buckethat.Description",
+    "en": "Not actually shaped like a bucket.",
+    "tr": "Aslında kova şeklinde değil."
+  },
+  {
+    "id": "3576447028",
+    "key": "buttonup.Name",
+    "en": "Button-Up Shirt",
+    "tr": "Düğmeli Gömlek"
+  },
+  {
+    "id": "3576447029",
+    "key": "buttonup.Description",
+    "en": "Sophisticated choice for covering up your disgusting body.",
+    "tr": "İğrenç vücudunu örtmek için sofistike bir seçim."
+  },
+  {
+    "id": "3576447030",
+    "key": "cap.Name",
+    "en": "Cap",
+    "tr": "Şapka"
+  },
+  {
+    "id": "3576447031",
+    "key": "cap.Description",
+    "en": "Classic and timeless cap.",
+    "tr": "Klasik ve zamansız şapka."
+  },
+  {
+    "id": "3576447032",
+    "key": "cargopants.Name",
+    "en": "Cargo Pants",
+    "tr": "Kargo Pantolon"
+  },
+  {
+    "id": "3576447033",
+    "key": "cargopants.Description",
+    "en": "Cargo pants with lots of pockets (decorative pockets).",
+    "tr": "Bol cepli kargo pantolon (süs cepleri)."
+  },
+  {
+    "id": "3576447034",
+    "key": "cash.Name",
+    "en": "Cash",
+    "tr": "Nakit"
+  },
+  {
+    "id": "3576447035",
+    "key": "cash.Description",
+    "en": "Cold hard cash.",
+    "tr": "Soğuk, sert nakit."
+  },
+  {
+    "id": "3576447036",
+    "key": "cauldron.Name",
+    "en": "Cauldron",
+    "tr": "Kazan"
+  },
+  {
+    "id": "3576447037",
+    "key": "cauldron.Description",
+    "en": "Industrial cauldron used for boiling a lot of stuff at once.",
+    "tr": "Aynı anda çok şey kaynatmak için kullanılan endüstriyel kazan."
+  },
+  {
+    "id": "3576447038",
+    "key": "chateaulapeepee.Name",
+    "en": "Chateau La Peepee",
+    "tr": "Chateau La Peepee"
+  },
+  {
+    "id": "3576447039",
+    "key": "chateaulapeepee.Description",
+    "en": "Extremely rare Chateau La Peepee 1969 Cabernet Sauvignon.",
+    "tr": "Son derece nadir Chateau La Peepee 1969 Cabernet Sauvignon."
+  },
+  {
+    "id": "3576447040",
+    "key": "cheapskateboard.Name",
+    "en": "Cheap Skateboard",
+    "tr": "Ucuz Kaykay"
+  },
+  {
+    "id": "3576447041",
+    "key": "cheapskateboard.Description",
+    "en": "Old wood with some wheels nailed to it. Not fancy, but it rolls.",
+    "tr": "Üzerine birkaç tekerlek çakılmış eski tahta. Şık değil ama yuvarlanıyor."
+  },
+  {
+    "id": "3576447042",
+    "key": "chefhat.Name",
+    "en": "Chef Hat",
+    "tr": "Aşçı Şapkası"
+  },
+  {
+    "id": "3576447043",
+    "key": "chefhat.Description",
+    "en": "Traditional headwear for a chef. Perfect for concealing a rodent in.",
+    "tr": "Aşçılar için geleneksel başlık. İçinde kemirgen saklamak için mükemmel."
+  },
+  {
+    "id": "3576447044",
+    "key": "chemistrystation.Name",
+    "en": "Chemistry Station",
+    "tr": "Kimya İstasyonu"
+  },
+  {
+    "id": "3576447045",
+    "key": "chemistrystation.Description",
+    "en": "General-purpose chemistry station used for mixing and cooking.",
+    "tr": "Karıştırma ve pişirme için kullanılan çok amaçlı kimya istasyonu."
+  },
+  {
+    "id": "3576447046",
+    "key": "chili.Name",
+    "en": "Chili",
+    "tr": "Chili"
+  },
+  {
+    "id": "3576447047",
+    "key": "chili.Description",
+    "en": "Yummy spicy chili.",
+    "tr": "Lezzetli acılı chili."
+  },
+  {
+    "id": "3576447048",
+    "key": "cocaine.Name",
+    "en": "Cocaine",
+    "tr": "Kokain"
+  },
+  {
+    "id": "3576447049",
+    "key": "cocaine.Description",
+    "en": "Powerful stimulant commonly snorted for a euphoric but short-lived high.",
+    "tr": "Genellikle çekilerek alınan, öforik ama kısa süreli bir yüksekliğe neden olan güçlü uyarıcı."
+  },
+  {
+    "id": "3576447050",
+    "key": "cocainebase.Name",
+    "en": "Cocaine Base",
+    "tr": "Kokain Bazı"
+  },
+  {
+    "id": "3576447051",
+    "key": "cocainebase.Description",
+    "en": "Raw cocaine base ready to be cooked into cocaine.",
+    "tr": "Kokaine pişirilmeye hazır ham kokain bazı."
+  },
+  {
+    "id": "3576447052",
+    "key": "cocaleaf.Name",
+    "en": "Coca Leaf",
+    "tr": "Koka Yaprağı"
+  },
+  {
+    "id": "3576447053",
+    "key": "cocaleaf.Description",
+    "en": "Single leaf from a coca plant. The main ingredient in cocaine.",
+    "tr": "Koka bitkisinden tek yaprak. Kokainin ana malzemesi."
+  },
+  {
+    "id": "3576447054",
+    "key": "cocaseed.Name",
+    "en": "Coca Seed",
+    "tr": "Koka Tohumu"
+  },
+  {
+    "id": "3576447055",
+    "key": "cocaseed.Description",
+    "en": "Single coca seed. Grows into a coca plant, which provides coca leaves, which can be turned into something else starting with coca.",
+    "tr": "Tek koka tohumu. Koka bitkisine dönüşür, o da koka yaprağı verir, onlar da kokayla başlayan başka bir şeye dönüştürülebilir."
+  },
+  {
+    "id": "3576447056",
+    "key": "coffeetable.Name",
+    "en": "Coffee Table",
+    "tr": "Sehpa"
+  },
+  {
+    "id": "3576447057",
+    "key": "coffeetable.Description",
+    "en": "Wood coffee table. Good for placing coffee on.",
+    "tr": "Ahşap sehpa. Üzerine kahve koymak için iyi."
+  },
+  {
+    "id": "3576447058",
+    "key": "collarjacket.Name",
+    "en": "Collar Jacket",
+    "tr": "Yakalı Ceket"
+  },
+  {
+    "id": "3576447059",
+    "key": "collarjacket.Description",
+    "en": "Jacket with an upturned collar.",
+    "tr": "Yakası yukarı kıvrılmış ceket."
+  },
+  {
+    "id": "3576447060",
+    "key": "combatboots.Name",
+    "en": "Combat Boots",
+    "tr": "Bot"
+  },
+  {
+    "id": "3576447061",
+    "key": "combatboots.Description",
+    "en": "Big ol' heavy-duty stompers.",
+    "tr": "Kocaman, ağır hizmet tipi postal."
+  },
+  {
+    "id": "3576447062",
+    "key": "cowboyhat.Name",
+    "en": "Cowboy Hat",
+    "tr": "Kovboy Şapkası"
+  },
+  {
+    "id": "3576447063",
+    "key": "cowboyhat.Description",
+    "en": "Rootin' tootin' cowboy hat.",
+    "tr": "Havalı kovboy şapkası."
+  },
+  {
+    "id": "3576447064",
+    "key": "cruiser.Name",
+    "en": "Cruiser",
+    "tr": "Cruiser"
+  },
+  {
+    "id": "3576447065",
+    "key": "cruiser.Description",
+    "en": "Cruiser skateboard designed for high-speed, straight-line motion. Not particularly agile.",
+    "tr": "Hızlı, düz çizgide hareket için tasarlanmış cruiser kaykay. Pek çevik değil."
+  },
+  {
+    "id": "3576447066",
+    "key": "cuke.Name",
+    "en": "Cuke",
+    "tr": "Cuke"
+  },
+  {
+    "id": "3576447067",
+    "key": "cuke.Description",
+    "en": "Refreshing can of Cuke that leaves you feeling energized. It's heaven in a can.",
+    "tr": "Seni enerjik hissettiren ferahlatıcı Cuke kutusu. Kutu içinde cennet."
+  },
+  {
+    "id": "3576447068",
+    "key": "displaycabinet.Name",
+    "en": "Display Cabinet",
+    "tr": "Vitrin"
+  },
+  {
+    "id": "3576447069",
+    "key": "displaycabinet.Description",
+    "en": "Wooden display cabinet for putting all your fancy stuff in.",
+    "tr": "Tüm şık şeylerini koymak için ahşap vitrin."
+  },
+  {
+    "id": "3576447070",
+    "key": "donut.Name",
+    "en": "Donut",
+    "tr": "Donut"
+  },
+  {
+    "id": "3576447071",
+    "key": "donut.Description",
+    "en": "Yummy strawberry frosted donut.",
+    "tr": "Lezzetli çilekli donut."
+  },
+  {
+    "id": "3576447072",
+    "key": "dressshoes.Name",
+    "en": "Dress Shoes",
+    "tr": "Klasik Ayakkabı"
+  },
+  {
+    "id": "3576447073",
+    "key": "dressshoes.Description",
+    "en": "Fancy shiny dress shoes.",
+    "tr": "Şık, parlak klasik ayakkabılar."
+  },
+  {
+    "id": "3576447074",
+    "key": "dryingrack.Name",
+    "en": "Drying Rack",
+    "tr": "Kurutma Rafı"
+  },
+  {
+    "id": "3576447075",
+    "key": "dryingrack.Description",
+    "en": "Hang up organic items (weed, coca leaves) here to improve their quality.",
+    "tr": "Organik eşyaları (ot, koka yaprağı) kalitesini artırmak için buraya as."
+  },
+  {
+    "id": "3576447076",
+    "key": "dumpster.Name",
+    "en": "Dumpster",
+    "tr": "Çöp Konteyneri"
+  },
+  {
+    "id": "3576447077",
+    "key": "dumpster.Description",
+    "en": "Big metal dumpster you can place items in. Automatically empties whenever you sleep.",
+    "tr": "Eşya koyabileceğin büyük metal çöp konteyneri. Her uyuduğunda otomatik olarak boşalır."
+  },
+  {
+    "id": "3576447078",
+    "key": "electrictrimmers.Name",
+    "en": "Electric Plant Trimmers",
+    "tr": "Elektrikli Bitki Budayıcı"
+  },
+  {
+    "id": "3576447079",
+    "key": "electrictrimmers.Description",
+    "en": "Electric plant trimmers. Simply click and drag to harvest.",
+    "tr": "Elektrikli bitki budayıcı. Hasat etmek için tıklayıp sürükle."
+  },
+  {
+    "id": "3576447080",
+    "key": "energydrink.Name",
+    "en": "Energy Drink",
+    "tr": "Enerji İçeceği"
+  },
+  {
+    "id": "3576447081",
+    "key": "energydrink.Description",
+    "en": "Tasty energy drink filled with lots of yummy chemicals to make you feel refreshed. Removes the effects of drugs when consumed.",
+    "tr": "Seni taze hissettirmek için bir sürü lezzetli kimyasal içeren lezzetli enerji içeceği. Tüketildiğinde uyuşturucu etkilerini kaldırır."
+  },
+  {
+    "id": "3576447082",
+    "key": "extralonglifesoil.Name",
+    "en": "Extra Long-Life Soil",
+    "tr": "Ekstra Uzun Ömürlü Toprak"
+  },
+  {
+    "id": "3576447083",
+    "key": "extralonglifesoil.Description",
+    "en": "Extra long-lasting soil that survives even more plantings before expiring.",
+    "tr": "Son kullanma süresinden önce çok daha fazla ekime dayanan ekstra uzun ömürlü toprak."
+  },
+  {
+    "id": "3576447084",
+    "key": "fertilizer.Name",
+    "en": "Fertilizer",
+    "tr": "Gübre"
+  },
+  {
+    "id": "3576447085",
+    "key": "fertilizer.Description",
+    "en": "All-natural fertilizer which will increase the quality of your plants.",
+    "tr": "Bitkilerinin kalitesini artıracak tamamen doğal gübre."
+  },
+  {
+    "id": "3576447086",
+    "key": "filingcabinet.Name",
+    "en": "Filing Cabinet",
+    "tr": "Dosya Dolabı"
+  },
+  {
+    "id": "3576447087",
+    "key": "filingcabinet.Description",
+    "en": "Metal cabinet for storing documents in.",
+    "tr": "Belge saklamak için metal dolap."
+  },
+  {
+    "id": "3576447088",
+    "key": "fingerlessgloves.Name",
+    "en": "Fingerless Gloves",
+    "tr": "Parmaksız Eldiven"
+  },
+  {
+    "id": "3576447089",
+    "key": "flannelshirt.Name",
+    "en": "Flannel Shirt",
+    "tr": "Flanel Gömlek"
+  },
+  {
+    "id": "3576447090",
+    "key": "flannelshirt.Description",
+    "en": "Shirt of choice for internet music critics.",
+    "tr": "İnternet müzik eleştirmenlerinin tercih ettiği gömlek."
+  },
+  {
+    "id": "3576447091",
+    "key": "flashlight.Name",
+    "en": "Flashlight",
+    "tr": "El Feneri"
+  },
+  {
+    "id": "3576447092",
+    "key": "flashlight.Description",
+    "en": "Small handheld flashlight for illuminating stuff.",
+    "tr": "Bir şeyleri aydınlatmak için küçük el feneri."
+  },
+  {
+    "id": "3576447093",
+    "key": "flatcap.Name",
+    "en": "Flat Cap",
+    "tr": "Kasket"
+  },
+  {
+    "id": "3576447094",
+    "key": "flatcap.Description",
+    "en": "Cap that somebody drove over.",
+    "tr": "Üzerinden birinin arabayla geçtiği şapka."
+  },
+  {
+    "id": "3576447095",
+    "key": "flats.Name",
+    "en": "Flats",
+    "tr": "Düz Ayakkabı"
+  },
+  {
+    "id": "3576447096",
+    "key": "flats.Description",
+    "en": "Flats, typically worn by women, but men can wear them too.",
+    "tr": "Genellikle kadınların giydiği düz ayakkabılar, ama erkekler de giyebilir."
+  },
+  {
+    "id": "3576447097",
+    "key": "floorlamp.Name",
+    "en": "Floor Lamp",
+    "tr": "Lambader"
+  },
+  {
+    "id": "3576447098",
+    "key": "floorlamp.Description",
+    "en": "Standing floor lamp. Can be switched on and off.",
+    "tr": "Ayaklı lambader. Açılıp kapatılabilir."
+  },
+  {
+    "id": "3576447099",
+    "key": "flumedicine.Name",
+    "en": "Flu Medicine",
+    "tr": "Grip İlacı"
+  },
+  {
+    "id": "3576447100",
+    "key": "flumedicine.Description",
+    "en": "Pain reliever and mild sedative used to alleviate flu symptoms.",
+    "tr": "Grip belirtilerini hafifletmek için kullanılan ağrı kesici ve hafif yatıştırıcı."
+  },
+  {
+    "id": "3576447101",
+    "key": "friendlynote1.Name",
+    "en": "Friendly Note #1",
+    "tr": "Dostça Not #1"
+  },
+  {
+    "id": "3576447102",
+    "key": "friendlynote1.Description",
+    "en": "Some kind words from the Benzies family.",
+    "tr": "Benzies ailesinden birkaç güzel söz."
+  },
+  {
+    "id": "3576447103",
+    "key": "friendlynote2.Name",
+    "en": "Friendly Note #2",
+    "tr": "Dostça Not #2"
+  },
+  {
+    "id": "3576447104",
+    "key": "friendlynote2.Description",
+    "en": "Some kind words from the Benzies family.",
+    "tr": "Benzies ailesinden birkaç güzel söz."
+  },
+  {
+    "id": "3576447105",
+    "key": "friendlynote3.Name",
+    "en": "Friendly Note #3",
+    "tr": "Dostça Not #3"
+  },
+  {
+    "id": "3576447106",
+    "key": "friendlynote3.Description",
+    "en": "Some kind words from the Benzies family.",
+    "tr": "Benzies ailesinden birkaç güzel söz."
+  },
+  {
+    "id": "3576447107",
+    "key": "fryingpan.Name",
+    "en": "Frying Pan",
+    "tr": "Tava"
+  },
+  {
+    "id": "3576447108",
+    "key": "fryingpan.Description",
+    "en": "Big ol' cast-iron skillet. Great for cooking and for beating the shit out of people (but not at the same time).",
+    "tr": "Kocaman döküm tava. Yemek pişirmek ve insanları fena dövmek için harika (ama aynı anda değil)."
+  },
+  {
+    "id": "3576447109",
+    "key": "fullspectrumgrowlight.Name",
+    "en": "Full Spectrum Grow Light",
+    "tr": "Tam Spektrumlu Yetiştirme Lambası"
+  },
+  {
+    "id": "3576447110",
+    "key": "fullspectrumgrowlight.Description",
+    "en": "Very fancy full-spectrum grow light. Stimulates plant growth much faster than halogen. Must be placed on a suspension rack.",
+    "tr": "Çok şık tam spektrumlu yetiştirme lambası. Bitki büyümesini halojenden çok daha hızlı uyarır. Askı rafına yerleştirilmelidir."
+  },
+  {
+    "id": "3576447111",
+    "key": "garbagethrone.Name",
+    "en": "Garbage Throne",
+    "tr": "Çöp Tahtı"
+  },
+  {
+    "id": "3576447112",
+    "key": "garbagethrone.Description",
+    "en": "It smells as good as it looks!",
+    "tr": "Göründüğü kadar güzel kokuyor!"
+  },
+  {
+    "id": "3576447113",
+    "key": "gasoline.Name",
+    "en": "Gasoline",
+    "tr": "Benzin"
+  },
+  {
+    "id": "3576447114",
+    "key": "gasoline.Description",
+    "en": "Jerry can full of gasoline.",
+    "tr": "Benzin dolu bidon."
+  },
+  {
+    "id": "3576447115",
+    "key": "gloves.Name",
+    "en": "Gloves",
+    "tr": "Eldiven"
+  },
+  {
+    "id": "3576447116",
+    "key": "goldbar.Name",
+    "en": "Gold Bar",
+    "tr": "Külçe Altın"
+  },
+  {
+    "id": "3576447117",
+    "key": "goldbar.Description",
+    "en": "Bar of solid gold. Extremely heavy and valuable.",
+    "tr": "Katı altın külçesi. Son derece ağır ve değerli."
+  },
+  {
+    "id": "3576447118",
+    "key": "goldchain.Name",
+    "en": "Gold Chain",
+    "tr": "Altın Zincir"
+  },
+  {
+    "id": "3576447119",
+    "key": "goldchain.Description",
+    "en": "Absolute necessity for a baller.",
+    "tr": "Tam bir zengin için olmazsa olmaz."
+  },
+  {
+    "id": "3576447120",
+    "key": "goldenm1911.Name",
+    "en": "Golden M1911",
+    "tr": "Altın M1911"
+  },
+  {
+    "id": "3576447121",
+    "key": "goldenm1911.Description",
+    "en": "Everything's better in gold.",
+    "tr": "Altınla her şey daha güzel."
+  },
+  {
+    "id": "3576447122",
+    "key": "goldenskateboard.Name",
+    "en": "Golden Skateboard",
+    "tr": "Altın Kaykay"
+  },
+  {
+    "id": "3576447123",
+    "key": "goldenskateboard.Description",
+    "en": "Tasteful gold-plated skateboard. High top speed but slow acceleration.",
+    "tr": "Zevkli altın kaplama kaykay. Yüksek son hız ama yavaş hızlanma."
+  },
+  {
+    "id": "3576447124",
+    "key": "goldentoilet.Name",
+    "en": "Golden Toilet",
+    "tr": "Altın Tuvalet"
+  },
+  {
+    "id": "3576447125",
+    "key": "goldentoilet.Description",
+    "en": "Gold-plated toilet for the most discerning shitter.",
+    "tr": "En seçici sıçanlar için altın kaplama tuvalet."
+  },
+  {
+    "id": "3576447126",
+    "key": "goldwatch.Name",
+    "en": "Gold Watch",
+    "tr": "Altın Saat"
+  },
+  {
+    "id": "3576447127",
+    "key": "goldwatch.Description",
+    "en": "Solid gold wristwatch to tastefully display your wealth.",
+    "tr": "Zenginliğini zevkli bir şekilde sergilemek için katı altın kol saati."
+  },
+  {
+    "id": "3576447128",
+    "key": "graffiticleaner.Name",
+    "en": "Graffiti Cleaner",
+    "tr": "Grafiti Temizleyici"
+  },
+  {
+    "id": "3576447129",
+    "key": "graffiticleaner.Description",
+    "en": "Can be used to clean graffiti off a surface.",
+    "tr": "Bir yüzeydeki grafiti temizlemek için kullanılabilir."
+  },
+  {
+    "id": "3576447130",
+    "key": "grainbag.Name",
+    "en": "Grain Bag",
+    "tr": "Tahıl Poşeti"
+  },
+  {
+    "id": "3576447131",
+    "key": "grainbag.Description",
+    "en": "Bag of sterilized grain with an injection port. Inject with mushroom spores to begin the cultivation process.",
+    "tr": "Enjeksiyon portu olan sterilize tahıl poşeti. Kültürleme sürecine başlamak için mantar sporu enjekte et."
+  },
+  {
+    "id": "3576447132",
+    "key": "granddaddypurple.Name",
+    "en": "Granddaddy Purple",
+    "tr": "Granddaddy Purple"
+  },
+  {
+    "id": "3576447133",
+    "key": "granddaddypurple.Description",
+    "en": "Potent classic with intense sedating and euphoric effects.",
+    "tr": "Yoğun yatıştırıcı ve öforik etkileri olan güçlü bir klasik."
+  },
+  {
+    "id": "3576447134",
+    "key": "granddaddypurpleseed.Name",
+    "en": "Granddaddy Purple Seed",
+    "tr": "Granddaddy Purple Tohumu"
+  },
+  {
+    "id": "3576447135",
+    "key": "granddaddypurpleseed.Description",
+    "en": "Single Granddaddy Purple marijuana seed.",
+    "tr": "Tek Granddaddy Purple esrar tohumu."
+  },
+  {
+    "id": "3576447136",
+    "key": "grandfatherclock.Name",
+    "en": "Grandfather Clock",
+    "tr": "Ayaklı Saat"
+  },
+  {
+    "id": "3576447137",
+    "key": "grandfatherclock.Description",
+    "en": "Antique grandfather clock made of walnut wood and trimmed with gold.",
+    "tr": "Ceviz ağacından yapılmış ve altınla süslenmiş antik ayaklı saat."
+  },
+  {
+    "id": "3576447138",
+    "key": "greencrack.Name",
+    "en": "Green Crack",
+    "tr": "Green Crack"
+  },
+  {
+    "id": "3576447139",
+    "key": "greencrack.Description",
+    "en": "Potent, highly energizing strain that leaves you with a focused buzz.",
+    "tr": "Güçlü, son derece enerji verici tür; seni odaklanmış bir keyifle bırakır."
+  },
+  {
+    "id": "3576447140",
+    "key": "greencrackseed.Name",
+    "en": "Green Crack Seed",
+    "tr": "Green Crack Tohumu"
+  },
+  {
+    "id": "3576447141",
+    "key": "greencrackseed.Description",
+    "en": "Single Green Crack marijuana seed.",
+    "tr": "Tek Green Crack esrar tohumu."
+  },
+  {
+    "id": "3576447142",
+    "key": "growtent.Name",
+    "en": "Grow Tent",
+    "tr": "Yetiştirme Çadırı"
+  },
+  {
+    "id": "3576447143",
+    "key": "growtent.Description",
+    "en": "Small grow tent with a built-in light and pot. Plants grow faster but smaller.",
+    "tr": "Dahili ışığı ve saksısı olan küçük yetiştirme çadırı. Bitkiler daha hızlı ama daha küçük büyür."
+  },
+  {
+    "id": "3576447144",
+    "key": "halogengrowlight.Name",
+    "en": "Halogen Grow Light",
+    "tr": "Halojen Yetiştirme Lambası"
+  },
+  {
+    "id": "3576447145",
+    "key": "halogengrowlight.Description",
+    "en": "Cheap and simple halogen grow light. Must be placed on a suspension rack.",
+    "tr": "Ucuz ve basit halojen yetiştirme lambası. Askı rafına yerleştirilmelidir."
+  },
+  {
+    "id": "3576447146",
+    "key": "highqualitypseudo.Name",
+    "en": "High-Quality Pseudo",
+    "tr": "Yüksek Kalite Pseudo"
+  },
+  {
+    "id": "3576447147",
+    "key": "highqualitypseudo.Description",
+    "en": "High-quality pseudoephedrine in tablet form. A common precursor for meth.",
+    "tr": "Tablet formunda yüksek kaliteli psödoefedrin. Met için yaygın bir öncü madde."
+  },
+  {
+    "id": "3576447148",
+    "key": "horsesemen.Name",
+    "en": "Horse Semen",
+    "tr": "At Menisi"
+  },
+  {
+    "id": "3576447149",
+    "key": "horsesemen.Description",
+    "en": "Big jug of ethically sourced horse semen.",
+    "tr": "Etik kaynaklı at menisi dolu büyük sürahi."
+  },
+  {
+    "id": "3576447150",
+    "key": "hugestoragecloset.Name",
+    "en": "Huge Storage Closet",
+    "tr": "Devasa Depolama Dolabı"
+  },
+  {
+    "id": "3576447151",
+    "key": "hugestoragecloset.Description",
+    "en": "Huge metal storage closet with loads of item slots.",
+    "tr": "Bol miktarda eşya yuvası olan devasa metal depolama dolabı."
+  },
+  {
+    "id": "3576447152",
+    "key": "iodine.Name",
+    "en": "Iodine",
+    "tr": "İyot"
+  },
+  {
+    "id": "3576447153",
+    "key": "iodine.Description",
+    "en": "Chemical element that is an essential nutrient in a healthy diet. It also has other purposes.",
+    "tr": "Sağlıklı bir diyette temel besin olan kimyasal element. Başka amaçları da var."
+  },
+  {
+    "id": "3576447154",
+    "key": "jar.Name",
+    "en": "Jar",
+    "tr": "Kavanoz"
+  },
+  {
+    "id": "3576447155",
+    "key": "jar.Description",
+    "en": "Clear glass jar for keeping various substances in. Holds more product than a baggie.",
+    "tr": "Çeşitli maddeleri saklamak için şeffaf cam kavanoz. Poşetten daha fazla ürün alır."
+  },
+  {
+    "id": "3576447156",
+    "key": "jeans.Name",
+    "en": "Jeans",
+    "tr": "Kot Pantolon"
+  },
+  {
+    "id": "3576447157",
+    "key": "jeans.Description",
+    "en": "The classic pant.",
+    "tr": "Klasik pantolon."
+  },
+  {
+    "id": "3576447158",
+    "key": "jorts.Name",
+    "en": "Jorts",
+    "tr": "Kot Şort"
+  },
+  {
+    "id": "3576447159",
+    "key": "jorts.Description",
+    "en": "Abhorrent abomination.",
+    "tr": "İğrenç bir ucube."
+  },
+  {
+    "id": "3576447160",
+    "key": "jukebox.Name",
+    "en": "Jukebox",
+    "tr": "Müzik Kutusu"
+  },
+  {
+    "id": "3576447161",
+    "key": "jukebox.Description",
+    "en": "Full-size retro jukebox. Can play a variety of groovy songs.",
+    "tr": "Tam boy retro müzik kutusu. Çeşitli groovy şarkılar çalabilir."
+  },
+  {
+    "id": "3576447162",
+    "key": "laboven.Name",
+    "en": "Lab Oven",
+    "tr": "Laboratuvar Fırını"
+  },
+  {
+    "id": "3576447163",
+    "key": "laboven.Description",
+    "en": "Special-purpose laboratory oven for cooking or drying out substances.",
+    "tr": "Maddeleri pişirmek veya kurutmak için özel amaçlı laboratuvar fırını."
+  },
+  {
+    "id": "3576447164",
+    "key": "largestoragecloset.Name",
+    "en": "Large Storage Closet",
+    "tr": "Büyük Depolama Dolabı"
+  },
+  {
+    "id": "3576447165",
+    "key": "largestoragecloset.Description",
+    "en": "Large metal storage closet with lots of item slots.",
+    "tr": "Çok sayıda eşya yuvası olan büyük metal depolama dolabı."
+  },
+  {
+    "id": "3576447166",
+    "key": "largestoragerack.Name",
+    "en": "Large Storage Rack",
+    "tr": "Büyük Depolama Rafı"
+  },
+  {
+    "id": "3576447167",
+    "key": "largestoragerack.Description",
+    "en": "Large multi-tier storage rack with lots of item slots.",
+    "tr": "Çok sayıda eşya yuvası olan büyük çok katlı depolama rafı."
+  },
+  {
+    "id": "3576447168",
+    "key": "launderingstation.Name",
+    "en": "Laundering Station",
+    "tr": "Para Aklama İstasyonu"
+  },
+  {
+    "id": "3576447169",
+    "key": "launderingstation.Description",
+    "en": "Workstation that contains the interface for laundering money. Must be placed at a business to work.",
+    "tr": "Para aklama arayüzünü içeren çalışma tezgahı. Çalışması için bir işletmeye yerleştirilmelidir."
+  },
+  {
+    "id": "3576447170",
+    "key": "ledgrowlight.Name",
+    "en": "LED Grow Light",
+    "tr": "LED Yetiştirme Lambası"
+  },
+  {
+    "id": "3576447171",
+    "key": "ledgrowlight.Description",
+    "en": "Simple LED grow light. Emits a purple light that stimulates plant growth faster than halogen. Must be placed on a suspension rack.",
+    "tr": "Basit LED yetiştirme lambası. Bitki büyümesini halojenden daha hızlı uyaran mor bir ışık yayar. Askı rafına yerleştirilmelidir."
+  },
+  {
+    "id": "3576447172",
+    "key": "legendsunglasses.Name",
+    "en": "Legend Sunglasses",
+    "tr": "Efsane Güneş Gözlüğü"
+  },
+  {
+    "id": "3576447173",
+    "key": "legendsunglasses.Description",
+    "en": "Sunglasses that can only be worn by legends.",
+    "tr": "Yalnızca efsanelerin takabileceği güneş gözlüğü."
+  },
+  {
+    "id": "3576447174",
+    "key": "lightweightskateboard.Name",
+    "en": "Lightweight Skateboard",
+    "tr": "Hafif Kaykay"
+  },
+  {
+    "id": "3576447175",
+    "key": "lightweightskateboard.Description",
+    "en": "Low-weight plastic skateboard with increased jump height.",
+    "tr": "Zıplama yüksekliği artırılmış düşük ağırlıklı plastik kaykay."
+  },
+  {
+    "id": "3576447176",
+    "key": "liquidmeth.Name",
+    "en": "Liquid Meth",
+    "tr": "Sıvı Met"
+  },
+  {
+    "id": "3576447177",
+    "key": "liquidmeth.Description",
+    "en": "Methamphetamine in liquid form. Use a lab oven to bake it into solid form.",
+    "tr": "Sıvı formda metamfetamin. Katı hale pişirmek için laboratuvar fırını kullan."
+  },
+  {
+    "id": "3576447178",
+    "key": "locker.Name",
+    "en": "Locker",
+    "tr": "Dolap"
+  },
+  {
+    "id": "3576447179",
+    "key": "locker.Description",
+    "en": "Big metal locker. Can be assigned to employees or used for general storage.",
+    "tr": "Büyük metal dolap. Çalışanlara atanabilir veya genel depolama için kullanılabilir."
+  },
+  {
+    "id": "3576447180",
+    "key": "longlifesoil.Name",
+    "en": "Long-Life Soil",
+    "tr": "Uzun Ömürlü Toprak"
+  },
+  {
+    "id": "3576447181",
+    "key": "longlifesoil.Description",
+    "en": "Long-lasting soil that survives multiple plantings before expiring.",
+    "tr": "Son kullanma süresinden önce birden fazla ekime dayanan uzun ömürlü toprak."
+  },
+  {
+    "id": "3576447182",
+    "key": "longskirt.Name",
+    "en": "Long Skirt",
+    "tr": "Uzun Etek"
+  },
+  {
+    "id": "3576447183",
+    "key": "longskirt.Description",
+    "en": "Long tubular fabric. A truly racy garment if you're Mormon.",
+    "tr": "Uzun tüp kumaş. Mormon'san gerçekten de müstehcen bir giysi."
+  },
+  {
+    "id": "3576447184",
+    "key": "lowqualitypseudo.Name",
+    "en": "Low-Quality Pseudo",
+    "tr": "Düşük Kalite Pseudo"
+  },
+  {
+    "id": "3576447185",
+    "key": "lowqualitypseudo.Description",
+    "en": "Low-quality pseudoephedrine in tablet form. A common precursor for meth.",
+    "tr": "Tablet formunda düşük kaliteli psödoefedrin. Met için yaygın bir öncü madde."
+  },
+  {
+    "id": "3576447186",
+    "key": "m1911.Name",
+    "en": "M1911",
+    "tr": "M1911"
+  },
+  {
+    "id": "3576447187",
+    "key": "m1911.Description",
+    "en": "Classic American handgun.",
+    "tr": "Klasik Amerikan tabancası."
+  },
+  {
+    "id": "3576447188",
+    "key": "m1911mag.Name",
+    "en": "M1911 Magazine",
+    "tr": "M1911 Şarjörü"
+  },
+  {
+    "id": "3576447189",
+    "key": "m1911mag.Description",
+    "en": "Magazine for the M1911 handgun.",
+    "tr": "M1911 tabancası için şarjör."
+  },
+  {
+    "id": "3576447190",
+    "key": "machete.Name",
+    "en": "Machete",
+    "tr": "Pala"
+  },
+  {
+    "id": "3576447191",
+    "key": "machete.Description",
+    "en": "Big sharp machete.",
+    "tr": "Büyük keskin pala."
+  },
+  {
+    "id": "3576447192",
+    "key": "managementclipboard.Name",
+    "en": "Management Clipboard",
+    "tr": "Yönetim Panosu"
+  },
+  {
+    "id": "3576447193",
+    "key": "managementclipboard.Description",
+    "en": "Clipboard used to manage equipment and employees.",
+    "tr": "Ekipman ve çalışanları yönetmek için kullanılan pano."
+  },
+  {
+    "id": "3576447194",
+    "key": "mediumstoragecloset.Name",
+    "en": "Medium Storage Closet",
+    "tr": "Orta Depolama Dolabı"
+  },
+  {
+    "id": "3576447195",
+    "key": "mediumstoragecloset.Description",
+    "en": "Medium metal storage closet with a decent number of item slots.",
+    "tr": "Makul sayıda eşya yuvası olan orta boy metal depolama dolabı."
+  },
+  {
+    "id": "3576447196",
+    "key": "mediumstoragerack.Name",
+    "en": "Medium Storage Rack",
+    "tr": "Orta Depolama Rafı"
+  },
+  {
+    "id": "3576447197",
+    "key": "mediumstoragerack.Description",
+    "en": "Medium multi-tier storage rack with a decent number of item slots.",
+    "tr": "Makul sayıda eşya yuvası olan orta boy çok katlı depolama rafı."
+  },
+  {
+    "id": "3576447198",
+    "key": "megabean.Name",
+    "en": "Mega Bean",
+    "tr": "Mega Fasulye"
+  },
+  {
+    "id": "3576447199",
+    "key": "megabean.Description",
+    "en": "Unusually large bean of mysterious origin.",
+    "tr": "Gizemli kökenli alışılmadık derecede büyük fasulye."
+  },
+  {
+    "id": "3576447200",
+    "key": "metalsign.Name",
+    "en": "Metal Sign",
+    "tr": "Metal Tabela"
+  },
+  {
+    "id": "3576447201",
+    "key": "metalsign.Description",
+    "en": "Wall-mounted metal sign that you can write on.",
+    "tr": "Üzerine yazabileceğin duvara monte metal tabela."
+  },
+  {
+    "id": "3576447202",
+    "key": "metalsquaretable.Name",
+    "en": "Metal Square Table",
+    "tr": "Metal Kare Masa"
+  },
+  {
+    "id": "3576447203",
+    "key": "metalsquaretable.Description",
+    "en": "Square metal table. You can place stuff on it.",
+    "tr": "Kare metal masa. Üzerine bir şeyler koyabilirsin."
+  },
+  {
+    "id": "3576447204",
+    "key": "meth.Name",
+    "en": "Meth",
+    "tr": "Met"
+  },
+  {
+    "id": "3576447205",
+    "key": "meth.Description",
+    "en": "Classic methamphetamine. A powerful stimulant with intense physical and mental addictiveness.",
+    "tr": "Klasik metamfetamin. Yoğun fiziksel ve zihinsel bağımlılık yapan güçlü bir uyarıcı."
+  },
+  {
+    "id": "3576447206",
+    "key": "mixingstation.Name",
+    "en": "Mixing Station",
+    "tr": "Karıştırma İstasyonu"
+  },
+  {
+    "id": "3576447207",
+    "key": "mixingstation.Description",
+    "en": "Used to mix product with ingredients to create unique new products.",
+    "tr": "Ürünü malzemelerle karıştırarak yeni ve benzersiz ürünler oluşturmak için kullanılır."
+  },
+  {
+    "id": "3576447208",
+    "key": "mixingstationmk2.Name",
+    "en": "Mixing Station Mk2",
+    "tr": "Karıştırma İstasyonu Mk2"
+  },
+  {
+    "id": "3576447209",
+    "key": "mixingstationmk2.Description",
+    "en": "Upgraded mixing station with automatic ingredient insertion and faster mix times.",
+    "tr": "Otomatik malzeme ekleme ve daha hızlı karıştırma süreleri sunan geliştirilmiş karıştırma istasyonu."
+  },
+  {
+    "id": "3576447210",
+    "key": "modernwalllamp.Name",
+    "en": "Modern Wall Lamp",
+    "tr": "Modern Duvar Lambası"
+  },
+  {
+    "id": "3576447211",
+    "key": "modernwalllamp.Description",
+    "en": "Minimalist lamp that can be placed on walls. Can't be used to grow plants, but it's great for seeing stuff.",
+    "tr": "Duvara takılabilen minimalist lamba. Bitki yetiştirmek için kullanılamaz ama bir şeyleri görmek için harikadır."
+  },
+  {
+    "id": "3576447212",
+    "key": "moisturepreservingpot.Name",
+    "en": "Moisture-Preserving Pot",
+    "tr": "Nemi Koruyan Saksı"
+  },
+  {
+    "id": "3576447213",
+    "key": "moisturepreservingpot.Description",
+    "en": "Special metal pot that preserves moisture. Soil loses moisture more slowly.",
+    "tr": "Nemi koruyan özel metal saksı. Toprak nemini daha yavaş kaybeder."
+  },
+  {
+    "id": "3576447214",
+    "key": "motoroil.Name",
+    "en": "Motor Oil",
+    "tr": "Motor Yağı"
+  },
+  {
+    "id": "3576447215",
+    "key": "motoroil.Description",
+    "en": "Specially formulated oil used for lubricating the moving stuff in an engine.",
+    "tr": "Bir motordaki hareketli parçaları yağlamak için özel formüle edilmiş yağ."
+  },
+  {
+    "id": "3576447216",
+    "key": "mouthwash.Name",
+    "en": "Mouth Wash",
+    "tr": "Ağız Gargarası"
+  },
+  {
+    "id": "3576447217",
+    "key": "mouthwash.Description",
+    "en": "Antiseptic mouthwash for minty fresh breath.",
+    "tr": "Naneli taze nefes için antiseptik ağız gargarası."
+  },
+  {
+    "id": "3576447218",
+    "key": "mushroombed.Name",
+    "en": "Mushroom Bed",
+    "tr": "Mantar Yatağı"
+  },
+  {
+    "id": "3576447219",
+    "key": "mushroombed.Description",
+    "en": "Square garden bed. Perfect for growing mushrooms in.",
+    "tr": "Kare bahçe yatağı. Mantar yetiştirmek için mükemmel."
+  },
+  {
+    "id": "3576447220",
+    "key": "mushroomhat.Name",
+    "en": "Mushroom Hat",
+    "tr": "Mantar Şapkası"
+  },
+  {
+    "id": "3576447221",
+    "key": "mushroomhat.Description",
+    "en": "The peak of fungal fashion.",
+    "tr": "Mantar modasının zirvesi."
+  },
+  {
+    "id": "3576447222",
+    "key": "mushroomspawnstation.Name",
+    "en": "Mushroom Spawn Station",
+    "tr": "Mantar Miselyum İstasyonu"
+  },
+  {
+    "id": "3576447223",
+    "key": "mushroomspawnstation.Description",
+    "en": "Provides a sterile environment to inoculate grain bags with spore syringes.",
+    "tr": "Tahıl poşetlerini spor şırıngalarıyla aşılamak için steril bir ortam sağlar."
+  },
+  {
+    "id": "3576447224",
+    "key": "mushroomsubstrate.Name",
+    "en": "Mushroom Substrate",
+    "tr": "Mantar Substratı"
+  },
+  {
+    "id": "3576447225",
+    "key": "mushroomsubstrate.Description",
+    "en": "Big bag of smelly stuff that mushrooms love to grow in.",
+    "tr": "Mantarların içinde büyümeyi sevdiği kokulu şeylerden oluşan büyük torba."
+  },
+  {
+    "id": "3576447226",
+    "key": "offroadskateboard.Name",
+    "en": "Offroad Skateboard",
+    "tr": "Arazi Kaykayı"
+  },
+  {
+    "id": "3576447227",
+    "key": "offroadskateboard.Description",
+    "en": "Skateboard with big-ass wheels for off-road travel. Doesn't slow down when rolling over rough terrain.",
+    "tr": "Arazi yolculuğu için kocaman tekerlekli kaykay. Engebeli arazide yuvarlanırken yavaşlamaz."
+  },
+  {
+    "id": "3576447228",
+    "key": "ogkush.Name",
+    "en": "OG Kush",
+    "tr": "OG Kush"
+  },
+  {
+    "id": "3576447229",
+    "key": "ogkush.Description",
+    "en": "Old-school OG Kush. Offers a balanced, relaxing high with subtle physical effects.",
+    "tr": "Eski usul OG Kush. Hafif fiziksel etkileri olan dengeli, rahatlatıcı bir yüksek."
+  },
+  {
+    "id": "3576447230",
+    "key": "ogkushseed.Name",
+    "en": "OG Kush Seed",
+    "tr": "OG Kush Tohumu"
+  },
+  {
+    "id": "3576447231",
+    "key": "ogkushseed.Description",
+    "en": "Single OG Kush marijuana seed.",
+    "tr": "Tek OG Kush esrar tohumu."
+  },
+  {
+    "id": "3576447232",
+    "key": "oldmanjimmys.Name",
+    "en": "Ol' Man Jimmy's",
+    "tr": "Ol' Man Jimmy's"
+  },
+  {
+    "id": "3576447233",
+    "key": "oldmanjimmys.Description",
+    "en": "Aged Tennessee whiskey of the finest quality.",
+    "tr": "En kaliteli, yıllanmış Tennessee viskisi."
+  },
+  {
+    "id": "3576447234",
+    "key": "overalls.Name",
+    "en": "Overalls",
+    "tr": "Tulum"
+  },
+  {
+    "id": "3576447235",
+    "key": "overalls.Description",
+    "en": "Pants that go over your shoulders.",
+    "tr": "Omuzlarına uzanan pantolon."
+  },
+  {
+    "id": "3576447236",
+    "key": "packagingstation.Name",
+    "en": "Packaging Station",
+    "tr": "Paketleme İstasyonu"
+  },
+  {
+    "id": "3576447237",
+    "key": "packagingstation.Description",
+    "en": "Provides a clean surface to place product into packaging.",
+    "tr": "Ürünü ambalaja koymak için temiz bir yüzey sağlar."
+  },
+  {
+    "id": "3576447238",
+    "key": "packagingstationmk2.Name",
+    "en": "Packaging Station Mk2",
+    "tr": "Paketleme İstasyonu Mk2"
+  },
+  {
+    "id": "3580641280",
+    "key": "packagingstationmk2.Description",
+    "en": "Upgraded packaging station with a rotary packing tool. Allows for much faster packing of products.",
+    "tr": "Döner paketleme aleti olan geliştirilmiş paketleme istasyonu. Ürünlerin çok daha hızlı paketlenmesini sağlar."
+  },
+  {
+    "id": "3580641281",
+    "key": "paracetamol.Name",
+    "en": "Paracetamol",
+    "tr": "Parasetamol"
+  },
+  {
+    "id": "3580641282",
+    "key": "paracetamol.Description",
+    "en": "Mild over-the-counter painkiller.",
+    "tr": "Reçetesiz satılan hafif ağrı kesici."
+  },
+  {
+    "id": "3580641283",
+    "key": "persianrug.Name",
+    "en": "Persian Rug",
+    "tr": "İran Halısı"
+  },
+  {
+    "id": "3580641284",
+    "key": "persianrug.Description",
+    "en": "Hand-woven Persian rug. It really ties the room together.",
+    "tr": "El dokuması İran halısı. Odayı gerçekten bir araya getiriyor."
+  },
+  {
+    "id": "3580641285",
+    "key": "pgr.Name",
+    "en": "PGR",
+    "tr": "PGR"
+  },
+  {
+    "id": "3580641286",
+    "key": "pgr.Description",
+    "en": "Plant growth regulator (PGR) will increase the yields of your plants, at the cost of quality.",
+    "tr": "Bitki büyüme düzenleyici (PGR), kalite pahasına bitkilerinin verimini artırır."
+  },
+  {
+    "id": "3580641287",
+    "key": "phosphorus.Name",
+    "en": "Phosphorus",
+    "tr": "Fosfor"
+  },
+  {
+    "id": "3580641288",
+    "key": "phosphorus.Description",
+    "en": "Common chemical ingredient in powder form. Used in matches and meth.",
+    "tr": "Toz formunda yaygın kimyasal malzeme. Kibrit ve met yapımında kullanılır."
+  },
+  {
+    "id": "3580641289",
+    "key": "plasticpot.Name",
+    "en": "Plastic Pot",
+    "tr": "Plastik Saksı"
+  },
+  {
+    "id": "3580641290",
+    "key": "plasticpot.Description",
+    "en": "Flimsy plastic pot made in China.",
+    "tr": "Çin malı çelimsiz plastik saksı."
+  },
+  {
+    "id": "3580641291",
+    "key": "plastictable.Name",
+    "en": "Plastic Table",
+    "tr": "Plastik Masa"
+  },
+  {
+    "id": "3580641292",
+    "key": "plastictable.Description",
+    "en": "Plastic folding table.",
+    "tr": "Plastik katlanır masa."
+  },
+  {
+    "id": "3580641293",
+    "key": "porkpiehat.Name",
+    "en": "Porkpie Hat",
+    "tr": "Porkpie Şapkası"
+  },
+  {
+    "id": "3580641294",
+    "key": "porkpiehat.Description",
+    "en": "Must-have for an aspiring kingpin.",
+    "tr": "Gözü yükseklerde bir patron adayı için olmazsa olmaz."
+  },
+  {
+    "id": "3580641295",
+    "key": "potsprinkler.Name",
+    "en": "Pot Sprinkler",
+    "tr": "Saksı Fıskiyesi"
+  },
+  {
+    "id": "3580641296",
+    "key": "potsprinkler.Description",
+    "en": "When activated, waters the adjacent pot or grow tent.",
+    "tr": "Etkinleştirildiğinde yanındaki saksıyı veya yetiştirme çadırını sular."
+  },
+  {
+    "id": "3580641297",
+    "key": "pseudo.Name",
+    "en": "Pseudo",
+    "tr": "Pseudo"
+  },
+  {
+    "id": "3580641298",
+    "key": "pseudo.Description",
+    "en": "Standard-quality pseudoephedrine in tablet form. A common precursor for meth.",
+    "tr": "Tablet formunda standart kaliteli psödoefedrin. Met için yaygın bir öncü madde."
+  },
+  {
+    "id": "3580641299",
+    "key": "pumpshotgun.Name",
+    "en": "Pump Shotgun",
+    "tr": "Pompalı Tüfek"
+  },
+  {
+    "id": "3580641300",
+    "key": "pumpshotgun.Description",
+    "en": "Short-barrel pump shotgun. Deadly at close range.",
+    "tr": "Kısa namlulu pompalı tüfek. Yakın mesafede ölümcül."
+  },
+  {
+    "id": "3580641301",
+    "key": "rdx.Name",
+    "en": "RDX",
+    "tr": "RDX"
+  },
+  {
+    "id": "3580641302",
+    "key": "rdx.Description",
+    "en": "Organic explosive compound. Common ingredient in military-grade explosives.",
+    "tr": "Organik patlayıcı bileşik. Askeri sınıf patlayıcılarda yaygın malzeme."
+  },
+  {
+    "id": "3580641303",
+    "key": "rectangleframeglasses.Name",
+    "en": "Rectangle Frame Glasses",
+    "tr": "Dikdörtgen Çerçeveli Gözlük"
+  },
+  {
+    "id": "3580641304",
+    "key": "revolver.Name",
+    "en": "Revolver",
+    "tr": "Altıpatlar"
+  },
+  {
+    "id": "3580641305",
+    "key": "revolver.Description",
+    "en": "Cheap-ass revolver, probably made by communists in the 70s. Needs to be manually cocked before each shot.",
+    "tr": "Ucuz altıpatlar, muhtemelen 70'lerde komünistler yapmıştır. Her atıştan önce elle kurulması gerekir."
+  },
+  {
+    "id": "3580641306",
+    "key": "revolvercylinder.Name",
+    "en": "Revolver Cylinder",
+    "tr": "Top Silindiri"
+  },
+  {
+    "id": "3580641307",
+    "key": "revolvercylinder.Description",
+    "en": "Contains rounds for the revolver.",
+    "tr": "Altıpatlar için mermileri içerir."
+  },
+  {
+    "id": "3580641308",
+    "key": "rolledbuttonup.Name",
+    "en": "Button-Up Shirt (Rolled)",
+    "tr": "Düğmeli Gömlek (Kıvrılmış)"
+  },
+  {
+    "id": "3580641309",
+    "key": "rolledbuttonup.Description",
+    "en": "Button-up shirt with permanently rolled sleeves.",
+    "tr": "Kolları kalıcı olarak kıvrılmış düğmeli gömlek."
+  },
+  {
+    "id": "3580641310",
+    "key": "safe.Name",
+    "en": "Safe",
+    "tr": "Kasa"
+  },
+  {
+    "id": "3580641311",
+    "key": "safe.Description",
+    "en": "Big metal safe to store all your fancy stuff in.",
+    "tr": "Tüm şık şeylerini saklamak için büyük metal kasa."
+  },
+  {
+    "id": "3580641312",
+    "key": "sandals.Name",
+    "en": "Sandals",
+    "tr": "Sandalet"
+  },
+  {
+    "id": "3580641313",
+    "key": "sandals.Description",
+    "en": "Very stylish and versatile footwear.",
+    "tr": "Çok şık ve çok yönlü ayakkabı."
+  },
+  {
+    "id": "3580641314",
+    "key": "saucepan.Name",
+    "en": "Saucepan",
+    "tr": "Sos Tavası"
+  },
+  {
+    "id": "3580641315",
+    "key": "saucepan.Description",
+    "en": "It's stylish AND functional!",
+    "tr": "Hem şık hem işlevsel!"
+  },
+  {
+    "id": "3580641316",
+    "key": "sewerkey.Name",
+    "en": "Sewer Key",
+    "tr": "Kanalizasyon Anahtarı"
+  },
+  {
+    "id": "3580641317",
+    "key": "sewerkey.Description",
+    "en": "Old key used to access the sewers under Hyland Point.",
+    "tr": "Hyland Point altındaki kanalizasyona erişmek için kullanılan eski anahtar."
+  },
+  {
+    "id": "3580641318",
+    "key": "shotgunshell.Name",
+    "en": "Shotgun Shell",
+    "tr": "Pompalı Fişeği"
+  },
+  {
+    "id": "3580641319",
+    "key": "shotgunshell.Description",
+    "en": "Single 12-gauge shotgun shell.",
+    "tr": "Tek 12 kalibre pompalı tüfek fişeği."
+  },
+  {
+    "id": "3580641320",
+    "key": "shroom.Name",
+    "en": "Shroom",
+    "tr": "Mantar"
+  },
+  {
+    "id": "3580641321",
+    "key": "shroom.Description",
+    "en": "Psychoactive magic mushroom. Induces strong hallucinogenic effects.",
+    "tr": "Psikoaktif sihirli mantar. Güçlü halüsinasyon etkileri yaratır."
+  },
+  {
+    "id": "3580641322",
+    "key": "shroomspawn.Name",
+    "en": "Shroom Spawn",
+    "tr": "Mantar Miselyumu"
+  },
+  {
+    "id": "3580641323",
+    "key": "shroomspawn.Description",
+    "en": "Grain bag that has been inoculated with a spore syringe. Ready to be combined with mushroom substrate in a mushroom bed.",
+    "tr": "Spor şırıngasıyla aşılanmış tahıl poşeti. Mantar yatağında mantar substratıyla birleştirilmeye hazır."
+  },
+  {
+    "id": "3580641324",
+    "key": "silverchain.Name",
+    "en": "Silver Chain",
+    "tr": "Gümüş Zincir"
+  },
+  {
+    "id": "3580641325",
+    "key": "silverchain.Description",
+    "en": "Absolute necessity for a budget baller.",
+    "tr": "Bütçeli bir zengin için olmazsa olmaz."
+  },
+  {
+    "id": "3580641326",
+    "key": "silverwatch.Name",
+    "en": "Silver Watch",
+    "tr": "Gümüş Saat"
+  },
+  {
+    "id": "3580641327",
+    "key": "silverwatch.Description",
+    "en": "Solid silver wristwatch to tastefully display your mild affluence.",
+    "tr": "Mütevazı zenginliğini zevkli bir şekilde sergilemek için katı gümüş kol saati."
+  },
+  {
+    "id": "3580641328",
+    "key": "skateboard.Name",
+    "en": "Skateboard",
+    "tr": "Kaykay"
+  },
+  {
+    "id": "3580641329",
+    "key": "skateboard.Description",
+    "en": "Classic double-kick popsicle skateboard. Use it to get around faster than on foot.",
+    "tr": "Klasik çift tepmeli buzlu şeker kaykay. Yürümekten daha hızlı yol almak için kullan."
+  },
+  {
+    "id": "3580641330",
+    "key": "skirt.Name",
+    "en": "Skirt",
+    "tr": "Etek"
+  },
+  {
+    "id": "3580641331",
+    "key": "skirt.Description",
+    "en": "Tubular fabric.",
+    "tr": "Tüp kumaş."
+  },
+  {
+    "id": "3580641332",
+    "key": "smallroundglasses.Name",
+    "en": "Small Round Glasses",
+    "tr": "Küçük Yuvarlak Gözlük"
+  },
+  {
+    "id": "3580641333",
+    "key": "smallroundglasses.Description",
+    "en": "For when you only want to use 20% of your vision.",
+    "tr": "Görüşünün yalnızca %20'sini kullanmak istediğin zamanlar için."
+  },
+  {
+    "id": "3580641334",
+    "key": "smallstoragecloset.Name",
+    "en": "Small Storage Closet",
+    "tr": "Küçük Depolama Dolabı"
+  },
+  {
+    "id": "3580641335",
+    "key": "smallstoragecloset.Description",
+    "en": "Small metal storage closet with a handful of item slots.",
+    "tr": "Bir avuç eşya yuvası olan küçük metal depolama dolabı."
+  },
+  {
+    "id": "3580641336",
+    "key": "smallstoragerack.Name",
+    "en": "Small Storage Rack",
+    "tr": "Küçük Depolama Rafı"
+  },
+  {
+    "id": "3580641337",
+    "key": "smallstoragerack.Description",
+    "en": "Small multi-tier storage rack with a handful of item slots.",
+    "tr": "Bir avuç eşya yuvası olan küçük çok katlı depolama rafı."
+  },
+  {
+    "id": "3580641338",
+    "key": "smalltrashcan.Name",
+    "en": "Small Trash Can",
+    "tr": "Küçük Çöp Kutusu"
+  },
+  {
+    "id": "3580641339",
+    "key": "smalltrashcan.Description",
+    "en": "Small plastic trash can that you can place items in. Automatically empties whenever you sleep.",
+    "tr": "Eşya koyabileceğin küçük plastik çöp kutusu. Her uyuduğunda otomatik olarak boşalır."
+  },
+  {
+    "id": "3580641340",
+    "key": "sneakers.Name",
+    "en": "Sneakers",
+    "tr": "Spor Ayakkabı"
+  },
+  {
+    "id": "3580641341",
+    "key": "soil.Name",
+    "en": "Soil",
+    "tr": "Toprak"
+  },
+  {
+    "id": "3580641342",
+    "key": "soil.Description",
+    "en": "Basic potting soil to grow stuff in.",
+    "tr": "Bir şeyler yetiştirmek için temel saksı toprağı."
+  },
+  {
+    "id": "3580641343",
+    "key": "soilpourer.Name",
+    "en": "Soil Pourer",
+    "tr": "Toprak Dökücü"
+  },
+  {
+    "id": "3580641344",
+    "key": "soilpourer.Description",
+    "en": "When activated, fills the adjacent pot or grow tent with soil.",
+    "tr": "Etkinleştirildiğinde yanındaki saksıyı veya yetiştirme çadırını toprakla doldurur."
+  },
+  {
+    "id": "3580641345",
+    "key": "sourdiesel.Name",
+    "en": "Sour Diesel",
+    "tr": "Sour Diesel"
+  },
+  {
+    "id": "3580641346",
+    "key": "sourdiesel.Description",
+    "en": "Uplifting yet easy-going strain with mild cerebral effects.",
+    "tr": "Neşelendirici ama rahat bir tür; hafif serebral etkileri var."
+  },
+  {
+    "id": "3580641347",
+    "key": "sourdieselseed.Name",
+    "en": "Sour Diesel Seed",
+    "tr": "Sour Diesel Tohumu"
+  },
+  {
+    "id": "3580641348",
+    "key": "sourdieselseed.Description",
+    "en": "Single Sour Diesel marijuana seed.",
+    "tr": "Tek Sour Diesel esrar tohumu."
+  },
+  {
+    "id": "3580641349",
+    "key": "speeddealershades.Name",
+    "en": "Speed Dealer Shades",
+    "tr": "Torbacı Gözlüğü"
+  },
+  {
+    "id": "3580641350",
+    "key": "speeddealershades.Description",
+    "en": "Shady-looking shades.",
+    "tr": "Şüpheli görünen gözlükler."
+  },
+  {
+    "id": "3580641351",
+    "key": "speedgrow.Name",
+    "en": "Speed Grow",
+    "tr": "Hızlı Büyüme"
+  },
+  {
+    "id": "3580641352",
+    "key": "speedgrow.Description",
+    "en": "Instantly advances the plant's growth, but reduces its quality.",
+    "tr": "Bitkinin büyümesini anında ilerletir ama kalitesini düşürür."
+  },
+  {
+    "id": "3580641353",
+    "key": "sporesyringe.Name",
+    "en": "Spore Syringe",
+    "tr": "Spor Şırıngası"
+  },
+  {
+    "id": "3580641354",
+    "key": "sporesyringe.Description",
+    "en": "Syringe containing mushroom spores suspended in sterile liquid. Must be injected into a grain bag to begin growing.",
+    "tr": "Steril sıvı içinde asılı mantar sporları içeren şırınga. Büyümeye başlamak için tahıl poşetine enjekte edilmelidir."
+  },
+  {
+    "id": "3580641355",
+    "key": "spraybottle.Name",
+    "en": "Spray Bottle",
+    "tr": "Sprey Şişesi"
+  },
+  {
+    "id": "3580641356",
+    "key": "spraybottle.Description",
+    "en": "Holds a small amount of water. Used to mist mushroom beds.",
+    "tr": "Az miktarda su tutar. Mantar yataklarını spreylemek için kullanılır."
+  },
+  {
+    "id": "3580641357",
+    "key": "spraypaint.Name",
+    "en": "Spray Paint",
+    "tr": "Sprey Boya"
+  },
+  {
+    "id": "3580641358",
+    "key": "spraypaint.Description",
+    "en": "Spray paint for drawing graffiti.",
+    "tr": "Grafiti çizmek için sprey boya."
+  },
+  {
+    "id": "3580641359",
+    "key": "suspensionrack.Name",
+    "en": "Suspension Rack",
+    "tr": "Askı Rafı"
+  },
+  {
+    "id": "3580641360",
+    "key": "suspensionrack.Description",
+    "en": "Used to hang grow lights above pots.",
+    "tr": "Yetiştirme lambalarını saksıların üzerine asmak için kullanılır."
+  },
+  {
+    "id": "3580641361",
+    "key": "tacticalvest.Name",
+    "en": "Tactical Vest",
+    "tr": "Taktik Yelek"
+  },
+  {
+    "id": "3580641362",
+    "key": "tacticalvest.Description",
+    "en": "Very tough-looking vest. It doesn't actually block bullets, though.",
+    "tr": "Çok sert görünen yelek. Yine de aslında mermi engellemiyor."
+  },
+  {
+    "id": "3580641363",
+    "key": "toilet.Name",
+    "en": "Toilet (Pre-owned)",
+    "tr": "Tuvalet (İkinci El)"
+  },
+  {
+    "id": "3580641364",
+    "key": "toilet.Description",
+    "en": "Ceramic toilet for disposing of waste matter.",
+    "tr": "Atıkları bertaraf etmek için seramik tuvalet."
+  },
+  {
+    "id": "3580641365",
+    "key": "trashbag.Name",
+    "en": "Trash Bag",
+    "tr": "Çöp Poşeti"
+  },
+  {
+    "id": "3580641366",
+    "key": "trashbag.Description",
+    "en": "Used to gather up trash, or to bag the contents of a trash can.",
+    "tr": "Çöp toplamak veya çöp kutusunun içindekileri poşetlemek için kullanılır."
+  },
+  {
+    "id": "3580641367",
+    "key": "trashcan.Name",
+    "en": "Trash Can",
+    "tr": "Çöp Kutusu"
+  },
+  {
+    "id": "3580641368",
+    "key": "trashcan.Description",
+    "en": "Metal trash can you can place trash in.",
+    "tr": "Çöp koyabileceğin metal çöp kutusu."
+  },
+  {
+    "id": "3580641369",
+    "key": "trashcrown.Name",
+    "en": "Trash Crown",
+    "tr": "Çöp Tacı"
+  },
+  {
+    "id": "3580641370",
+    "key": "trashcrown.Description",
+    "en": "Regal elegance on a budget.",
+    "tr": "Bütçeye uygun kraliyet zarafeti."
+  },
+  {
+    "id": "3580641371",
+    "key": "trashgrabber.Name",
+    "en": "Trash Grabber",
+    "tr": "Çöp Toplayıcı"
+  },
+  {
+    "id": "3580641372",
+    "key": "trashgrabber.Description",
+    "en": "Used to easily collect trash.",
+    "tr": "Çöpü kolayca toplamak için kullanılır."
+  },
+  {
+    "id": "3580641373",
+    "key": "trimmers.Name",
+    "en": "Plant Trimmers",
+    "tr": "Bitki Budayıcı"
+  },
+  {
+    "id": "3580641374",
+    "key": "trimmers.Description",
+    "en": "Basic plant trimmers. Essential for harvesting plants.",
+    "tr": "Temel bitki budayıcı. Bitkileri hasat etmek için şart."
+  },
+  {
+    "id": "3580641375",
+    "key": "tshirt.Name",
+    "en": "T-Shirt",
+    "tr": "Tişört"
+  },
+  {
+    "id": "3580641376",
+    "key": "tshirt.Description",
+    "en": "It's a T-shirt.",
+    "tr": "Bu bir tişört."
+  },
+  {
+    "id": "3580641377",
+    "key": "vest.Name",
+    "en": "Vest",
+    "tr": "Yelek"
+  },
+  {
+    "id": "3580641378",
+    "key": "vest.Description",
+    "en": "Warm chest, cold arms.",
+    "tr": "Sıcak göğüs, soğuk kollar."
+  },
+  {
+    "id": "3580641379",
+    "key": "viagor.Name",
+    "en": "Viagor",
+    "tr": "Viagor"
+  },
+  {
+    "id": "3580641380",
+    "key": "viagor.Description",
+    "en": "Great for treating altitude sickness, and some other stuff.",
+    "tr": "Yükseklik hastalığını ve başka bazı şeyleri tedavi etmek için harika."
+  },
+  {
+    "id": "3580641381",
+    "key": "vneck.Name",
+    "en": "V-Neck Shirt",
+    "tr": "V Yaka Gömlek"
+  },
+  {
+    "id": "3580641382",
+    "key": "vneck.Description",
+    "en": "Shirt with a V-shaped neck.",
+    "tr": "V şeklinde yakalı gömlek."
+  },
+  {
+    "id": "3580641383",
+    "key": "wallclock.Name",
+    "en": "Wall Clock",
+    "tr": "Duvar Saati"
+  },
+  {
+    "id": "3580641384",
+    "key": "wallclock.Description",
+    "en": "Flat disk with two small arms used to indicate the time.",
+    "tr": "Saati göstermek için kullanılan iki küçük kollu düz disk."
+  },
+  {
+    "id": "3580641385",
+    "key": "wallmountedshelf.Name",
+    "en": "Wall-Mounted Shelf",
+    "tr": "Duvara Monte Raf"
+  },
+  {
+    "id": "3580641386",
+    "key": "wallmountedshelf.Description",
+    "en": "Wall-mounted shelf that you can place items on.",
+    "tr": "Üzerine eşya koyabileceğin duvara monte raf."
+  },
+  {
+    "id": "3580641387",
+    "key": "wateringcan.Name",
+    "en": "Watering Can",
+    "tr": "Sulama Kabı"
+  },
+  {
+    "id": "3580641388",
+    "key": "wateringcan.Description",
+    "en": "Holds water.",
+    "tr": "Su tutar."
+  },
+  {
+    "id": "3580641389",
+    "key": "woodensign.Name",
+    "en": "Wooden Sign",
+    "tr": "Ahşap Tabela"
+  },
+  {
+    "id": "3580641390",
+    "key": "woodensign.Description",
+    "en": "Wall-mounted wooden sign that you can write on.",
+    "tr": "Üzerine yazabileceğin duvara monte ahşap tabela."
+  },
+  {
+    "id": "3580641391",
+    "key": "woodsquaretable.Name",
+    "en": "Wooden Square Table",
+    "tr": "Ahşap Kare Masa"
+  },
+  {
+    "id": "3580641392",
+    "key": "woodsquaretable.Description",
+    "en": "Square wooden table. You can place stuff on it.",
+    "tr": "Kare ahşap masa. Üzerine bir şeyler koyabilirsin."
+  },
+  {
+    "id": "10492517886713856",
+    "key": "browlineglasses.Name",
+    "en": "Browline Glasses",
+    "tr": "Browline Gözlük"
+  },
+  {
+    "id": "10818944465100800",
+    "key": "aquatiedyeshirt.Name",
+    "en": "Aqua Tie-Dye Shirt",
+    "tr": "Turkuaz Batik Tişört"
+  },
+  {
+    "id": "10818944486072320",
+    "key": "beerhat.Name",
+    "en": "Beer Hat",
+    "tr": "Bira Şapkası"
+  },
+  {
+    "id": "10818944486072321",
+    "key": "bikerjacket.Name",
+    "en": "Biker Jacket",
+    "tr": "Motorcu Ceketi"
+  },
+  {
+    "id": "10818944486072322",
+    "key": "blackrubbermat_1x1.Name",
+    "en": "Black Rubber Mat (1x1)",
+    "tr": "Siyah Kauçuk Paspas (1x1)"
+  },
+  {
+    "id": "10818944486072323",
+    "key": "blackrubbermat_1x1.Description",
+    "en": "Black rubber floor mat measuring 1 by 1 tiles.",
+    "tr": "1'e 1 karo ölçülerinde siyah kauçuk zemin paspası."
+  },
+  {
+    "id": "10818944486072324",
+    "key": "blackrubbermat_2x2.Name",
+    "en": "Black Rubber Mat (2x2)",
+    "tr": "Siyah Kauçuk Paspas (2x2)"
+  },
+  {
+    "id": "10818944486072325",
+    "key": "blackrubbermat_2x2.Description",
+    "en": "Black rubber floor mat measuring 2 by 2 tiles.",
+    "tr": "2'ye 2 karo ölçülerinde siyah kauçuk zemin paspası."
+  },
+  {
+    "id": "10818944486072326",
+    "key": "blackrubbermat_4x4.Name",
+    "en": "Black Rubber Mat (4x4)",
+    "tr": "Siyah Kauçuk Paspas (4x4)"
+  },
+  {
+    "id": "10818944486072327",
+    "key": "blackrubbermat_4x4.Description",
+    "en": "Black rubber floor mat measuring 4 by 4 tiles.",
+    "tr": "4'e 4 karo ölçülerinde siyah kauçuk zemin paspası."
+  },
+  {
+    "id": "10818944486072328",
+    "key": "bluetie.Name",
+    "en": "Blue Tie",
+    "tr": "Mavi Kravat"
+  },
+  {
+    "id": "10818944486072329",
+    "key": "browntie.Name",
+    "en": "Brown Tie",
+    "tr": "Kahverengi Kravat"
+  },
+  {
+    "id": "10818944486072330",
+    "key": "conferencetable.Name",
+    "en": "Conference Table",
+    "tr": "Konferans Masası"
+  },
+  {
+    "id": "10818944486072331",
+    "key": "conferencetable.Description",
+    "en": "Big fancy conference table. You can place stuff on it.",
+    "tr": "Büyük şık konferans masası. Üzerine bir şeyler koyabilirsin."
+  },
+  {
+    "id": "10818944486072332",
+    "key": "dirtytanktop.Name",
+    "en": "Dirty Tank Top",
+    "tr": "Kirli Atlet"
+  },
+  {
+    "id": "10818944486072333",
+    "key": "goldaviators.Name",
+    "en": "Gold Aviators",
+    "tr": "Altın Pilot Gözlüğü"
+  },
+  {
+    "id": "10818944486072334",
+    "key": "greentie.Name",
+    "en": "Green Tie",
+    "tr": "Yeşil Kravat"
+  },
+  {
+    "id": "10818944486072335",
+    "key": "heartshades.Name",
+    "en": "Heart Shades",
+    "tr": "Kalp Gözlük"
+  },
+  {
+    "id": "10818944486072336",
+    "key": "hotshirt.Name",
+    "en": "Hot Shirt",
+    "tr": "Ateşli Gömlek"
+  },
+  {
+    "id": "10818944486072337",
+    "key": "jethelmet.Name",
+    "en": "Jet Helmet",
+    "tr": "Jet Kaskı"
+  },
+  {
+    "id": "10818944486072338",
+    "key": "leatherjacket.Name",
+    "en": "Leather Jacket",
+    "tr": "Deri Ceket"
+  },
+  {
+    "id": "10818944486072339",
+    "key": "meshtop.Name",
+    "en": "Mesh Top",
+    "tr": "File Üst"
+  },
+  {
+    "id": "10818944486072340",
+    "key": "moleratsjersey.Name",
+    "en": "Molerats Jersey",
+    "tr": "Molerats Forması"
+  },
+  {
+    "id": "10818944486072341",
+    "key": "paisleybandana.Name",
+    "en": "Paisley Bandana",
+    "tr": "Paisley Bandana"
+  },
+  {
+    "id": "10818944486072342",
+    "key": "panzerhelmet.Name",
+    "en": "Panzer Helmet",
+    "tr": "Panzer Kaskı"
+  },
+  {
+    "id": "10818944486072343",
+    "key": "purpletiedyeshirt.Name",
+    "en": "Purple Tie-Dye Shirt",
+    "tr": "Mor Batik Tişört"
+  },
+  {
+    "id": "10818944486072344",
+    "key": "redtie.Name",
+    "en": "Red Tie",
+    "tr": "Kırmızı Kravat"
+  },
+  {
+    "id": "10818944486072345",
+    "key": "roundtintedglasses.Name",
+    "en": "Round Tinted Glasses",
+    "tr": "Yuvarlak Renkli Gözlük"
+  },
+  {
+    "id": "10818944486072346",
+    "key": "shuttershades.Name",
+    "en": "Shutter Shades",
+    "tr": "Jaluzi Gözlük"
+  },
+  {
+    "id": "10818944486072347",
+    "key": "silveraviators.Name",
+    "en": "Silver Aviators",
+    "tr": "Gümüş Pilot Gözlüğü"
+  },
+  {
+    "id": "10818944486072348",
+    "key": "starshades.Name",
+    "en": "Star Shades",
+    "tr": "Yıldız Gözlük"
+  },
+  {
+    "id": "10818944486072349",
+    "key": "tubetop.Name",
+    "en": "Tube Top",
+    "tr": "Straplez Üst"
+  },
+  {
+    "id": "10818944486072350",
+    "key": "usabandana.Name",
+    "en": "USA Bandana",
+    "tr": "ABD Bandanası"
+  },
+  {
+    "id": "10818944486072351",
+    "key": "yellowtiedyeshirt.Name",
+    "en": "Yellow Tie-Dye Shirt",
+    "tr": "Sarı Batik Tişört"
+  }
+]

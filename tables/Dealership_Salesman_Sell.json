@@ -1,0 +1,86 @@
+[
+  {
+    "id": "3778048000",
+    "key": "cc0d838e-2824-4fd5-907d-798dc0195c16",
+    "en": "Welcome to Hyland Auto. What can I do for you?",
+    "tr": "Hyland Auto'ya hoş geldin. Senin için ne yapabilirim?"
+  },
+  {
+    "id": "3803213824",
+    "key": "cc0d838e-2824-4fd5-907d-798dc0195c16/5527e239-d9b2-46bc-9170-2340cca12a52",
+    "en": "I'd like to purchase a vehicle",
+    "tr": "Bir araç satın almak istiyorum"
+  },
+  {
+    "id": "3803213825",
+    "key": "cc0d838e-2824-4fd5-907d-798dc0195c16/7437fcf0-adcb-4e66-aeb6-f65fab7e3bc7",
+    "en": "Bye",
+    "tr": "Hoşça kal"
+  },
+  {
+    "id": "3803213826",
+    "key": "8e2ef594-96d9-43f2-8cfa-6efaea823a56",
+    "en": "Fantastic! Which model are you interested in?",
+    "tr": "Harika! Hangi modelle ilgileniyorsun?"
+  },
+  {
+    "id": "3803213831",
+    "key": "8e2ef594-96d9-43f2-8cfa-6efaea823a56/af138296-fa0c-4ae2-a875-56304031ef31",
+    "en": "Nevermind",
+    "tr": "Boş ver"
+  },
+  {
+    "id": "3803213832",
+    "key": "ef1cf42e-dd88-4fae-9e1d-e74b721507d8",
+    "en": "Fantastic! Which model are you interested in?",
+    "tr": "Harika! Hangi modelle ilgileniyorsun?"
+  },
+  {
+    "id": "3803213837",
+    "key": "ef1cf42e-dd88-4fae-9e1d-e74b721507d8/e25f0462-097f-45d4-b8c5-9dade72a3739",
+    "en": "Nevermind",
+    "tr": "Boş ver"
+  },
+  {
+    "id": "3803213838",
+    "key": "b6f6a4ce-849c-4047-b705-7a20440de0e0",
+    "en": "So you'd like to purchase the {Vehicle}?",
+    "tr": "Yani {Vehicle} modelini satın almak istiyorsun?",
+    "tags": [
+      "{Vehicle}"
+    ]
+  },
+  {
+    "id": "3803213839",
+    "key": "b6f6a4ce-849c-4047-b705-7a20440de0e0/01ced615-b8c7-4f6a-ab73-7345a5edd75e",
+    "en": "Yes ({Price})",
+    "tr": "Evet ({Price})",
+    "tags": [
+      "{Price}"
+    ]
+  },
+  {
+    "id": "3803213840",
+    "key": "b6f6a4ce-849c-4047-b705-7a20440de0e0/2059ec61-c218-4b00-9475-59aa519379ff",
+    "en": "Actually, nevermind.",
+    "tr": "Aslında, boş ver."
+  },
+  {
+    "id": "3803213841",
+    "key": "4762cc99-7fa6-4eab-8358-81ea5c6da963",
+    "en": "Sorry, you don't have enough money for that model.",
+    "tr": "Üzgünüm, o model için yeterli paran yok."
+  },
+  {
+    "id": "3803213842",
+    "key": "80b9c95c-384b-4314-be00-18f5b035ed10",
+    "en": "Good doing business with ya! Your new ride is waiting outside.",
+    "tr": "Seninle iş yapmak güzeldi! Yeni aracın dışarıda bekliyor."
+  },
+  {
+    "id": "3803213843",
+    "key": "edb3c6ed-6884-4b32-809d-be12a5ffac65",
+    "en": "Okay, I'll be here if you change your mind.",
+    "tr": "Tamam, fikrini değiştirirsen buradayım."
+  }
+]

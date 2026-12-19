@@ -1,0 +1,11 @@
+[
+  {
+    "id": "14255382528",
+    "key": "recommend_friend_after_deal",
+    "en": "Thanks. My friend {Name} might be interested in your stuff. You should go talk to her.",
+    "tr": "Sağ ol. Arkadaşım {Name} ürünlerinle ilgilenebilir. Gidip onunla konuşmalısın.",
+    "tags": [
+      "{Name}"
+    ]
+  }
+]

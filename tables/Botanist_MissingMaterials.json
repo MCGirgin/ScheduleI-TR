@@ -1,0 +1,20 @@
+[
+  {
+    "id": "3933237248",
+    "key": "713b3a0e-ae0c-4ed6-a4b3-82e376389316",
+    "en": "Sorry boss, I'm missing the items required to perform any tasks on my assigned pots. If you haven't already, you can assign a supplies source where I'll automatically grab required items from.",
+    "tr": "Kusura bakma patron, atanmış saksılarımda herhangi bir işi yapmak için gereken eşyalar eksik. Henüz yapmadıysan, gerekli eşyaları otomatik olarak alacağım bir malzeme kaynağı atayabilirsin."
+  },
+  {
+    "id": "3950014464",
+    "key": "713b3a0e-ae0c-4ed6-a4b3-82e376389316/d47f1202-d6cf-49ca-b59c-4df43ee26aa1",
+    "en": "How do I assign a supplies source?",
+    "tr": "Malzeme kaynağını nasıl atarım?"
+  },
+  {
+    "id": "3950014465",
+    "key": "ce14b29c-b248-46ec-b742-86fd27005701",
+    "en": "You can use your management clipboard for that.",
+    "tr": "Bunun için yönetim panonu kullanabilirsin."
+  }
+]

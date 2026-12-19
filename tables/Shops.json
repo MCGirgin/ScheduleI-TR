@@ -1,0 +1,116 @@
+[
+  {
+    "id": "47683985408",
+    "key": "arms_dealer.Name",
+    "en": "Arms Dealer",
+    "tr": "Silah Satıcısı"
+  },
+  {
+    "id": "84522557440",
+    "key": "arms_dealer.Description",
+    "en": "Guns and ammo",
+    "tr": "Silahlar ve mühimmat"
+  },
+  {
+    "id": "254433812480",
+    "key": "boutique.Name",
+    "en": "Bleuball's Boutique",
+    "tr": "Bleuball's Boutique"
+  },
+  {
+    "id": "301049307136",
+    "key": "boutique.Description",
+    "en": "Fancy stuff",
+    "tr": "Şık şeyler"
+  },
+  {
+    "id": "510600929280",
+    "key": "clothing_store.Name",
+    "en": "Thrifty Threads",
+    "tr": "Thrifty Threads"
+  },
+  {
+    "id": "560152436736",
+    "key": "clothing_store.Description",
+    "en": "Clothing and accessories",
+    "tr": "Kıyafet ve aksesuarlar"
+  },
+  {
+    "id": "891284348928",
+    "key": "oscars_store.Name",
+    "en": "Oscar's Store",
+    "tr": "Oscar's Store"
+  },
+  {
+    "id": "1070666342400",
+    "key": "oscars_store.Description",
+    "en": "General illegal supplies",
+    "tr": "Genel yasa dışı malzemeler"
+  },
+  {
+    "id": "1409943592960",
+    "key": "gas_mart_central.Name",
+    "en": "Gas-Mart (Central)",
+    "tr": "Gas-Mart (Merkez)"
+  },
+  {
+    "id": "1439614099456",
+    "key": "gas_mart_west.Name",
+    "en": "Gas-Mart (West)",
+    "tr": "Gas-Mart (Batı)"
+  },
+  {
+    "id": "1673949863936",
+    "key": "gas_mart.Name",
+    "en": "Gas-Mart",
+    "tr": "Gas-Mart"
+  },
+  {
+    "id": "1702672457728",
+    "key": "gas_mart.Description",
+    "en": "Ingredients and miscellaneous",
+    "tr": "Malzemeler ve muhtelif şeyler"
+  },
+  {
+    "id": "2168982593536",
+    "key": "handy_hanks.Name",
+    "en": "Handy Hank's Hardware",
+    "tr": "Handy Hank's Hardware"
+  },
+  {
+    "id": "2233721675776",
+    "key": "hardware_store.Description",
+    "en": "General supplies",
+    "tr": "Genel malzemeler"
+  },
+  {
+    "id": "2373396193280",
+    "key": "dans_hardware.Name",
+    "en": "Dan's Hardware",
+    "tr": "Dan's Hardware"
+  },
+  {
+    "id": "3404842655744",
+    "key": "weed_supplier.Description",
+    "en": "Weed supplies",
+    "tr": "Ot malzemeleri"
+  },
+  {
+    "id": "3460807254016",
+    "key": "meth_supplier.Description",
+    "en": "Meth supplies",
+    "tr": "Met malzemeleri"
+  },
+  {
+    "id": "3502490247168",
+    "key": "shroom_supplier.Description",
+    "en": "Shroom supplies",
+    "tr": "Mantar malzemeleri"
+  },
+  {
+    "id": "3540083793920",
+    "key": "cocaine_supplier.Description",
+    "en": "Cocaine supplies",
+    "tr": "Kokain malzemeleri"
+  }
+]

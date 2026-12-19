@@ -1,0 +1,56 @@
+[
+  {
+    "id": "3790630912",
+    "key": "ee9cb750-9580-4b91-b8ac-405e7d3955d2",
+    "en": "What do you want?",
+    "tr": "Ne istiyorsun?"
+  },
+  {
+    "id": "3811602432",
+    "key": "ee9cb750-9580-4b91-b8ac-405e7d3955d2/1a38d4e2-4237-43ef-839e-8552265c52f9",
+    "en": "I'm here for Nelson's package",
+    "tr": "Nelson'ın paketi için geldim"
+  },
+  {
+    "id": "3811602433",
+    "key": "13c6601b-4e5c-47e1-bdad-046933f5b691",
+    "en": "Oh yeah? And you gonna pay for it?",
+    "tr": "Öyle mi? Peki parasını ödeyecek misin?"
+  },
+  {
+    "id": "3811602434",
+    "key": "13c6601b-4e5c-47e1-bdad-046933f5b691/039ae318-ac37-4900-951a-438f0bf681bd",
+    "en": "It's already paid for",
+    "tr": "Parası zaten ödendi"
+  },
+  {
+    "id": "3811602435",
+    "key": "cf49f397-5d2b-4a01-9ee7-d920d8e8d163",
+    "en": "No it ain't. In fact, old Nellie already owes us some serious cash...",
+    "tr": "Hayır ödenmedi. Hatta yaşlı Nellie'nin bize zaten ciddi miktarda borcu var..."
+  },
+  {
+    "id": "3811602436",
+    "key": "37df19ce-d4a2-4682-851b-c8a2c642e901",
+    "en": "Lucky for you, he's been good on his word so far. But you let him know he better pay up real soon.",
+    "tr": "Şansına, şimdiye kadar sözünde durdu. Ama söyle ona, yakında borcunu ödesin."
+  },
+  {
+    "id": "3811602437",
+    "key": "37df19ce-d4a2-4682-851b-c8a2c642e901/02c5e792-e205-43a8-9493-2f2d4684f245",
+    "en": "I also need some weed seeds",
+    "tr": "Bana biraz da ot tohumu lazım"
+  },
+  {
+    "id": "3811602438",
+    "key": "10c37732-8a74-45f4-a611-12242006ad19",
+    "en": "Feeling brave today, huh? Fine, but if we don't get paid, you'll be next in line...",
+    "tr": "Bugün cesaretini toplamışsın ha? Peki, ama paramızı alamazsak sıradaki sen olursun..."
+  },
+  {
+    "id": "3811602439",
+    "key": "10c37732-8a74-45f4-a611-12242006ad19/3224ab69-d4bd-42ec-9092-e4de2f419ab6",
+    "en": "Done",
+    "tr": "Tamam"
+  }
+]

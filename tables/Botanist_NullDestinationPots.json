@@ -1,0 +1,20 @@
+[
+  {
+    "id": "3878711296",
+    "key": "8eb43b72-dacd-4b27-90e6-c27ecefa25b8",
+    "en": "There are plants ready for harvest, but they're missing a destination. Each pot must have a selected destination so I know where to move the harvested product.",
+    "tr": "Hasada hazır bitkiler var ama hedefleri eksik. Hasat edilen ürünü nereye taşıyacağımı bilmem için her saksının seçili bir hedefi olmalı."
+  },
+  {
+    "id": "3899682816",
+    "key": "8eb43b72-dacd-4b27-90e6-c27ecefa25b8/540a7239-5940-449c-a17d-4f7a17c05f0c",
+    "en": "How do I specify the destination for each pot?",
+    "tr": "Her saksı için hedefi nasıl belirlerim?"
+  },
+  {
+    "id": "3899682817",
+    "key": "463eed03-6989-4322-ab00-e9b9a575b382",
+    "en": "You can use your management clipboard on each pot to assign its destination.",
+    "tr": "Hedefini atamak için her saksıda yönetim panonu kullanabilirsin."
+  }
+]

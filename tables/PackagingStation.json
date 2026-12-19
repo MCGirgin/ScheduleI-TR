@@ -1,0 +1,47 @@
+[
+  {
+    "id": "243499261952",
+    "key": "button_pack",
+    "en": "Pack",
+    "tr": "Paketle"
+  },
+  {
+    "id": "261098561536",
+    "key": "button_unpack",
+    "en": "Unpack",
+    "tr": "Paketten Çıkar"
+  },
+  {
+    "id": "3879960829952",
+    "key": "packaging_slot_label",
+    "en": "Packaging",
+    "tr": "Ambalaj"
+  },
+  {
+    "id": "7843628441602",
+    "key": "insert_product_and_packaging_into_slots",
+    "en": "Insert product + packaging into slots",
+    "tr": "Ürün + ambalajı yuvalara koy"
+  },
+  {
+    "id": "7843628441603",
+    "key": "this_packaging_type_requires_xproduct",
+    "en": "This packaging type requires {Quantity} product",
+    "tr": "Bu ambalaj türü {Quantity} ürün gerektirir",
+    "tags": [
+      "{Quantity}"
+    ]
+  },
+  {
+    "id": "7843628441605",
+    "key": "insert_packaged_product_into_output",
+    "en": "Insert packaged product into output slot",
+    "tr": "Paketlenmiş ürünü çıkış yuvasına koy"
+  },
+  {
+    "id": "7843628441606",
+    "key": "unpackaged_items_wont_fit",
+    "en": "Unpackaged items won't fit",
+    "tr": "Paketsiz eşyalar sığmaz"
+  }
+]

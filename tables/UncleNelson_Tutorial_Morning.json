@@ -1,0 +1,50 @@
+[
+  {
+    "id": "3861934080",
+    "key": "d199987e-4463-4515-a168-67d1e4815286",
+    "en": "If you're heading into town, would you mind doing something for me?",
+    "tr": "Kasabaya gidiyorsan benim için bir şey yapar mısın?"
+  },
+  {
+    "id": "3878711296",
+    "key": "d199987e-4463-4515-a168-67d1e4815286/1138c4ac-fb7a-4df1-b61f-5560be3ad074",
+    "en": "Yep",
+    "tr": "Evet"
+  },
+  {
+    "id": "3878711297",
+    "key": "a52cf0bd-1dae-47ce-acd0-61a8ff3e8aec",
+    "en": "Some fellas down at the motel have got a package for me. If you get the chance, could you grab it? They know who I am - no need to pay for anything.",
+    "tr": "Moteldeki bazı adamların bana bir paketi var. Şansın olursa alabilir misin? Beni tanırlar - bir şey ödemene gerek yok."
+  },
+  {
+    "id": "3878711298",
+    "key": "a52cf0bd-1dae-47ce-acd0-61a8ff3e8aec/62eb3390-20f5-4ef8-8f4d-b45d93fae528",
+    "en": "Yep",
+    "tr": "Evet"
+  },
+  {
+    "id": "3878711299",
+    "key": "5359c462-3ad0-404e-8e3d-4c8d482cc764",
+    "en": "Thanks, buddy. You can take my truck.",
+    "tr": "Sağ ol, dostum. Kamyonetimi alabilirsin."
+  },
+  {
+    "id": "3878711300",
+    "key": "5f6e35a9-27c8-45a9-9d63-660ded1af272",
+    "en": "Morning buddy, lovely day ain't it?",
+    "tr": "Günaydın dostum, güzel bir gün değil mi?"
+  },
+  {
+    "id": "3878711301",
+    "key": "dacaa0c4-48a7-468c-8d35-f98b6df68f7c",
+    "en": "And if you're lookin' to pick up any supplies for yourself, just throw 'em on my tab.",
+    "tr": "Kendine malzeme falan almak istersen, hesabıma yaz."
+  },
+  {
+    "id": "21336146604032",
+    "key": "5f6e35a9-27c8-45a9-9d63-660ded1af272/39253fa4-f23f-470e-8479-1a333e111287",
+    "en": "Sure is",
+    "tr": "Öyle valla"
+  }
+]

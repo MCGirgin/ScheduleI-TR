@@ -1,0 +1,554 @@
+[
+  {
+    "id": "3706744832",
+    "key": "alleyway_behind_top_tattoo.Name",
+    "en": "Alleyway behind Top Tattoo",
+    "tr": "Top Tattoo arkasındaki ara sokak"
+  },
+  {
+    "id": "3736104960",
+    "key": "alleyway_behind_top_tattoo.Description",
+    "en": "in the alleyway behind top tattoo",
+    "tr": "Top Tattoo arkasındaki ara sokakta"
+  },
+  {
+    "id": "3736104961",
+    "key": "alleyway_next_to_ham_legal_services.Name",
+    "en": "Alleyway next to HAM legal services",
+    "tr": "HAM Legal Services yanındaki ara sokak"
+  },
+  {
+    "id": "3736104962",
+    "key": "alleyway_next_to_ham_legal_services.Description",
+    "en": "in the alleyway next to HAM legal services",
+    "tr": "HAM Legal Services yanındaki ara sokakta"
+  },
+  {
+    "id": "3736104963",
+    "key": "basketball_court.Name",
+    "en": "Basketball court",
+    "tr": "Basketbol sahası"
+  },
+  {
+    "id": "3736104964",
+    "key": "basketball_court.Description",
+    "en": "at the basketball court",
+    "tr": "basketbol sahasında"
+  },
+  {
+    "id": "3736104965",
+    "key": "behind_bank.Name",
+    "en": "Behind Hyland Bank",
+    "tr": "Hyland Bank'ın arkası"
+  },
+  {
+    "id": "3736104966",
+    "key": "behind_bank.Description",
+    "en": "behind Hyland Bank",
+    "tr": "Hyland Bank'ın arkasında"
+  },
+  {
+    "id": "3736104967",
+    "key": "behind_diner.Name",
+    "en": "Behind Slop Shop",
+    "tr": "Slop Shop arkası"
+  },
+  {
+    "id": "3736104968",
+    "key": "behind_diner.Description",
+    "en": "behind Slop Shop",
+    "tr": "Slop Shop arkasında"
+  },
+  {
+    "id": "3736104969",
+    "key": "behind_green_house.Name",
+    "en": "Behind the green house in Suburbia",
+    "tr": "Suburbia'daki yeşil evin arkası"
+  },
+  {
+    "id": "3736104970",
+    "key": "behind_green_house.Description",
+    "en": "behind the green house in Suburbia",
+    "tr": "Suburbia'daki yeşil evin arkasında"
+  },
+  {
+    "id": "3736104971",
+    "key": "behind_handy_hank's.Name",
+    "en": "Behind Handy Hank's",
+    "tr": "Handy Hank's arkası"
+  },
+  {
+    "id": "3736104972",
+    "key": "behind_handy_hank's.Description",
+    "en": "behind Handy Hank's",
+    "tr": "Handy Hank's arkasında"
+  },
+  {
+    "id": "3736104973",
+    "key": "behind_hyland_range.Name",
+    "en": "Behind Hyland Range",
+    "tr": "Hyland Range arkası"
+  },
+  {
+    "id": "3736104974",
+    "key": "behind_hyland_range.Description",
+    "en": "behind Hyland Range",
+    "tr": "Hyland Range arkasında"
+  },
+  {
+    "id": "3736104975",
+    "key": "behind_pawn_shop.Name",
+    "en": "Behind pawn shop",
+    "tr": "Rehincinin arkası"
+  },
+  {
+    "id": "3736104976",
+    "key": "behind_pawn_shop.Description",
+    "en": "behind the pawn shop",
+    "tr": "rehincinin arkasında"
+  },
+  {
+    "id": "3736104977",
+    "key": "behind_randy's_bait_&_tackle.Name",
+    "en": "Behind Randy's Bait & Tackle",
+    "tr": "Randy's Bait & Tackle'ın arkası"
+  },
+  {
+    "id": "3736104978",
+    "key": "behind_randy's_bait_&_tackle.Description",
+    "en": "behind Randy's Bait & Tackle",
+    "tr": "Randy's Bait & Tackle'ın arkasında"
+  },
+  {
+    "id": "3736104979",
+    "key": "behind_ray's_realty.Name",
+    "en": "Behind Ray's Realty",
+    "tr": "Ray's Realty'nin arkası"
+  },
+  {
+    "id": "3736104980",
+    "key": "behind_ray's_realty.Description",
+    "en": "behind Ray's Realty",
+    "tr": "Ray's Realty'nin arkasında"
+  },
+  {
+    "id": "3736104981",
+    "key": "behind_sauerkraut_supreme_pizzeria.Name",
+    "en": "Behind Sauerkraut Supreme Pizzeria",
+    "tr": "Sauerkraut Supreme Pizzeria'nın arkası"
+  },
+  {
+    "id": "3736104982",
+    "key": "behind_sauerkraut_supreme_pizzeria.Description",
+    "en": "behind Sauerkraut Supreme pizzeria",
+    "tr": "Sauerkraut Supreme pizzacısının arkasında"
+  },
+  {
+    "id": "3736104983",
+    "key": "behind_taco_ticklers.Name",
+    "en": "Behind Taco Ticklers",
+    "tr": "Taco Ticklers'ın arkası"
+  },
+  {
+    "id": "3736104984",
+    "key": "behind_taco_ticklers.Description",
+    "en": "behind taco ticklers",
+    "tr": "Taco Ticklers'ın arkasında"
+  },
+  {
+    "id": "3736104985",
+    "key": "behind_the_auto_shop.Name",
+    "en": "Behind the auto shop",
+    "tr": "Oto tamircinin arkası"
+  },
+  {
+    "id": "3736104986",
+    "key": "behind_the_auto_shop.Description",
+    "en": "behind the auto shop",
+    "tr": "oto tamircinin arkasında"
+  },
+  {
+    "id": "3736104987",
+    "key": "behind_the_casino.Name",
+    "en": "Behind the casino",
+    "tr": "Kumarhanenin arkası"
+  },
+  {
+    "id": "3736104988",
+    "key": "behind_the_casino.Description",
+    "en": "behind the casino",
+    "tr": "kumarhanenin arkasında"
+  },
+  {
+    "id": "3736104989",
+    "key": "behind_the_construction_site.Name",
+    "en": "Behind the construction site",
+    "tr": "İnşaat alanının arkası"
+  },
+  {
+    "id": "3736104990",
+    "key": "behind_the_construction_site.Description",
+    "en": "behind the construction site",
+    "tr": "inşaat alanının arkasında"
+  },
+  {
+    "id": "3736104991",
+    "key": "behind_the_crimson_canary.Name",
+    "en": "Behind the Crimson Canary",
+    "tr": "Crimson Canary'nin arkası"
+  },
+  {
+    "id": "3736104992",
+    "key": "behind_the_crimson_canary.Description",
+    "en": "behind the Crimson Canary",
+    "tr": "Crimson Canary'nin arkasında"
+  },
+  {
+    "id": "3736104993",
+    "key": "behind_the_dealership.Name",
+    "en": "Behind the dealership",
+    "tr": "Galerinin arkası"
+  },
+  {
+    "id": "3736104994",
+    "key": "behind_the_dealership.Description",
+    "en": "behind the dealership",
+    "tr": "galerinin arkasında"
+  },
+  {
+    "id": "3736104995",
+    "key": "behind_the_post_office.Name",
+    "en": "Behind the Post Office",
+    "tr": "Postanenin arkası"
+  },
+  {
+    "id": "3736104996",
+    "key": "behind_the_post_office.Description",
+    "en": "behind the post office",
+    "tr": "postanenin arkasında"
+  },
+  {
+    "id": "3736104997",
+    "key": "behind_the_shipping_containers_at_the_docks.Name",
+    "en": "Behind the shipping containers at the docks",
+    "tr": "Limandaki konteynerlerin arkası"
+  },
+  {
+    "id": "3736104998",
+    "key": "behind_the_shipping_containers_at_the_docks.Description",
+    "en": "behind the shipping containers at the docks",
+    "tr": "limandaki konteynerlerin arkasında"
+  },
+  {
+    "id": "3736104999",
+    "key": "behind_the_suburbs_bus_stop.Name",
+    "en": "Behind the Suburbia bus stop",
+    "tr": "Suburbia otobüs durağının arkası"
+  },
+  {
+    "id": "3736105000",
+    "key": "behind_the_suburbs_bus_stop.Description",
+    "en": "behind the bus stop in Suburbia",
+    "tr": "Suburbia'daki otobüs durağının arkasında"
+  },
+  {
+    "id": "3736105001",
+    "key": "behind_the_western_gas_mart.Name",
+    "en": "Behind the western Gas-Mart",
+    "tr": "Batıdaki Gas-Mart'ın arkası"
+  },
+  {
+    "id": "3736105002",
+    "key": "behind_the_western_gas_mart.Description",
+    "en": "behind the western Gas-Mart",
+    "tr": "batıdaki Gas-Mart'ın arkasında"
+  },
+  {
+    "id": "3736105003",
+    "key": "behind_thompson_construction_and_demolition.Name",
+    "en": "Behind Thompson Construction",
+    "tr": "Thompson Construction arkası"
+  },
+  {
+    "id": "3736105004",
+    "key": "behind_thompson_construction_and_demolition.Description",
+    "en": "behind Thompson Construction",
+    "tr": "Thompson Construction arkasında"
+  },
+  {
+    "id": "3736105005",
+    "key": "behind_thrifty_threads.Name",
+    "en": "Behind Thrifty Threads",
+    "tr": "Thrifty Threads arkası"
+  },
+  {
+    "id": "3736105006",
+    "key": "behind_thrifty_threads.Description",
+    "en": "behind Thrifty Threads",
+    "tr": "Thrifty Threads arkasında"
+  },
+  {
+    "id": "3736105007",
+    "key": "brick_warehouse_at_the_docks.Name",
+    "en": "Brick warehouse at the docks",
+    "tr": "Limandaki tuğla depo"
+  },
+  {
+    "id": "3736105008",
+    "key": "brick_warehouse_at_the_docks.Description",
+    "en": "outside the brick warehouse at the docks",
+    "tr": "limandaki tuğla deponun dışında"
+  },
+  {
+    "id": "3736105009",
+    "key": "central_canal.Name",
+    "en": "Central canal",
+    "tr": "Merkez kanal"
+  },
+  {
+    "id": "3736105010",
+    "key": "central_canal.Description",
+    "en": "in the central canal near the car wash",
+    "tr": "oto yıkamanın yanındaki merkez kanalda"
+  },
+  {
+    "id": "3736105011",
+    "key": "construction_site.Name",
+    "en": "Construction site",
+    "tr": "İnşaat alanı"
+  },
+  {
+    "id": "3736105012",
+    "key": "construction_site.Description",
+    "en": "in the west construction site",
+    "tr": "batıdaki inşaat alanında"
+  },
+  {
+    "id": "3736105013",
+    "key": "destroyed_rv.Name",
+    "en": "Destroyed RV",
+    "tr": "Hurdaya dönmüş karavan"
+  },
+  {
+    "id": "3736105014",
+    "key": "destroyed_rv.Description",
+    "en": "next to the destroyed RV",
+    "tr": "hurdaya dönmüş karavanın yanında"
+  },
+  {
+    "id": "3736105015",
+    "key": "graveyard.Name",
+    "en": "Graveyard",
+    "tr": "Mezarlık"
+  },
+  {
+    "id": "3736105016",
+    "key": "graveyard.Description",
+    "en": "in the graveyard",
+    "tr": "mezarlıkta"
+  },
+  {
+    "id": "3736105017",
+    "key": "in_front_of_motel.Name",
+    "en": "In front of motel",
+    "tr": "Motelin önü"
+  },
+  {
+    "id": "3736105018",
+    "key": "in_front_of_motel.Description",
+    "en": "in front of the motel",
+    "tr": "motelin önünde"
+  },
+  {
+    "id": "3736105019",
+    "key": "next_to_barbershop.Name",
+    "en": "Next to barbershop",
+    "tr": "Berberin yanı"
+  },
+  {
+    "id": "3736105020",
+    "key": "next_to_barbershop.Description",
+    "en": "next to the barbershop",
+    "tr": "berberin yanında"
+  },
+  {
+    "id": "3736105021",
+    "key": "next_to_bud's_bar.Name",
+    "en": "Next to Bud's Bar",
+    "tr": "Bud's Bar'ın yanı"
+  },
+  {
+    "id": "3736105022",
+    "key": "next_to_bud's_bar.Description",
+    "en": "next to Bud's bar",
+    "tr": "Bud's Bar'ın yanında"
+  },
+  {
+    "id": "3736105023",
+    "key": "next_to_medical_center.Name",
+    "en": "Next to Medical Center",
+    "tr": "Tıp Merkezi'nin yanı"
+  },
+  {
+    "id": "3736105024",
+    "key": "next_to_medical_center.Description",
+    "en": "next to the medical center",
+    "tr": "tıp merkezinin yanında"
+  },
+  {
+    "id": "3736105025",
+    "key": "next_to_parking_garage.Name",
+    "en": "Next to parking garage",
+    "tr": "Otoparkın yanı"
+  },
+  {
+    "id": "3736105026",
+    "key": "next_to_parking_garage.Description",
+    "en": "in the parking garage next to the casino",
+    "tr": "kumarhanenin yanındaki otoparkta"
+  },
+  {
+    "id": "3736105027",
+    "key": "next_to_the_courthouse.Name",
+    "en": "Next to the courthouse",
+    "tr": "Adliyenin yanı"
+  },
+  {
+    "id": "3736105028",
+    "key": "next_to_the_courthouse.Description",
+    "en": "next to the courthouse",
+    "tr": "adliyenin yanında"
+  },
+  {
+    "id": "3736105029",
+    "key": "next_to_the_statue_in_the_west_park.Name",
+    "en": "Next to the statue in the west park",
+    "tr": "Batı parkındaki heykelin yanı"
+  },
+  {
+    "id": "3736105030",
+    "key": "next_to_the_statue_in_the_west_park.Description",
+    "en": "next to the statue in the west park",
+    "tr": "batı parkındaki heykelin yanında"
+  },
+  {
+    "id": "3736105031",
+    "key": "north_waterfront.Name",
+    "en": "North waterfront",
+    "tr": "Kuzey sahil şeridi"
+  },
+  {
+    "id": "3736105032",
+    "key": "north_waterfront.Description",
+    "en": "at the north waterfront",
+    "tr": "kuzey sahil şeridinde"
+  },
+  {
+    "id": "3736105033",
+    "key": "outside_brown_apartment_block_room_#2.Name",
+    "en": "Outside brown apartment block room #2",
+    "tr": "Kahverengi apartmanın 2 numaralı dairesinin dışı"
+  },
+  {
+    "id": "3736105034",
+    "key": "outside_brown_apartment_block_room_#2.Description",
+    "en": "outside room #2 of the brown apartment block",
+    "tr": "kahverengi apartmanın 2 numaralı dairesinin dışında"
+  },
+  {
+    "id": "3744493568",
+    "key": "residential_park.Name",
+    "en": "Residential park",
+    "tr": "Konut parkı"
+  },
+  {
+    "id": "3744493569",
+    "key": "residential_park.Description",
+    "en": "at the residential park",
+    "tr": "konut parkında"
+  },
+  {
+    "id": "3744493570",
+    "key": "shipping_containers_near_sauerkraut_supreme.Name",
+    "en": "Shipping containers near Sauerkraut Supreme",
+    "tr": "Sauerkraut Supreme yakınındaki konteynerler"
+  },
+  {
+    "id": "3744493571",
+    "key": "shipping_containers_near_sauerkraut_supreme.Description",
+    "en": "behind the shipping containers near Sauerkraut Supreme",
+    "tr": "Sauerkraut Supreme yakınındaki konteynerlerin arkasında"
+  },
+  {
+    "id": "3744493572",
+    "key": "skatepark.Name",
+    "en": "Skatepark",
+    "tr": "Kaykay parkı"
+  },
+  {
+    "id": "3744493573",
+    "key": "skatepark.Description",
+    "en": "at the skatepark",
+    "tr": "kaykay parkında"
+  },
+  {
+    "id": "3744493574",
+    "key": "south_overpass.Name",
+    "en": "South Overpass",
+    "tr": "Güney üst geçidi"
+  },
+  {
+    "id": "3744493575",
+    "key": "south_overpass.Description",
+    "en": "underneath the south end of the overpass",
+    "tr": "üst geçidin güney ucunun altında"
+  },
+  {
+    "id": "3744493576",
+    "key": "under_west_bridge.Name",
+    "en": "Under west bridge",
+    "tr": "Batı köprüsünün altı"
+  },
+  {
+    "id": "3744493577",
+    "key": "under_west_bridge.Description",
+    "en": "under the west bridge",
+    "tr": "batı köprüsünün altında"
+  },
+  {
+    "id": "3744493578",
+    "key": "west_warehouse_wharf.Name",
+    "en": "West Warehouse Wharf",
+    "tr": "Batı Depo Rıhtımı"
+  },
+  {
+    "id": "3744493579",
+    "key": "west_warehouse_wharf.Description",
+    "en": "on the wharf west of the warehouse",
+    "tr": "deponun batısındaki rıhtımda"
+  },
+  {
+    "id": "3744493580",
+    "key": "western_wharf.Name",
+    "en": "Western wharf",
+    "tr": "Batı rıhtımı"
+  },
+  {
+    "id": "3744493581",
+    "key": "western_wharf.Description",
+    "en": "on the west wharf",
+    "tr": "batı rıhtımında"
+  },
+  {
+    "id": "3744493582",
+    "key": "wharf_near_french_restaurant.Name",
+    "en": "Wharf near french restaurant",
+    "tr": "Fransız restoranı yakınındaki rıhtım"
+  },
+  {
+    "id": "3744493583",
+    "key": "wharf_near_french_restaurant.Description",
+    "en": "on the wharf near the french restaurant",
+    "tr": "Fransız restoranı yakınındaki rıhtımda"
+  }
+]

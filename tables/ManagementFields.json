@@ -1,0 +1,90 @@
+[
+  {
+    "id": "1869614145536",
+    "key": "employee_assigned_locker",
+    "en": "Locker",
+    "tr": "Dolap"
+  },
+  {
+    "id": "2002816851968",
+    "key": "employee_supplies_source",
+    "en": "Supplies",
+    "tr": "Malzemeler"
+  },
+  {
+    "id": "3512023900160",
+    "key": "employee_assigned_to",
+    "en": "Assigned",
+    "tr": "Atanmış"
+  },
+  {
+    "id": "3768287485952",
+    "key": "employee_assigned_to_with_count",
+    "en": "Assigned ({Count}/{Max})",
+    "tr": "Atanmış ({Count}/{Max})",
+    "tags": [
+      "{Count}",
+      "{Max}"
+    ]
+  },
+  {
+    "id": "3966074085376",
+    "key": "entity_destination",
+    "en": "Destination",
+    "tr": "Hedef"
+  },
+  {
+    "id": "4725251497984",
+    "key": "chemistry_station_recipe",
+    "en": "Recipe",
+    "tr": "Tarif"
+  },
+  {
+    "id": "5133256613888",
+    "key": "drying_rack_target_quality",
+    "en": "Target Quality",
+    "tr": "Hedef Kalite"
+  },
+  {
+    "id": "5769150849024",
+    "key": "item_count_threshold",
+    "en": "Threshold",
+    "tr": "Eşik"
+  },
+  {
+    "id": "6441460031488",
+    "key": "plant_additive_1",
+    "en": "Additive 1",
+    "tr": "Katkı 1"
+  },
+  {
+    "id": "6936555675648",
+    "key": "plant_additive_2",
+    "en": "Additive 2",
+    "tr": "Katkı 2"
+  },
+  {
+    "id": "6940741591040",
+    "key": "plant_additive_3",
+    "en": "Additive 3",
+    "tr": "Katkı 3"
+  },
+  {
+    "id": "7167636660224",
+    "key": "pot_seed",
+    "en": "Seed",
+    "tr": "Tohum"
+  },
+  {
+    "id": "22824910577664",
+    "key": "transit_route_list_title",
+    "en": "Routes",
+    "tr": "Rotalar"
+  },
+  {
+    "id": "23310837473280",
+    "key": "field_cannot_be_multi_edited",
+    "en": "Unavailable when editing multiple entities",
+    "tr": "Birden fazla varlık düzenlenirken kullanılamaz"
+  }
+]

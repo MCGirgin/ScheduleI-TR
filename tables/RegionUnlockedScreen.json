@@ -1,0 +1,11 @@
+[
+  {
+    "id": "50137653248",
+    "key": "new_potential_customers",
+    "en": "+ {Count} potential customers",
+    "tr": "+ {Count} potansiyel müşteri",
+    "tags": [
+      "{Count}"
+    ]
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "717313007616",
+    "key": "form_title",
+    "en": "Submit Feedback",
+    "tr": "Geri Bildirim Gönder"
+  },
+  {
+    "id": "749000974336",
+    "key": "feedback_report_summary",
+    "en": "Summary",
+    "tr": "Özet"
+  },
+  {
+    "id": "831796535296",
+    "key": "feedback_report_description",
+    "en": "Description",
+    "tr": "Açıklama"
+  },
+  {
+    "id": "920124383232",
+    "key": "feedback_report_type",
+    "en": "Report Type",
+    "tr": "Rapor Türü"
+  },
+  {
+    "id": "962973392896",
+    "key": "toggle_include_save_file",
+    "en": "Include Save File?",
+    "tr": "Kayıt Dosyası Eklensin mi?"
+  },
+  {
+    "id": "992702619648",
+    "key": "toggle_include_screenshot",
+    "en": "Include Screenshot?",
+    "tr": "Ekran Görüntüsü Eklensin mi?"
+  },
+  {
+    "id": "1041268465664",
+    "key": "system_info_warning",
+    "en": "Basic system information will be sent with your report.",
+    "tr": "Raporunla birlikte temel sistem bilgileri gönderilecek."
+  },
+  {
+    "id": "1550687657984",
+    "key": "submit_in_progress",
+    "en": "Submitting feedback...",
+    "tr": "Geri bildirim gönderiliyor..."
+  },
+  {
+    "id": "1578684637184",
+    "key": "outcome_submit_success",
+    "en": "Submitted",
+    "tr": "Gönderildi"
+  },
+  {
+    "id": "1644711370752",
+    "key": "thanks_for_feedback",
+    "en": "Thank you for your feedback!",
+    "tr": "Geri bildirimin için teşekkürler!"
+  },
+  {
+    "id": "1720829599744",
+    "key": "outcome_submit_failed",
+    "en": "Failed",
+    "tr": "Başarısız"
+  },
+  {
+    "id": "2795263483904",
+    "key": "report_type_bug",
+    "en": "Bug",
+    "tr": "Hata"
+  },
+  {
+    "id": "2845926481920",
+    "key": "report_type_feedback",
+    "en": "Feedback",
+    "tr": "Geri Bildirim"
+  },
+  {
+    "id": "2131799122632704",
+    "key": "authenticating",
+    "en": "Authenticating...",
+    "tr": "Kimlik doğrulanıyor..."
+  },
+  {
+    "id": "2131837311770624",
+    "key": "uploading_attachments...",
+    "en": "Uploading attachments...",
+    "tr": "Ekler yükleniyor..."
+  }
+]

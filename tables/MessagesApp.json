@@ -1,0 +1,83 @@
+[
+  {
+    "id": "12091121664",
+    "key": "app_name",
+    "en": "Messages",
+    "tr": "Mesajlar"
+  },
+  {
+    "id": "3581639127982080",
+    "key": "deal_window_selection_title",
+    "en": "Select Deal Time",
+    "tr": "Anlaşma Zamanını Seç"
+  },
+  {
+    "id": "3581692617940992",
+    "key": "deal_window_selection_description",
+    "en": "You can complete the deal at any time within the selected window",
+    "tr": "Anlaşmayı seçilen zaman aralığında istediğin zaman tamamlayabilirsin"
+  },
+  {
+    "id": "3581953147133952",
+    "key": "current_time_of_day",
+    "en": "Current Time",
+    "tr": "Şu Anki Saat"
+  },
+  {
+    "id": "3582251647361024",
+    "key": "request_dead_drop",
+    "en": "Request dead drop",
+    "tr": "Gizli nokta iste"
+  },
+  {
+    "id": "3582511228641280",
+    "key": "order_total_price",
+    "en": "Order Total",
+    "tr": "Sipariş Toplamı"
+  },
+  {
+    "id": "3582553670803456",
+    "key": "order_limit_price",
+    "en": "Order Limit ",
+    "tr": "Sipariş Limiti "
+  },
+  {
+    "id": "3582836438196224",
+    "key": "counter_offer_title",
+    "en": "Counter-offer",
+    "tr": "Karşı Teklif"
+  },
+  {
+    "id": "3582885847097344",
+    "key": "customer_receives",
+    "en": "Customer Receives",
+    "tr": "Müşterinin Aldığı"
+  },
+  {
+    "id": "3582901970001920",
+    "key": "you_receive",
+    "en": "You Receive",
+    "tr": "Senin Aldığın"
+  },
+  {
+    "id": "3597307160289280",
+    "key": "send_message",
+    "en": "Send Message",
+    "tr": "Mesaj Gönder"
+  },
+  {
+    "id": "3605371603116032",
+    "key": "item_unlocks_at_rank",
+    "en": "Unlocks at {Rank}",
+    "tr": "{Rank} rütbesinde açılır",
+    "tags": [
+      "{Rank}"
+    ]
+  },
+  {
+    "id": "3963808476291072",
+    "key": "unknown_contact",
+    "en": "Unknown",
+    "tr": "Bilinmeyen"
+  }
+]

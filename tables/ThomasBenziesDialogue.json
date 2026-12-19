@@ -1,0 +1,48 @@
+[
+  {
+    "id": "74674331648",
+    "key": "thomas_intro",
+    "en": "I have a business proposition I would like to discuss with you. Meet me in the parking lot next to Taco Ticklers.",
+    "tr": "Seninle görüşmek istediğim bir iş teklifim var. Benimle Taco Ticklers'ın yanındaki otoparkta buluş."
+  },
+  {
+    "id": "179515154432",
+    "key": "thomas_meeting_reminder",
+    "en": "This is not a meeting you want to miss. You've got 24 hours to get here.",
+    "tr": "Bu kaçırmak istemeyeceğin bir buluşma. Buraya gelmek için 24 saatin var."
+  },
+  {
+    "id": "317629390848",
+    "key": "thomas_meeting_expired",
+    "en": "Very well, have it your way. This town belongs to the Benzies, and you're no longer welcome. ",
+    "tr": "Peki, sen bilirsin. Bu kasaba Benzies'in ve artık burada istenmiyorsun. "
+  },
+  {
+    "id": "406884179968",
+    "key": "thomas_acknowledge_cancel_agreement",
+    "en": "If you're not working with us, then you're against us. You're going to regret coming to this town.",
+    "tr": "Bizimle çalışmıyorsan bize karşısın. Bu kasabaya geldiğine pişman olacaksın."
+  },
+  {
+    "id": "469379309568",
+    "key": "cartel_deal_request",
+    "en": "We need {Product}, you've got {DayCount} days to get it to us. Drop it off at Hyland Manor.",
+    "tr": "Bize {Product} lazım, bize ulaştırmak için {DayCount} günün var. Hyland Manor'a bırak.",
+    "tags": [
+      "{Product}",
+      "{DayCount}"
+    ]
+  },
+  {
+    "id": "940538060800",
+    "key": "cartel_deal_overdue",
+    "en": "You're late. Our deadlines are not suggestions - we're halving your payment. You've got another 24 hours to deliver.",
+    "tr": "Geç kaldın. Teslim tarihlerimiz öneri değil - ödemeni yarıya indiriyoruz. Teslim için 24 saatin daha var."
+  },
+  {
+    "id": "1242028826624",
+    "key": "cartel_deal_expired",
+    "en": "If you're not working with us, then you're against us. You're going to regret coming to this town.",
+    "tr": "Bizimle çalışmıyorsan bize karşısın. Bu kasabaya geldiğine pişman olacaksın."
+  }
+]

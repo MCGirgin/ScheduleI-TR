@@ -1,0 +1,26 @@
+[
+  {
+    "id": "27110924288",
+    "key": "SpecialCustomer/deal_completed/0",
+    "en": "Legendary!",
+    "tr": "Efsane!"
+  },
+  {
+    "id": "47302303744",
+    "key": "SpecialCustomer/deal_completed/1",
+    "en": "Thanks dude!",
+    "tr": "Sağ ol abi!"
+  },
+  {
+    "id": "77379195101184",
+    "key": "SpecialCustomer/deal_completed/2",
+    "en": "Woohoo!",
+    "tr": "Vuhuu!"
+  },
+  {
+    "id": "77387969585152",
+    "key": "SpecialCustomer/deal_completed/3",
+    "en": "The party lives on!",
+    "tr": "Parti devam ediyor!"
+  }
+]

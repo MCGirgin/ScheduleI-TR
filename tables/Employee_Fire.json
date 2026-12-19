@@ -1,0 +1,20 @@
+[
+  {
+    "id": "3799019520",
+    "key": "b0254fd6-9578-451f-8980-23907cfb25f7",
+    "en": "I'll finish my current task and leave after that. Are you sure you want me to stop working for you?",
+    "tr": "Mevcut görevimi bitirip sonra ayrılırım. Benim için çalışmayı bırakmamı istediğinden emin misin?"
+  },
+  {
+    "id": "3819991040",
+    "key": "b0254fd6-9578-451f-8980-23907cfb25f7/852c9bdd-dff7-4f08-bf99-0fec355b6888",
+    "en": "Yes",
+    "tr": "Evet"
+  },
+  {
+    "id": "3819991041",
+    "key": "b0254fd6-9578-451f-8980-23907cfb25f7/94bfa9fa-3bea-4aaf-ab3d-f440358b7c02",
+    "en": "Actually, nevermind",
+    "tr": "Aslında, boş ver"
+  }
+]

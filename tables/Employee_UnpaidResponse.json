@@ -1,0 +1,26 @@
+[
+  {
+    "id": "3840962560",
+    "key": "fa111592-72aa-460e-b42d-c40801e9926a",
+    "en": "Sorry boss, I haven't been paid to work today.",
+    "tr": "Kusura bakma patron, bugün çalıştığım için ödeme almadım."
+  },
+  {
+    "id": "3861934080",
+    "key": "fa111592-72aa-460e-b42d-c40801e9926a/d2101505-34c5-4f18-9aa0-5d86bcac2d5b",
+    "en": "Ok",
+    "tr": "Tamam"
+  },
+  {
+    "id": "3861934081",
+    "key": "fa111592-72aa-460e-b42d-c40801e9926a/e9f34470-3484-4e5c-accb-33719ae74528",
+    "en": "How do I pay you?",
+    "tr": "Sana nasıl ödeme yaparım?"
+  },
+  {
+    "id": "3861934082",
+    "key": "962c0749-7042-4b4c-83df-7eedb37ea43d",
+    "en": "You can place cash in my locker.",
+    "tr": "Dolabıma nakit koyabilirsin."
+  }
+]

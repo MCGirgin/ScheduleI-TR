@@ -1,0 +1,75 @@
+[
+  {
+    "id": "166420574208",
+    "key": "card_color_red",
+    "en": "Red",
+    "tr": "Kırmızı"
+  },
+  {
+    "id": "179766849536",
+    "key": "card_color_black",
+    "en": "Black",
+    "tr": "Siyah"
+  },
+  {
+    "id": "460885880832",
+    "key": "suit_clubs",
+    "en": "Clubs",
+    "tr": "Sinek"
+  },
+  {
+    "id": "441541750784",
+    "key": "suit_hearts",
+    "en": "Hearts",
+    "tr": "Kupa"
+  },
+  {
+    "id": "476639686656",
+    "key": "suit_spades",
+    "en": "Spades",
+    "tr": "Maça"
+  },
+  {
+    "id": "491302973440",
+    "key": "suit_diamonds",
+    "en": "Diamonds",
+    "tr": "Karo"
+  },
+  {
+    "id": "528313511936",
+    "key": "win",
+    "en": "Win!",
+    "tr": "Kazandın!"
+  },
+  {
+    "id": "638128779264",
+    "key": "player_count",
+    "en": "Players ({Current}/{Max})",
+    "tr": "Oyuncular ({Current}/{Max})",
+    "tags": [
+      "{Current}",
+      "{Max}"
+    ]
+  },
+  {
+    "id": "802688102400",
+    "key": "select_bet",
+    "en": "Select amount to bet",
+    "tr": "Bahis tutarını seç"
+  },
+  {
+    "id": "5980199874560",
+    "key": "waiting_for_others",
+    "en": "Waiting for other players...",
+    "tr": "Diğer oyuncular bekleniyor..."
+  },
+  {
+    "id": "14864977260544",
+    "key": "waiting_for_player",
+    "en": "Waiting for {Player}...",
+    "tr": "{Player} bekleniyor...",
+    "tags": [
+      "{Player}"
+    ]
+  }
+]

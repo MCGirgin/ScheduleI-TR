@@ -1,0 +1,206 @@
+[
+  {
+    "id": "2138762633216",
+    "key": "8161c709-716e-4883-9cda-5910c9179545",
+    "en": "Arcade",
+    "tr": "Atari Salonu"
+  },
+  {
+    "id": "3070049116160",
+    "key": "0a986eb8-563f-41f3-98ec-52c5d159ebde",
+    "en": "Hyland Bank",
+    "tr": "Hyland Bank"
+  },
+  {
+    "id": "3853452828672",
+    "key": "17145d20-e0e3-44c3-a7ec-91b470ff4bc2",
+    "en": "Bleuball's Boutique",
+    "tr": "Bleuball's Boutique"
+  },
+  {
+    "id": "3945291309056",
+    "key": "7c21112d-35b0-4471-afc6-4ac91d9692f9",
+    "en": "The Butter Box",
+    "tr": "The Butter Box"
+  },
+  {
+    "id": "4838187327488",
+    "key": "be18f7ff-0e5d-4700-bb43-c3c144ffd034",
+    "en": "Church",
+    "tr": "Kilise"
+  },
+  {
+    "id": "5161178095616",
+    "key": "a7ae4a61-8119-42d2-b5c9-fba698cdc17c",
+    "en": "Koyama Chemical Company",
+    "tr": "Koyama Chemical Company"
+  },
+  {
+    "id": "5227313881088",
+    "key": "700463f3-db7a-4cc6-8d00-df0de3d6a149",
+    "en": "Chinese Restaurant",
+    "tr": "Çin Restoranı"
+  },
+  {
+    "id": "5294141726720",
+    "key": "b6d948df-e126-4ff8-adad-d57421d32e71",
+    "en": "Community Center",
+    "tr": "Toplum Merkezi"
+  },
+  {
+    "id": "5977498705920",
+    "key": "50b3687f-fa68-43fa-95a4-47ca33500c38",
+    "en": "Thompson Construction & Demo",
+    "tr": "Thompson Construction & Demo"
+  },
+  {
+    "id": "6164820516864",
+    "key": "6a5c2a97-6b22-4b88-96c6-0d5e2a73dd25",
+    "en": "Courthouse",
+    "tr": "Adliye"
+  },
+  {
+    "id": "6272106618880",
+    "key": "020cd932-9b0c-49f8-83ba-ab5c34e0555a",
+    "en": "The Crimson Canary",
+    "tr": "The Crimson Canary"
+  },
+  {
+    "id": "6378767769600",
+    "key": "071d04d8-567d-4c39-a846-7b95d44b9018",
+    "en": "Slop Shop",
+    "tr": "Slop Shop"
+  },
+  {
+    "id": "6558992818176",
+    "key": "11d0b066-bcb3-4a42-9c99-45ec92065cdb",
+    "en": "Fire Station",
+    "tr": "İtfaiye"
+  },
+  {
+    "id": "6635580809216",
+    "key": "dd043490-9879-463f-87d6-64f3b2c7b6ab",
+    "en": "Randy's Bait & Tackle",
+    "tr": "Randy's Bait & Tackle"
+  },
+  {
+    "id": "6713016049664",
+    "key": "b32b82bc-e2e2-45cf-8a58-cb5bdf446d2f",
+    "en": "Supermarket",
+    "tr": "Süpermarket"
+  },
+  {
+    "id": "6813742260224",
+    "key": "531823d2-9e49-44e1-b658-9b976a62bb6a",
+    "en": "HAM Legal Services",
+    "tr": "HAM Legal Services"
+  },
+  {
+    "id": "6877789282304",
+    "key": "ce74b74f-3b89-466a-ba33-02dfa189bda1",
+    "en": "The Piss Hut",
+    "tr": "The Piss Hut"
+  },
+  {
+    "id": "6979924779008",
+    "key": "35a37217-9b83-4faf-afa8-1f5a1b83823b",
+    "en": "Bud's Bar",
+    "tr": "Bud's Bar"
+  },
+  {
+    "id": "7650531074048",
+    "key": "motel",
+    "en": "Motel",
+    "tr": "Motel"
+  },
+  {
+    "id": "7823801966592",
+    "key": "ef2935db-ff30-48ed-b897-1eab18bb54f3",
+    "en": "Pawn Shop",
+    "tr": "Rehinci"
+  },
+  {
+    "id": "8123854086144",
+    "key": "7c21112d-35b0-4471-afc6-4ac91d9692f3",
+    "en": "Pillville",
+    "tr": "Pillville"
+  },
+  {
+    "id": "8237276454912",
+    "key": "dc4eb82b-3b72-46d7-900f-b24635ababe4",
+    "en": "Sauerkraut Supreme",
+    "tr": "Sauerkraut Supreme"
+  },
+  {
+    "id": "8366767202304",
+    "key": "15c1485f-bc2e-4461-aeaf-bb0e638c6730",
+    "en": "Police Station",
+    "tr": "Polis Karakolu"
+  },
+  {
+    "id": "8484576813056",
+    "key": "9930ed32-d796-4efd-8d5c-ffbcd407c64d",
+    "en": "Les Ordures Puantes",
+    "tr": "Les Ordures Puantes"
+  },
+  {
+    "id": "10333325352960",
+    "key": "481de0d2-0ebd-48a3-924d-a5adacad0ac6",
+    "en": "Shooting Range",
+    "tr": "Atış Poligonu"
+  },
+  {
+    "id": "10415886032896",
+    "key": "gasmart",
+    "en": "Gas-Mart",
+    "tr": "Gas-Mart"
+  },
+  {
+    "id": "10558379122688",
+    "key": "c747a750-98cb-47fc-9c40-cf5912acc390",
+    "en": "Town Hall",
+    "tr": "Belediye Binası"
+  },
+  {
+    "id": "39127050346496",
+    "key": "basketball_court",
+    "en": "Basketball Court",
+    "tr": "Basketbol Sahası"
+  },
+  {
+    "id": "39379031547904",
+    "key": "warehouse",
+    "en": "Warehouse",
+    "tr": "Depo"
+  },
+  {
+    "id": "39548301074432",
+    "key": "hyland_auto",
+    "en": "Hyland Auto",
+    "tr": "Hyland Auto"
+  },
+  {
+    "id": "39675103272960",
+    "key": "casino",
+    "en": "Casino",
+    "tr": "Kumarhane"
+  },
+  {
+    "id": "40577897848832",
+    "key": "hardware_store",
+    "en": "Hardware Store",
+    "tr": "Hırdavatçı"
+  },
+  {
+    "id": "40817065451520",
+    "key": "skatepark",
+    "en": "Skatepark",
+    "tr": "Kaykay Parkı"
+  },
+  {
+    "id": "41664327442432",
+    "key": "construction_site",
+    "en": "Construction Site",
+    "tr": "İnşaat Alanı"
+  }
+]

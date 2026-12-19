@@ -1,0 +1,274 @@
+[
+  {
+    "id": "25173155840",
+    "key": "apply_shroom_spawn.break_chunks",
+    "en": "Break the shroom spawn into small chunks",
+    "tr": "Mantar miselyumunu küçük parçalara ayır"
+  },
+  {
+    "id": "2912934682624",
+    "key": "apply_shroom_spawn.mix_into_soil",
+    "en": "Mix the chunks into the soil ({Count}/{Total})",
+    "tr": "Parçaları toprağa karıştır ({Count}/{Total})",
+    "tags": [
+      "{Count}",
+      "{Total}"
+    ]
+  },
+  {
+    "id": "5970263531520",
+    "key": "use_cauldron.combine_ingredients",
+    "en": "Combine the ingredients in the cauldron",
+    "tr": "Malzemeleri kazanda birleştir"
+  },
+  {
+    "id": "6034692235264",
+    "key": "use_cauldron.start_cauldron",
+    "en": "Turn on the cauldron",
+    "tr": "Kazanı aç"
+  },
+  {
+    "id": "8843621818368",
+    "key": "harvest_mushroom_bed.harvest",
+    "en": "Harvest the mushrooms ({Count}/{Total})",
+    "tr": "Mantarları hasat et ({Count}/{Total})",
+    "tags": [
+      "{Count}",
+      "{Total}"
+    ]
+  },
+  {
+    "id": "10097697742848",
+    "key": "inocculate_grain_bag.remove_cap",
+    "en": "Remove the cap from the syringe",
+    "tr": "Şırınganın kapağını çıkar"
+  },
+  {
+    "id": "10198050660352",
+    "key": "inocculate_grain_bag.insert_syringe",
+    "en": "Insert the syringe into the grain bag",
+    "tr": "Şırıngayı tahıl poşetine batır"
+  },
+  {
+    "id": "10595486130176",
+    "key": "inocculate_grain_bag.push_plunger",
+    "en": "Push the plunger ({Progress})",
+    "tr": "Pistonu it ({Progress})",
+    "tags": [
+      "{Progress}"
+    ]
+  },
+  {
+    "id": "43816269635584",
+    "key": "use_lab_oven.start_oven",
+    "en": "Turn on the lab oven",
+    "tr": "Laboratuvar fırınını aç"
+  },
+  {
+    "id": "12262084435968",
+    "key": "lab_oven_solid.place_items",
+    "en": "Place the items onto the tray",
+    "tr": "Eşyaları tepsiye yerleştir"
+  },
+  {
+    "id": "43754437206016",
+    "key": "use_lab_oven.pour_liquid",
+    "en": "Pouring liquid...",
+    "tr": "Sıvı dökülüyor..."
+  },
+  {
+    "id": "16140255354880",
+    "key": "mist_mushroom_bed.mist",
+    "en": "Mist the target area",
+    "tr": "Hedef alanı spreyle"
+  },
+  {
+    "id": "17438858010624",
+    "key": "package_product.place_into_packaging",
+    "en": "Insert the product into the packaging",
+    "tr": "Ürünü ambalajın içine koy"
+  },
+  {
+    "id": "17661252591616",
+    "key": "package_product.seal_jar",
+    "en": "Attach the jar lid",
+    "tr": "Kavanoz kapağını tak"
+  },
+  {
+    "id": "17951863332864",
+    "key": "package_product.seal_baggie",
+    "en": "Seal the baggie",
+    "tr": "Poşeti kapat"
+  },
+  {
+    "id": "18005122605056",
+    "key": "package_product.place_into_hopper",
+    "en": "Move the product to the hopper",
+    "tr": "Ürünü hazneye taşı"
+  },
+  {
+    "id": "20150232276992",
+    "key": "pour_soil.open_bag",
+    "en": "Cut open the bag",
+    "tr": "Poşeti keserek aç"
+  },
+  {
+    "id": "20382097596416",
+    "key": "pour_soil.pour",
+    "en": "Fill the pot ({Progress})",
+    "tr": "Saksıyı doldur ({Progress})",
+    "tags": [
+      "{Progress}"
+    ]
+  },
+  {
+    "id": "21091513786368",
+    "key": "pour_water.pour",
+    "en": "Pour water over the target",
+    "tr": "Hedefin üzerine su dök"
+  },
+  {
+    "id": "22456285782016",
+    "key": "sow_seed.remove_cap",
+    "en": "Remove the cap from the vial",
+    "tr": "Şişenin kapağını çıkar"
+  },
+  {
+    "id": "23270630875136",
+    "key": "sow_seed.drop_seed",
+    "en": "Drop the seed into the hole",
+    "tr": "Tohumu deliğe bırak"
+  },
+  {
+    "id": "23471730974720",
+    "key": "sow_seed.bury_seed",
+    "en": "Bury the seed ({Count}/{Total})",
+    "tr": "Tohumu göm ({Count}/{Total})",
+    "tags": [
+      "{Count}",
+      "{Total}"
+    ]
+  },
+  {
+    "id": "27337205735424",
+    "key": "use_chemistry_station.combine_ingredients",
+    "en": "Combine the ingredients in the beaker",
+    "tr": "Malzemeleri beherde birleştir"
+  },
+  {
+    "id": "27411411361792",
+    "key": "use_chemistry_station.stir_mixture",
+    "en": "Stir the mixture",
+    "tr": "Karışımı karıştır"
+  },
+  {
+    "id": "27474569191424",
+    "key": "use_chemistry_station.lower_flask",
+    "en": "Lower the boiling flask",
+    "tr": "Kaynatma balonunu indir"
+  },
+  {
+    "id": "27686037610496",
+    "key": "use_chemistry_station.pour_into_flask",
+    "en": "Pour mixture into the boiling flask",
+    "tr": "Karışımı kaynatma balonuna dök"
+  },
+  {
+    "id": "27752144035840",
+    "key": "use_chemistry_station.raise_flask",
+    "en": "Raise the boiling flask above the burner",
+    "tr": "Kaynatma balonunu brülörün üstüne kaldır"
+  },
+  {
+    "id": "27850127171584",
+    "key": "use_chemistry_station.start_heat",
+    "en": "Start the burner",
+    "tr": "Brülörü yak"
+  },
+  {
+    "id": "29368603631616",
+    "key": "use_mixing_station.start_machine",
+    "en": "Start the mixer",
+    "tr": "Mikseri çalıştır"
+  },
+  {
+    "id": "29325452632064",
+    "key": "use_mixing_station.combine_ingredients",
+    "en": "Combine the ingredients in the bowl",
+    "tr": "Malzemeleri kasede birleştir"
+  },
+  {
+    "id": "30024047517696",
+    "key": "apply_additive.cover_surface",
+    "en": "Cover the surface with {AdditiveName} ({Progress})",
+    "tr": "Yüzeyi {AdditiveName} ile kapla ({Progress})",
+    "tags": [
+      "{AdditiveName}",
+      "{Progress}"
+    ]
+  },
+  {
+    "id": "30751578906624",
+    "key": "fill_water_container.fill",
+    "en": "Fill the {Name} ({Progress})",
+    "tr": "{Name} kabını doldur ({Progress})",
+    "tags": [
+      "{Name}",
+      "{Progress}"
+    ]
+  },
+  {
+    "id": "31380254744576",
+    "key": "finalize_lab_oven.use_hammer",
+    "en": "Break up the product with the hammer",
+    "tr": "Ürünü çekiçle kır"
+  },
+  {
+    "id": "32256784588800",
+    "key": "harvest_plant.harvest_buds",
+    "en": "Harvest the buds ({Count}/{Total})",
+    "tr": "Tomurcukları hasat et ({Count}/{Total})",
+    "tags": [
+      "{Count}",
+      "{Total}"
+    ]
+  },
+  {
+    "id": "32386950619136",
+    "key": "harvest_plant.harvest_leaves",
+    "en": "Harvest the leaves ({Count}/{Total})",
+    "tr": "Yaprakları hasat et ({Count}/{Total})",
+    "tags": [
+      "{Count}",
+      "{Total}"
+    ]
+  },
+  {
+    "id": "34407984390144",
+    "key": "use_brick_press.pour_into_mould",
+    "en": "Pour the product into the mould ({Count}/{Total})",
+    "tr": "Ürünü kalıba dök ({Count}/{Total})",
+    "tags": [
+      "{Count}",
+      "{Total}"
+    ]
+  },
+  {
+    "id": "34578973581312",
+    "key": "use_brick_press.compress",
+    "en": "Use the handle to compress the product",
+    "tr": "Ürünü sıkıştırmak için kolu kullan"
+  },
+  {
+    "id": "43731901210624",
+    "key": "use_lab_oven.open_door",
+    "en": "Open the door",
+    "tr": "Kapağı aç"
+  },
+  {
+    "id": "43789329620992",
+    "key": "use_lab_oven.close_door",
+    "en": "Close the door",
+    "tr": "Kapağı kapat"
+  }
+]

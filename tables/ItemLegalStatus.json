@@ -1,0 +1,32 @@
+[
+  {
+    "id": "7351558144",
+    "key": "legal",
+    "en": "Legal",
+    "tr": "Yasal"
+  },
+  {
+    "id": "50716467200",
+    "key": "controlledsubstance",
+    "en": "Controlled Substance",
+    "tr": "Kontrollü Madde"
+  },
+  {
+    "id": "81414578176",
+    "key": "lowseveritydrug",
+    "en": "Low Severity Drug",
+    "tr": "Düşük Seviyeli Uyuşturucu"
+  },
+  {
+    "id": "140835282944",
+    "key": "moderateseveritydrug",
+    "en": "Moderate Severity Drug",
+    "tr": "Orta Seviyeli Uyuşturucu"
+  },
+  {
+    "id": "154949115904",
+    "key": "highseveritydrug",
+    "en": "High Severity Drug",
+    "tr": "Yüksek Seviyeli Uyuşturucu"
+  }
+]

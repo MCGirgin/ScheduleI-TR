@@ -1,0 +1,44 @@
+[
+  {
+    "id": "156870107136",
+    "key": "title",
+    "en": "Community Vote",
+    "tr": "Topluluk Oylaması"
+  },
+  {
+    "id": "1683756146688",
+    "key": "status_active",
+    "en": "ACTIVE",
+    "tr": "AKTİF"
+  },
+  {
+    "id": "1692467716096",
+    "key": "status_closed",
+    "en": "CLOSED",
+    "tr": "KAPALI"
+  },
+  {
+    "id": "1720024293376",
+    "key": "default_question",
+    "en": "What do you want to see in the next major Schedule I update?",
+    "tr": "Bir sonraki büyük Schedule I güncellemesinde ne görmek istersin?"
+  },
+  {
+    "id": "1739649441792",
+    "key": "vote_hint",
+    "en": "Click and hold an option to cast your vote",
+    "tr": "Oy vermek için bir seçeneğe tıkla ve basılı tut"
+  },
+  {
+    "id": "2010219798528",
+    "key": "submit_pending",
+    "en": "Submitting...",
+    "tr": "Gönderiliyor..."
+  },
+  {
+    "id": "2202641883136",
+    "key": "submit_success",
+    "en": "Your vote has been recorded. Thank you!",
+    "tr": "Oyunuz kaydedildi. Teşekkürler!"
+  }
+]

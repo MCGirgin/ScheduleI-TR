@@ -1,0 +1,80 @@
+[
+  {
+    "id": "4197478400",
+    "key": "nothing_to_do",
+    "en": "There's nothing for me to do right now.",
+    "tr": "Şu an benim yapacağım bir şey yok."
+  },
+  {
+    "id": "4226838528",
+    "key": "nothing_assigned",
+    "en": "I haven't been assigned anything",
+    "tr": "Bana hiçbir şey atanmadı"
+  },
+  {
+    "id": "4256198656",
+    "key": "no_stations_assigned",
+    "en": "I haven't been assigned any stations",
+    "tr": "Bana hiçbir istasyon atanmadı"
+  },
+  {
+    "id": "4285558784",
+    "key": "no_stations_or_routes_assigned",
+    "en": "I haven't been assigned to any stations or routes.",
+    "tr": "Hiçbir istasyona veya rotaya atanmadım."
+  },
+  {
+    "id": "4314918912",
+    "key": "no_trash_cans_assigned",
+    "en": "I haven't been assigned any trash cans",
+    "tr": "Bana hiçbir çöp kutusu atanmadı"
+  },
+  {
+    "id": "4344279040",
+    "key": "no_locker_assigned",
+    "en": "I haven't been assigned a locker",
+    "tr": "Bana hiçbir dolap atanmadı"
+  },
+  {
+    "id": "4373639168",
+    "key": "not_paid",
+    "en": "I haven't been paid yet",
+    "tr": "Henüz ödeme almadım"
+  },
+  {
+    "id": "4402999296",
+    "key": "shift_ended",
+    "en": "Sorry boss, my shift ends at 4AM.",
+    "tr": "Kusura bakma patron, vardiyam sabah 04.00'te bitiyor."
+  },
+  {
+    "id": "4432359424",
+    "key": "no_soil_for_empty_pots",
+    "en": "There are empty pots, but I don't have any soil to pour.",
+    "tr": "Boş saksılar var ama dökecek hiç toprağım yok."
+  },
+  {
+    "id": "4461719552",
+    "key": "no_seeds_for_sowing",
+    "en": "There is a pot ready for sowing, but I don't have any seeds for it.",
+    "tr": "Ekime hazır bir saksı var ama onun için hiç tohumum yok."
+  },
+  {
+    "id": "4491079680",
+    "key": "no_shroom_spawn_for_beds",
+    "en": "I don't have any shroom spawn to mix into my assigned mushroom beds.",
+    "tr": "Atanmış mantar yataklarıma karıştıracak hiç miselyumum yok."
+  },
+  {
+    "id": "4520439808",
+    "key": "no_destination_for_harvested_plant",
+    "en": "There is a plant ready for harvest, but it has no destination or its destination is full.",
+    "tr": "Hasada hazır bir bitki var ama hedefi yok ya da hedefi dolu."
+  },
+  {
+    "id": "4549799936",
+    "key": "no_destination_for_harvested_mushrooms",
+    "en": "There is a mushroom colony ready for harvest, but it has no destination or its destination is full.",
+    "tr": "Hasada hazır bir mantar kolonisi var ama hedefi yok ya da hedefi dolu."
+  }
+]

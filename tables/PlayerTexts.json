@@ -1,0 +1,123 @@
+[
+  {
+    "id": "4197478400",
+    "key": "accept_offer/0",
+    "en": "Yes",
+    "tr": "Evet"
+  },
+  {
+    "id": "4226838528",
+    "key": "accept_offer/1",
+    "en": "Sure thing",
+    "tr": "Tabii ki"
+  },
+  {
+    "id": "4256198656",
+    "key": "accept_offer/2",
+    "en": "Yep",
+    "tr": "Evet"
+  },
+  {
+    "id": "4285558784",
+    "key": "accept_offer/3",
+    "en": "Deal",
+    "tr": "Anlaştık"
+  },
+  {
+    "id": "4314918912",
+    "key": "accept_offer/4",
+    "en": "Alright",
+    "tr": "Tamam"
+  },
+  {
+    "id": "4344279040",
+    "key": "reject_offer/0",
+    "en": "No",
+    "tr": "Hayır"
+  },
+  {
+    "id": "4373639168",
+    "key": "reject_offer/1",
+    "en": "Not right now",
+    "tr": "Şu an değil"
+  },
+  {
+    "id": "4402999296",
+    "key": "reject_offer/2",
+    "en": "No, sorry",
+    "tr": "Hayır, kusura bakma"
+  },
+  {
+    "id": "4432359424",
+    "key": "counter_offer_option",
+    "en": "[Counter-offer]",
+    "tr": "[Karşı teklif]"
+  },
+  {
+    "id": "4461719552",
+    "key": "counter_offer_message",
+    "en": "How about {Product} for {Price}?",
+    "tr": "{Product} için {Price} nasıl?",
+    "tags": [
+      "{Product}",
+      "{Price}"
+    ]
+  },
+  {
+    "id": "4491079680",
+    "key": "schedule_deal_option",
+    "en": "[Schedule Deal]",
+    "tr": "[Anlaşma Planla]"
+  },
+  {
+    "id": "4520439808",
+    "key": "cancel_counter_offer",
+    "en": "Never mind",
+    "tr": "Boş ver"
+  },
+  {
+    "id": "4549799936",
+    "key": "request_dead_drop",
+    "en": "I need to order a dead drop",
+    "tr": "Bir gizli nokta sipariş etmem lazım"
+  },
+  {
+    "id": "4579160064",
+    "key": "dead_drop_order",
+    "en": "I need a dead drop:",
+    "tr": "Bir gizli noktaya ihtiyacım var:"
+  },
+  {
+    "id": "4608520192",
+    "key": "dead_drop_order_item",
+    "en": "{Item}",
+    "tr": "{Item}",
+    "tags": [
+      "{Item}"
+    ]
+  },
+  {
+    "id": "4637880320",
+    "key": "request_meetup",
+    "en": "We need to meet up",
+    "tr": "Buluşmamız lazım"
+  },
+  {
+    "id": "4667240448",
+    "key": "pay_off_debt",
+    "en": "I want to pay off my debt",
+    "tr": "Borçumu ödemek istiyorum"
+  },
+  {
+    "id": "4696600576",
+    "key": "ask_how_to_grow_shrooms",
+    "en": "How do I grow shrooms?",
+    "tr": "Mantarı nasıl yetiştiririm?"
+  },
+  {
+    "id": "4725960704",
+    "key": "cancel_cartel_agreement",
+    "en": "We're not working together any more - our agreement is off.",
+    "tr": "Artık birlikte çalışmıyoruz - anlaşmamız iptal."
+  }
+]

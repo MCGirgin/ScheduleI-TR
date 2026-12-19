@@ -1,0 +1,32 @@
+[
+  {
+    "id": "157566361600",
+    "key": "trash",
+    "en": "Trash",
+    "tr": "Çöp"
+  },
+  {
+    "id": "175459262464",
+    "key": "poor",
+    "en": "Poor",
+    "tr": "Kötü"
+  },
+  {
+    "id": "250180788224",
+    "key": "standard",
+    "en": "Standard",
+    "tr": "Standart"
+  },
+  {
+    "id": "283974295552",
+    "key": "premium",
+    "en": "Premium",
+    "tr": "Premium"
+  },
+  {
+    "id": "313208594432",
+    "key": "heavenly",
+    "en": "Heavenly",
+    "tr": "İlahi"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "3799019520",
+    "key": "cc0d838e-2824-4fd5-907d-798dc0195c16",
+    "en": "Hey there, what can I do for you?",
+    "tr": "Merhaba, senin için ne yapabilirim?"
+  },
+  {
+    "id": "3819991040",
+    "key": "cc0d838e-2824-4fd5-907d-798dc0195c16/5527e239-d9b2-46bc-9170-2340cca12a52",
+    "en": "I'd like to purchase a property",
+    "tr": "Bir mülk satın almak istiyorum"
+  },
+  {
+    "id": "3819991041",
+    "key": "cc0d838e-2824-4fd5-907d-798dc0195c16/7437fcf0-adcb-4e66-aeb6-f65fab7e3bc7",
+    "en": "I'd like to purchase a business",
+    "tr": "Bir işletme satın almak istiyorum"
+  },
+  {
+    "id": "3819991042",
+    "key": "cc0d838e-2824-4fd5-907d-798dc0195c16/d90cd669-db76-4476-8929-2169595dcfd0",
+    "en": "Bye",
+    "tr": "Hoşça kal"
+  },
+  {
+    "id": "3819991043",
+    "key": "8e2ef594-96d9-43f2-8cfa-6efaea823a56",
+    "en": "That's great to hear. Which property are you interested in?",
+    "tr": "Bunu duymak harika. Hangi mülkle ilgileniyorsun?"
+  },
+  {
+    "id": "3819991049",
+    "key": "8e2ef594-96d9-43f2-8cfa-6efaea823a56/719bcfc0-d5d6-4a2c-bf0d-7ab95b7cac91",
+    "en": "Nevermind",
+    "tr": "Boş ver"
+  },
+  {
+    "id": "3819991050",
+    "key": "5922bc82-d53e-455d-81e0-70f1bc6e65dc",
+    "en": "Great idea! Which business are you interested in?",
+    "tr": "Harika fikir! Hangi işletmeyle ilgileniyorsun?"
+  },
+  {
+    "id": "3819991055",
+    "key": "5922bc82-d53e-455d-81e0-70f1bc6e65dc/93756428-1c42-4133-bedd-cc9b285fb199",
+    "en": "Nevermind",
+    "tr": "Boş ver"
+  },
+  {
+    "id": "3819991056",
+    "key": "4640d1c7-11f6-4767-8e1d-00174052aa27",
+    "en": "So you'd like to purchase {Business}? Payments are made from your online balance.",
+    "tr": "{Business} satın almak istiyorsun, öyle mi? Ödemeler çevrimiçi bakiyenden yapılır.",
+    "tags": [
+      "{Business}"
+    ]
+  },
+  {
+    "id": "3819991057",
+    "key": "4640d1c7-11f6-4767-8e1d-00174052aa27/fc0466a2-c9df-4547-a09a-7d1dd5cd38da",
+    "en": "Yes ({Price})",
+    "tr": "Evet ({Price})",
+    "tags": [
+      "{Price}"
+    ]
+  },
+  {
+    "id": "3819991058",
+    "key": "4640d1c7-11f6-4767-8e1d-00174052aa27/46dd11a5-e9f2-4d1c-bda7-9fb9801af35a",
+    "en": "Actually, nevermind",
+    "tr": "Aslında, boş ver"
+  },
+  {
+    "id": "3819991059",
+    "key": "b6f6a4ce-849c-4047-b705-7a20440de0e0",
+    "en": "So you'd like to purchase {Property}? Payments are made from your online balance.",
+    "tr": "{Property} satın almak istiyorsun, öyle mi? Ödemeler çevrimiçi bakiyenden yapılır.",
+    "tags": [
+      "{Property}"
+    ]
+  },
+  {
+    "id": "3819991060",
+    "key": "b6f6a4ce-849c-4047-b705-7a20440de0e0/69c72d28-de8a-455e-b245-1d46b5fa687c",
+    "en": "Yes ({Price})",
+    "tr": "Evet ({Price})",
+    "tags": [
+      "{Price}"
+    ]
+  },
+  {
+    "id": "3819991061",
+    "key": "b6f6a4ce-849c-4047-b705-7a20440de0e0/01ced615-b8c7-4f6a-ab73-7345a5edd75e",
+    "en": "Actually, nevermind",
+    "tr": "Aslında, boş ver"
+  },
+  {
+    "id": "3819991062",
+    "key": "29043d90-1fc0-4d1d-b6ec-47ab9c50bea8",
+    "en": "Congratulations! The business has been transferred to your name.",
+    "tr": "Tebrikler! İşletme senin adına devredildi."
+  },
+  {
+    "id": "3819991063",
+    "key": "122b8361-6c53-4a4b-993f-e0d68bfd2224",
+    "en": "Okay, let me know if you change your mind.",
+    "tr": "Tamam, fikrini değiştirirsen bana haber ver."
+  },
+  {
+    "id": "3819991064",
+    "key": "80b9c95c-384b-4314-be00-18f5b035ed10",
+    "en": "Congratulations! The property has been transferred to your name.",
+    "tr": "Tebrikler! Mülk senin adına devredildi."
+  },
+  {
+    "id": "3819991065",
+    "key": "edb3c6ed-6884-4b32-809d-be12a5ffac65",
+    "en": "Okay, let me know if you change your mind.",
+    "tr": "Tamam, fikrini değiştirirsen bana haber ver."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3828379648",
+    "key": "90c686a3-9012-41e7-b9a5-c7a1afd61516",
+    "en": "Wicked sick my man, which board are you looking for?",
+    "tr": "Efsane manyak, hangi tahtayı arıyorsun?"
+  },
+  {
+    "id": "3849351168",
+    "key": "80a31c0c-c6f7-4d2c-9755-0865ce5666b3",
+    "en": "That'll be {Price} for the {Name}. Sound good?",
+    "tr": "{Name} için {Price} olacak. Uygun mu?",
+    "tags": [
+      "{Price}",
+      "{Name}"
+    ]
+  },
+  {
+    "id": "3849351169",
+    "key": "80a31c0c-c6f7-4d2c-9755-0865ce5666b3/4d26e700-ae40-441d-83bf-a037b4c8310f",
+    "en": "Deal",
+    "tr": "Anlaştık"
+  },
+  {
+    "id": "3849351170",
+    "key": "80a31c0c-c6f7-4d2c-9755-0865ce5666b3/900691a9-0330-4778-943d-a0dde55888ae",
+    "en": "Nevermind",
+    "tr": "Boş ver"
+  },
+  {
+    "id": "3849351171",
+    "key": "51b4b782-93ac-438d-891b-0f16de3e7626",
+    "en": "No problem homie, see ya later.",
+    "tr": "Sorun değil kanka, sonra görüşürüz."
+  },
+  {
+    "id": "3849351172",
+    "key": "f98eb039-7c15-413e-812d-481b2e55b30f",
+    "en": "Cheers homie, here's your board.",
+    "tr": "Sağ ol kanka, tahtan burada."
+  }
+]

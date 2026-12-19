@@ -1,0 +1,38 @@
+[
+  {
+    "id": "3236708352",
+    "key": "0",
+    "en": "Looks like you've reached your <h1>weekly deposit limit...</h> To avoid arousing suspicion, you can only deposit so much cash each week via ATMs.",
+    "tr": "Görünüşe göre <h1>haftalık yatırma limitine...</h> ulaştın. Şüphe çekmemek için ATM'lerden her hafta yalnızca belirli bir miktar nakit yatırabilirsin.",
+    "tags": [
+      "<h1>",
+      "</h>"
+    ]
+  },
+  {
+    "id": "3249291264",
+    "key": "1",
+    "en": "If you want to convert more cash to online balance, you're gonna need to start <h1>laundering</h>.",
+    "tr": "Daha fazla nakdi çevrimiçi bakiyeye çevirmek istiyorsan <h1>para aklamaya</h> başlaman gerekecek.",
+    "tags": [
+      "<h1>",
+      "</h>"
+    ]
+  },
+  {
+    "id": "3249291265",
+    "key": "2",
+    "en": "Laundering involves using a legal business to conceal the origin of your less-than-legal cash.",
+    "tr": "Para aklama, pek de yasal olmayan nakdinin kaynağını gizlemek için yasal bir işletme kullanmayı içerir."
+  },
+  {
+    "id": "3249291266",
+    "key": "3",
+    "en": "First things first, you're gonna need a business. Go check out <h1>Ray's Realty</h>. You're probably not gonna be buying out the casino any time soon, but there should be a cheap business for sale.",
+    "tr": "Önce bir işletmeye ihtiyacın olacak. <h1>Ray's Realty'ye</h> bir göz at. Muhtemelen kumarhaneyi falan almıyorsun ama satılık ucuz bir işletme olmalı.",
+    "tags": [
+      "<h1>",
+      "</h>"
+    ]
+  }
+]

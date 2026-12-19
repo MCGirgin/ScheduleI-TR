@@ -1,0 +1,45 @@
+[
+  {
+    "id": "1377018306560",
+    "key": "daily_summary_title",
+    "en": "{DayName}, Day {DayCount}",
+    "tr": "{DayName}, Gün {DayCount}",
+    "tags": [
+      "{DayName}",
+      "{DayCount}"
+    ]
+  },
+  {
+    "id": "2645250007040",
+    "key": "products_sold_by_player_title",
+    "en": "Items Sold",
+    "tr": "Satılan Eşyalar"
+  },
+  {
+    "id": "2739307274240",
+    "key": "daily_xp_earned",
+    "en": "XP Earned",
+    "tr": "Kazanılan XP"
+  },
+  {
+    "id": "2823503732736",
+    "key": "daily_dealer_earnings",
+    "en": "Dealer Earnings",
+    "tr": "Satıcı Kazancı"
+  },
+  {
+    "id": "2859776073728",
+    "key": "daily_player_earnings",
+    "en": "Player Earnings",
+    "tr": "Oyuncu Kazancı"
+  },
+  {
+    "id": "3108129202176",
+    "key": "amount_xp",
+    "en": "{Amount} XP",
+    "tr": "{Amount} XP",
+    "tags": [
+      "{Amount}"
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "3950014464",
+    "key": "e8d3d1a7-621c-44d2-a0c6-927980b0561d",
+    "en": "Hey there buddy, what can I do for you?",
+    "tr": "Hey dostum, senin için ne yapabilirim?"
+  },
+  {
+    "id": "3983568896",
+    "key": "e8d3d1a7-621c-44d2-a0c6-927980b0561d/86ea0b51-597e-4ffe-8c63-5651d82ca801",
+    "en": "I'd like to repaint my vehicle",
+    "tr": "Aracımı yeniden boyatmak istiyorum"
+  },
+  {
+    "id": "3983568897",
+    "key": "e8d3d1a7-621c-44d2-a0c6-927980b0561d/f9316459-54e4-4881-9583-7830d663d5ea",
+    "en": "My car is stuck",
+    "tr": "Arabam sıkıştı"
+  },
+  {
+    "id": "3983568898",
+    "key": "6d98aad5-ca6c-4167-8756-6ae7f80a1d7a",
+    "en": "Alright, your vehicle has been moved to the nearest road.",
+    "tr": "Tamam, aracın en yakın yola taşındı."
+  },
+  {
+    "id": "3983568899",
+    "key": "9c04e1c0-d21f-43c1-9906-4bf476731c79",
+    "en": "Sorry, you've got to park your vehicle in the shop before I can work on it.",
+    "tr": "Üzgünüm, üzerinde çalışabilmem için aracını dükkâna park etmelisin."
+  },
+  {
+    "id": "3983568900",
+    "key": "c2288c8c-72f8-4523-a322-27c5f32a749c",
+    "en": "Sorry, it doesn't seem like you've driven any vehicles recently...",
+    "tr": "Üzgünüm, görünüşe göre son zamanlarda pek araç kullanmamışsın..."
+  },
+  {
+    "id": "3983568901",
+    "key": "b9613fc9-79e5-4456-a035-20c204c2c106",
+    "en": "These are the vehicles you last drove - which would you like to recover?",
+    "tr": "Bunlar en son kullandığın araçlar - hangisini kurtarmak istersin?"
+  }
+]

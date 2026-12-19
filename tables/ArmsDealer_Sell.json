@@ -1,0 +1,84 @@
+[
+  {
+    "id": "3715133440",
+    "key": "925ea1d9-9b7e-47a0-b016-6a3b787290c3",
+    "en": "Good idea my friend. What are you after?",
+    "tr": "İyi fikir dostum. Ne arıyorsun?"
+  },
+  {
+    "id": "3736104960",
+    "key": "925ea1d9-9b7e-47a0-b016-6a3b787290c3/da4c7d40-54b7-48c9-b724-71ddba422664",
+    "en": "Melee",
+    "tr": "Yakın dövüş"
+  },
+  {
+    "id": "3736104961",
+    "key": "925ea1d9-9b7e-47a0-b016-6a3b787290c3/6ec0dc54-792d-4652-88de-2970b6abba62",
+    "en": "Ranged",
+    "tr": "Ateşli silahlar"
+  },
+  {
+    "id": "3736104962",
+    "key": "925ea1d9-9b7e-47a0-b016-6a3b787290c3/f70aa3a7-e390-4eaa-9585-398cfdfd2f67",
+    "en": "Ammo",
+    "tr": "Mermi"
+  },
+  {
+    "id": "3736104963",
+    "key": "925ea1d9-9b7e-47a0-b016-6a3b787290c3/e2aa0cc1-558e-4fd2-805c-bbe3540cb2b3",
+    "en": "Nevermind",
+    "tr": "Boş ver"
+  },
+  {
+    "id": "3736104964",
+    "key": "90c686a3-9012-41e7-b9a5-c7a1afd61516",
+    "en": "Here's my selection of melee weapons, let me know what catches your eye.",
+    "tr": "Yakın dövüş silahlarından seçkim bu, gözüne çarpanı söyle."
+  },
+  {
+    "id": "3736104965",
+    "key": "bcdf2578-a0bd-4624-9dd6-71ad301f2ce5",
+    "en": "Here's the ranged weapons, let me know what tickles your fancy.",
+    "tr": "Ateşli silahlar bunlar, hoşuna gideni söyle."
+  },
+  {
+    "id": "3736104966",
+    "key": "544f95b0-5db6-4ee1-b889-9f0f0e41943a",
+    "en": "Here's my range of ammo, what sort do you need?",
+    "tr": "Mermi çeşitlerim bunlar, ne tür lazım?"
+  },
+  {
+    "id": "3736104967",
+    "key": "80a31c0c-c6f7-4d2c-9755-0865ce5666b3",
+    "en": "That'll be {Price} for the {Weapon}. We got a deal, partner?",
+    "tr": "{Weapon} için {Price} olacak. Anlaştık mı, ortak?",
+    "tags": [
+      "{Price}",
+      "{Weapon}"
+    ]
+  },
+  {
+    "id": "3736104968",
+    "key": "80a31c0c-c6f7-4d2c-9755-0865ce5666b3/4d26e700-ae40-441d-83bf-a037b4c8310f",
+    "en": "Deal",
+    "tr": "Anlaştık"
+  },
+  {
+    "id": "3736104969",
+    "key": "80a31c0c-c6f7-4d2c-9755-0865ce5666b3/900691a9-0330-4778-943d-a0dde55888ae",
+    "en": "Nevermind",
+    "tr": "Boş ver"
+  },
+  {
+    "id": "3736104970",
+    "key": "51b4b782-93ac-438d-891b-0f16de3e7626",
+    "en": "Alright then. You know where to find me if you change your mind.",
+    "tr": "Peki o zaman. Fikrini değiştirirsen beni nerede bulacağını biliyorsun."
+  },
+  {
+    "id": "3736104971",
+    "key": "f98eb039-7c15-413e-812d-481b2e55b30f",
+    "en": "Thank you, partner. ",
+    "tr": "Sağ ol, ortak. "
+  }
+]

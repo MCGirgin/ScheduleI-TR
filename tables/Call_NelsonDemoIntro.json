@@ -1,0 +1,24 @@
+[
+  {
+    "id": "3287040000",
+    "key": "0",
+    "en": "Hey buddy, looks like you're in a bit of trouble. Lucky for you, your favorite incarcerated uncle can give you a hand.",
+    "tr": "Hey dostum, başın biraz belada gibi görünüyor. Şansına, en sevdiğin tutuklu amcan sana yardım edebilir."
+  },
+  {
+    "id": "3299622912",
+    "key": "1",
+    "en": "Back before I was in the big house, I used to live out there in Hyland Point. Not the nicest town around, but plenty of opportunity for a dru-... someone in your line of work.",
+    "tr": "Büyük eve girmeden önce Hyland Point'te yaşardım. Etrafın en güzel kasabası değil ama bir uyu-... senin mesleğinden biri için bolca fırsat var."
+  },
+  {
+    "id": "3299622913",
+    "key": "2",
+    "en": "There's probably some of my cash stashed not far from you. It isn't much, but it should be enough to get you going. You can find it <h1>near the skatepark</h>.",
+    "tr": "Muhtemelen paramdan bir kısmı senden çok uzak olmayan bir yerde saklıdır. Çok değil ama seni başlatmaya yeter. <h1>Kaykay parkının yakınında</h> bulabilirsin.",
+    "tags": [
+      "<h1>",
+      "</h>"
+    ]
+  }
+]

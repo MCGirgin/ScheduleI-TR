@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1398195347456",
+    "key": "item_slot_filter_title",
+    "en": "Item Slot Filter",
+    "tr": "Eşya Yuvası Filtresi"
+  },
+  {
+    "id": "1420177694720",
+    "key": "item_slot_filter_hint",
+    "en": "Filters tell employees what items can or cannot be placed in this slot.",
+    "tr": "Filtreler çalışanlara bu yuvaya hangi eşyaların konup konamayacağını söyler."
+  },
+  {
+    "id": "1629414744064",
+    "key": "filter_type_none",
+    "en": "None",
+    "tr": "Hiçbiri"
+  },
+  {
+    "id": "1653674598400",
+    "key": "filter_type_whitelist",
+    "en": "Whitelist",
+    "tr": "Beyaz Liste"
+  },
+  {
+    "id": "1677934452736",
+    "key": "filter_type_blacklist",
+    "en": "Blacklist",
+    "tr": "Kara Liste"
+  },
+  {
+    "id": "1969497300992",
+    "key": "allowed_items",
+    "en": "Allowed Items",
+    "tr": "İzin Verilen Eşyalar"
+  },
+  {
+    "id": "1987583139840",
+    "key": "unallowed_items",
+    "en": "Unallowed Items",
+    "tr": "İzin Verilmeyen Eşyalar"
+  },
+  {
+    "id": "2260019961856",
+    "key": "allowed_item_quality",
+    "en": "Allowed Quality",
+    "tr": "İzin Verilen Kalite"
+  },
+  {
+    "id": "2617886367744",
+    "key": "button_copy_filter",
+    "en": "Copy filter",
+    "tr": "Filtreyi kopyala"
+  },
+  {
+    "id": "2638757224448",
+    "key": "button_paste_filter",
+    "en": "Paste filter",
+    "tr": "Filtreyi yapıştır"
+  },
+  {
+    "id": "2666552877056",
+    "key": "button_apply_to_siblings",
+    "en": "Apply to siblings",
+    "tr": "Benzerlerine uygula"
+  },
+  {
+    "id": "2938654154752",
+    "key": "button_clear_filter",
+    "en": "Clear filter",
+    "tr": "Filtreyi temizle"
+  },
+  {
+    "id": "3012415184896",
+    "key": "add_item_title",
+    "en": "Add item...",
+    "tr": "Eşya ekle..."
+  }
+]

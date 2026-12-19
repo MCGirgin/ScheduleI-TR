@@ -1,0 +1,184 @@
+[
+  {
+    "id": "4885809455104",
+    "key": "continue_game",
+    "en": "Continue",
+    "tr": "Devam Et"
+  },
+  {
+    "id": "4927802826752",
+    "key": "new_game",
+    "en": "New Game",
+    "tr": "Yeni Oyun"
+  },
+  {
+    "id": "5102743052288",
+    "key": "button_settings",
+    "en": "Settings",
+    "tr": "Ayarlar"
+  },
+  {
+    "id": "5145390735360",
+    "key": "credits",
+    "en": "Credits",
+    "tr": "Emeği Geçenler"
+  },
+  {
+    "id": "7555462979584",
+    "key": "beta_warning",
+    "en": "This is a beta version of the game - save files may get corrupted.\nDon't load any saves that are important to you UNLESS you have a backup copy.\n\nYou can use the 'export' buttons above to create a backup copy of your save.",
+    "tr": "Bu oyunun beta sürümüdür - kayıt dosyaları bozulabilir.\nYedek kopyanız OLMADAN önemli kayıtlarınızı yüklemeyin.\n\nYedek oluşturmak için yukarıdaki 'dışa aktar' düğmelerini kullanabilirsiniz.\n[TR: ĞğİıŞşÖöÜüÇç]"
+  },
+  {
+    "id": "7748199636992",
+    "key": "net_worth",
+    "en": "Net worth",
+    "tr": "Net Değer"
+  },
+  {
+    "id": "7817841860608",
+    "key": "save_creation_date",
+    "en": "Created",
+    "tr": "Oluşturuldu"
+  },
+  {
+    "id": "8135178706944",
+    "key": "action_host_only",
+    "en": "Action can only be performed by the host",
+    "tr": "Bu işlemi yalnızca oda sahibi yapabilir"
+  },
+  {
+    "id": "12805070643200",
+    "key": "developer",
+    "en": "Developer",
+    "tr": "Geliştirici"
+  },
+  {
+    "id": "12812091908096",
+    "key": "music_composer",
+    "en": "Composer",
+    "tr": "Besteci"
+  },
+  {
+    "id": "12835500318720",
+    "key": "voice_actors",
+    "en": "Voice Actors",
+    "tr": "Seslendirme Sanatçıları"
+  },
+  {
+    "id": "13062739320832",
+    "key": "confirm_overwrite",
+    "en": "Are you sure you want to overwrite this save?",
+    "tr": "Bu kaydın üzerine yazmak istediğinden emin misin?"
+  },
+  {
+    "id": "13432106508288",
+    "key": "set_organisation_name",
+    "en": "Specify a name for your organisation",
+    "tr": "Organizasyonun için bir isim belirle"
+  },
+  {
+    "id": "13725921697792",
+    "key": "skip_prologue",
+    "en": "Skip prologue",
+    "tr": "Girişi Atla"
+  },
+  {
+    "id": "13846575046656",
+    "key": "skip_prologue_warning",
+    "en": "Not recommended for new players",
+    "tr": "Yeni oyuncular için önerilmez"
+  },
+  {
+    "id": "14009498591232",
+    "key": "import_save_title",
+    "en": "Import Save",
+    "tr": "Kayıt İçe Aktar"
+  },
+  {
+    "id": "14204982517760",
+    "key": "save_file_version",
+    "en": "Version",
+    "tr": "Sürüm"
+  },
+  {
+    "id": "14651784945664",
+    "key": "missing_game_file",
+    "en": "Required file 'Game.json' is missing. Save file cannot be loaded.",
+    "tr": "Gerekli 'Game.json' dosyası eksik. Kayıt dosyası yüklenemiyor."
+  },
+  {
+    "id": "14846325153792",
+    "key": "warning_overwrite_existing",
+    "en": "Warning: this will overwrite the existing game in slot {SlotIndex} ({SaveName}).",
+    "tr": "Uyarı: bu işlem {SlotIndex} ({SaveName}) slotundaki mevcut oyunun üzerine yazacak.",
+    "tags": [
+      "{SlotIndex}",
+      "{SaveName}"
+    ]
+  },
+  {
+    "id": "17677039951872",
+    "key": "lobby_invite_friends_hint",
+    "en": "Invite Friends",
+    "tr": "Arkadaş Davet Et"
+  },
+  {
+    "id": "21750980009984",
+    "key": "last_played_date",
+    "en": "Last Played",
+    "tr": "Son Oynama"
+  },
+  {
+    "id": "21813634523136",
+    "key": "export_save_file",
+    "en": "Export",
+    "tr": "Dışa Aktar"
+  },
+  {
+    "id": "21839714705408",
+    "key": "import_save_file",
+    "en": "Import",
+    "tr": "İçe Aktar"
+  },
+  {
+    "id": "22093591732224",
+    "key": "lobby_with_capacity",
+    "en": "Lobby ({Current}/{Capacity})",
+    "tr": "Lobi ({Current}/{Capacity})",
+    "tags": [
+      "{Current}",
+      "{Capacity}"
+    ]
+  },
+  {
+    "id": "37484275687424",
+    "key": "graffiti_artist",
+    "en": "Graffiti Artist",
+    "tr": "Grafiti Sanatçısı"
+  },
+  {
+    "id": "484149830868992",
+    "key": "disclaimer",
+    "en": "TVGS does not condone the manufacturing, trade, or use of illegal drugs.\n\nThe production processes portrayed in this game are purely fictional and do not reflect reality. Do not attempt to follow these processes - you won't make drugs, but you could cause serious harm to yourself.",
+    "tr": "TVGS yasa dışı uyuşturucuların üretimini, ticaretini veya kullanımını onaylamaz.\n\nBu oyunda tasvir edilen üretim süreçleri tamamen kurgusaldır ve gerçeği yansıtmaz. Bu süreçleri taklit etmeye çalışmayın - uyuşturucu üretemezsiniz, aksine kendinize ciddi zararlar verebilirsiniz."
+  },
+  {
+    "id": "484337748271104",
+    "key": "xbox_preview_warning",
+    "en": "This is a Game Preview title and is not yet feature-complete. Some game features might not work correctly and might crash. Some platform features may not work as expected. You can use the in-game feedback tool to submit bug reports.",
+    "tr": "Bu bir Oyun Önizleme sürümüdür ve henüz tüm özellikleri tamamlanmamıştır. Bazı oyun özellikleri düzgün çalışmayabilir ve çökebilir. Bazı platform özellikleri beklendiği gibi çalışmayabilir. Hata bildirimi göndermek için oyun içi geri bildirim aracını kullanabilirsin."
+  },
+  {
+    "id": "4698612993875968",
+    "key": "disconnected_from_game",
+    "en": "Disconnected",
+    "tr": "Bağlantı Kesildi"
+  },
+  {
+    "id": "4698638805622784",
+    "key": "host_left_game",
+    "en": "The host left the game.",
+    "tr": "Oda sahibi oyundan ayrıldı."
+  }
+]

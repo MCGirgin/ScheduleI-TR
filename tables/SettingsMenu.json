@@ -1,0 +1,524 @@
+[
+  {
+    "id": "272301680484352",
+    "key": "category_display",
+    "en": "Display",
+    "tr": "Ekran"
+  },
+  {
+    "id": "272177835270144",
+    "key": "title",
+    "en": "Settings",
+    "tr": "Ayarlar"
+  },
+  {
+    "id": "272525090086912",
+    "key": "category_graphics",
+    "en": "Graphics",
+    "tr": "Grafikler"
+  },
+  {
+    "id": "272539531075584",
+    "key": "category_audio",
+    "en": "Audio",
+    "tr": "Ses"
+  },
+  {
+    "id": "272567624523776",
+    "key": "category_input",
+    "en": "Input",
+    "tr": "Giriş"
+  },
+  {
+    "id": "272596724604928",
+    "key": "category_controller",
+    "en": "Controller",
+    "tr": "Kontrolcü"
+  },
+  {
+    "id": "272646825566208",
+    "key": "category_other",
+    "en": "Other",
+    "tr": "Diğer"
+  },
+  {
+    "id": "273129770311680",
+    "key": "bindings",
+    "en": "Bindings",
+    "tr": "Tuş Atamaları"
+  },
+  {
+    "id": "273164687892480",
+    "key": "restore_default",
+    "en": "Restore Default",
+    "tr": "Varsayılana Sıfırla"
+  },
+  {
+    "id": "273286087827456",
+    "key": "use_drag_attack",
+    "en": "Use/Drag/Attack",
+    "tr": "Kullan / Sürükle / Saldır"
+  },
+  {
+    "id": "273302730825728",
+    "key": "pick_up",
+    "en": "Pick up",
+    "tr": "Al"
+  },
+  {
+    "id": "273657074016256",
+    "key": "export_player_log",
+    "en": "Export Player.log",
+    "tr": "Player.log'u Dışa Aktar"
+  },
+  {
+    "id": "273699574898688",
+    "key": "export_successful",
+    "en": "Export successful!",
+    "tr": "Dışa aktarma başarılı!"
+  },
+  {
+    "id": "273720626110464",
+    "key": "export_player_prev_log",
+    "en": "Export Player-prev.log",
+    "tr": "Player-prev.log'u Dışa Aktar"
+  },
+  {
+    "id": "273995210416128",
+    "key": "keep_settings",
+    "en": "Keep settings?",
+    "tr": "Ayarlar korunsun mu?"
+  },
+  {
+    "id": "282744620834816",
+    "key": "auto_back_explanation",
+    "en": "If enabled, loading an existing save on a new version of the game will automatically generate a backup.",
+    "tr": "Etkinleştirilirse, mevcut bir kaydı oyunun yeni bir sürümünde yüklerken otomatik olarak yedek oluşturulur."
+  },
+  {
+    "id": "324506877943808",
+    "key": "resolution",
+    "en": "Resolution",
+    "tr": "Çözünürlük"
+  },
+  {
+    "id": "324551002021888",
+    "key": "active_display",
+    "en": "Active Display",
+    "tr": "Etkin Ekran"
+  },
+  {
+    "id": "324568425160704",
+    "key": "display_mode",
+    "en": "Display Mode",
+    "tr": "Ekran Modu"
+  },
+  {
+    "id": "324588729786368",
+    "key": "pause_on_focus_lost",
+    "en": "Pause on focus lost",
+    "tr": "Odak kaybolunca duraklat"
+  },
+  {
+    "id": "324776269701120",
+    "key": "v_sync",
+    "en": "V-Sync",
+    "tr": "Dikey Eşitleme"
+  },
+  {
+    "id": "325588131766272",
+    "key": "interface_scale",
+    "en": "Interface Scale",
+    "tr": "Arayüz Ölçeği"
+  },
+  {
+    "id": "325599036956672",
+    "key": "target_framerate",
+    "en": "Target Framerate",
+    "tr": "Hedef Kare Hızı"
+  },
+  {
+    "id": "325608163762176",
+    "key": "camera_bobbing",
+    "en": "Camera Bobbing",
+    "tr": "Kamera Sallanması"
+  },
+  {
+    "id": "325623061929984",
+    "key": "measurement_units",
+    "en": "Units",
+    "tr": "Birimler"
+  },
+  {
+    "id": "325827437780992",
+    "key": "quality",
+    "en": "Quality",
+    "tr": "Kalite"
+  },
+  {
+    "id": "325842180759552",
+    "key": "anti_aliasing",
+    "en": "Anti-aliasing",
+    "tr": "Kenar Yumuşatma"
+  },
+  {
+    "id": "325858161057792",
+    "key": "ssao",
+    "en": "SSAO",
+    "tr": "SSAO"
+  },
+  {
+    "id": "325874560786432",
+    "key": "god_rays",
+    "en": "God Rays",
+    "tr": "Işık Huzmeleri"
+  },
+  {
+    "id": "325890721439744",
+    "key": "fov",
+    "en": "FOV",
+    "tr": "Görüş Açısı"
+  },
+  {
+    "id": "325910162038784",
+    "key": "master_volume",
+    "en": "Master Volume",
+    "tr": "Ana Ses"
+  },
+  {
+    "id": "325922472321024",
+    "key": "sfx",
+    "en": "SFX",
+    "tr": "Ses Efektleri"
+  },
+  {
+    "id": "325931204861952",
+    "key": "interface",
+    "en": "Interface",
+    "tr": "Arayüz"
+  },
+  {
+    "id": "325938721054720",
+    "key": "music",
+    "en": "Music",
+    "tr": "Müzik"
+  },
+  {
+    "id": "325946174332928",
+    "key": "ambience",
+    "en": "Ambience",
+    "tr": "Ortam Sesi"
+  },
+  {
+    "id": "325954516803584",
+    "key": "dialogue",
+    "en": "Dialogue",
+    "tr": "Diyalog"
+  },
+  {
+    "id": "325963542945792",
+    "key": "footsteps",
+    "en": "Footsteps",
+    "tr": "Ayak Sesleri"
+  },
+  {
+    "id": "325971407265792",
+    "key": "weather",
+    "en": "Weather",
+    "tr": "Hava Durumu"
+  },
+  {
+    "id": "326001413316608",
+    "key": "mouse_sensitivity",
+    "en": "Mouse Sensitivity",
+    "tr": "Fare Hassasiyeti"
+  },
+  {
+    "id": "326016013688832",
+    "key": "controller_sensitivity",
+    "en": "Controller Sensitivity",
+    "tr": "Kontrolcü Hassasiyeti"
+  },
+  {
+    "id": "326029901029376",
+    "key": "invert_y_axis",
+    "en": "Invert Y Axis",
+    "tr": "Y Eksenini Ters Çevir"
+  },
+  {
+    "id": "326042152591360",
+    "key": "sprint_mode",
+    "en": "Sprint Mode",
+    "tr": "Koşma Modu"
+  },
+  {
+    "id": "328358486335488",
+    "key": "forward",
+    "en": "Forward",
+    "tr": "İleri"
+  },
+  {
+    "id": "328364530327552",
+    "key": "backward",
+    "en": "Backward",
+    "tr": "Geri"
+  },
+  {
+    "id": "328368112263168",
+    "key": "left",
+    "en": "Left",
+    "tr": "Sol"
+  },
+  {
+    "id": "328371635478528",
+    "key": "right",
+    "en": "Right",
+    "tr": "Sağ"
+  },
+  {
+    "id": "328375070613504",
+    "key": "jump",
+    "en": "Jump",
+    "tr": "Zıpla"
+  },
+  {
+    "id": "328379222974464",
+    "key": "sprint",
+    "en": "Sprint",
+    "tr": "Koş"
+  },
+  {
+    "id": "328384197419008",
+    "key": "crouch",
+    "en": "Crouch",
+    "tr": "Çömel"
+  },
+  {
+    "id": "328389792620544",
+    "key": "interact",
+    "en": "Interact",
+    "tr": "Etkileşim"
+  },
+  {
+    "id": "328410776723456",
+    "key": "phone",
+    "en": "Phone",
+    "tr": "Telefon"
+  },
+  {
+    "id": "328426064961536",
+    "key": "flashlight",
+    "en": "Flashlight",
+    "tr": "El Feneri"
+  },
+  {
+    "id": "328432037650432",
+    "key": "map",
+    "en": "Map",
+    "tr": "Harita"
+  },
+  {
+    "id": "328438396215296",
+    "key": "texts",
+    "en": "Texts",
+    "tr": "Mesajlar"
+  },
+  {
+    "id": "328444561842176",
+    "key": "journal",
+    "en": "Journal",
+    "tr": "Günlük"
+  },
+  {
+    "id": "328449251074048",
+    "key": "view_avatar",
+    "en": "View Avatar",
+    "tr": "Avatarı Görüntüle"
+  },
+  {
+    "id": "328474798579712",
+    "key": "camera_sensitivity",
+    "en": "Camera Sensitivity",
+    "tr": "Kamera Hassasiyeti"
+  },
+  {
+    "id": "328514518638592",
+    "key": "pointer_sensitivity",
+    "en": "Pointer Sensitivity",
+    "tr": "İşaretçi Hassasiyeti"
+  },
+  {
+    "id": "328711160193024",
+    "key": "select_cannot_be_rebound",
+    "en": "Select (Cannot be rebound)",
+    "tr": "Seç (Yeniden atanamaz)"
+  },
+  {
+    "id": "328714746322944",
+    "key": "back_cancel_cannot_be_rebound",
+    "en": "Back / Cancel (Cannot be rebound)",
+    "tr": "Geri / İptal (Yeniden atanamaz)"
+  },
+  {
+    "id": "328813274718208",
+    "key": "toggle_phone",
+    "en": "Toggle Phone",
+    "tr": "Telefonu Aç/Kapat"
+  },
+  {
+    "id": "328844417425408",
+    "key": "flashlight_headlight",
+    "en": "Flashlight / Headlight",
+    "tr": "El Feneri / Far"
+  },
+  {
+    "id": "328849958100992",
+    "key": "map_shortcut",
+    "en": "Map Shortcut",
+    "tr": "Harita Kısayolu"
+  },
+  {
+    "id": "328853443567616",
+    "key": "messages_shortcut",
+    "en": "Messages Shortcut",
+    "tr": "Mesajlar Kısayolu"
+  },
+  {
+    "id": "328857063251968",
+    "key": "journal_shortcut",
+    "en": "Journal Shortcut",
+    "tr": "Günlük Kısayolu"
+  },
+  {
+    "id": "328869264482304",
+    "key": "equip_unequip",
+    "en": "Equip / Unequip",
+    "tr": "Kuşan / Bırak"
+  },
+  {
+    "id": "328873324568576",
+    "key": "auto_backup_saves",
+    "en": "Auto Backup Saves",
+    "tr": "Otomatik Yedekleme"
+  },
+  {
+    "id": "665620222828544",
+    "key": "button_view_commands",
+    "en": "View Commands",
+    "tr": "Komutları Görüntüle"
+  },
+  {
+    "id": "665662463664128",
+    "key": "game_settings_host_only",
+    "en": "Game settings can only be configured by the host",
+    "tr": "Oyun ayarlarını yalnızca oda sahibi yapılandırabilir"
+  },
+  {
+    "id": "665802347896832",
+    "key": "seeded_mixing_hint",
+    "en": "If enabled, the product mixing algorithm will be randomized using this save file's seed. This will not affect your existing mixes.",
+    "tr": "Etkinleştirilirse, ürün karıştırma algoritması bu kayıt dosyasının tohumu kullanılarak rastgeleleştirilir. Bu durum mevcut karışımlarını etkilemez."
+  },
+  {
+    "id": "2922278105899008",
+    "key": "category_game",
+    "en": "Game",
+    "tr": "Oyun"
+  },
+  {
+    "id": "2922561401774080",
+    "key": "seeded_mixing",
+    "en": "Seeded Mixing",
+    "tr": "Tohumlu Karıştırma"
+  },
+  {
+    "id": "2923319643856896",
+    "key": "developer_console",
+    "en": "Console",
+    "tr": "Konsol"
+  },
+  {
+    "id": "2924204214181888",
+    "key": "toggle_is_on",
+    "en": "On",
+    "tr": "Açık"
+  },
+  {
+    "id": "2924244596940800",
+    "key": "toggle_is_off",
+    "en": "Off",
+    "tr": "Kapalı"
+  },
+  {
+    "id": "2925962143457280",
+    "key": "sprint_mode_press",
+    "en": "Press",
+    "tr": "Bas"
+  },
+  {
+    "id": "2926005663555584",
+    "key": "sprint_mode_hold",
+    "en": "Hold",
+    "tr": "Basılı Tut"
+  },
+  {
+    "id": "5063008152707072",
+    "key": "rebind_press_button",
+    "en": "Press button...",
+    "tr": "Bir tuşa bas..."
+  },
+  {
+    "id": "6474036430233600",
+    "key": "graphics_quality_low",
+    "en": "Low",
+    "tr": "Düşük"
+  },
+  {
+    "id": "6474063701598208",
+    "key": "graphics_quality_medium",
+    "en": "Medium",
+    "tr": "Orta"
+  },
+  {
+    "id": "6474089463013376",
+    "key": "graphics_quality_High",
+    "en": "High",
+    "tr": "Yüksek"
+  },
+  {
+    "id": "6474117208334336",
+    "key": "graphics_quality_ultra",
+    "en": "Ultra",
+    "tr": "Ultra"
+  },
+  {
+    "id": "6475494697459712",
+    "key": "display_mode_window",
+    "en": "Window",
+    "tr": "Pencere"
+  },
+  {
+    "id": "6475530651033600",
+    "key": "display_mode_fullscreen_window",
+    "en": "Fullscreen Window",
+    "tr": "Tam Ekran Pencere"
+  },
+  {
+    "id": "6475553958780928",
+    "key": "display_mode_exclusive_fullscreen",
+    "en": "Exclusive Fullscreen",
+    "tr": "Özel Tam Ekran"
+  },
+  {
+    "id": "9027180699836416",
+    "key": "language",
+    "en": "Language",
+    "tr": "Dil"
+  },
+  {
+    "id": "13311491443777536",
+    "key": "motion_blur",
+    "en": "Motion Blur",
+    "tr": "Hareket Bulanıklığı"
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "3832573952",
+    "key": "e53bd440-29c4-4dce-a5cd-7415dcda83f8",
+    "en": "Alright, I'll be a dealer for you but there is a {SigningFee} signing fee, and I'll take a {Cut} cut of each sale. We got a deal?",
+    "tr": "Pekala, senin için satıcı olurum ama {SigningFee} kayıt ücreti var ve her satıştan {Cut} pay alırım. Anlaştık mı?",
+    "tags": [
+      "{SigningFee}",
+      "{Cut}"
+    ]
+  },
+  {
+    "id": "3849351168",
+    "key": "e53bd440-29c4-4dce-a5cd-7415dcda83f8/4854545e-b2f9-4cba-9703-94e68c058352",
+    "en": "Deal ({SigningFee})",
+    "tr": "Anlaştık ({SigningFee})",
+    "tags": [
+      "{SigningFee}"
+    ]
+  },
+  {
+    "id": "3849351169",
+    "key": "e53bd440-29c4-4dce-a5cd-7415dcda83f8/1575094b-13a3-4d54-9c06-136b571f8c51",
+    "en": "Nevermind",
+    "tr": "Boş ver"
+  },
+  {
+    "id": "3849351170",
+    "key": "dbffb23a-034f-4d0f-9815-36cc247335b6",
+    "en": "Thank you. Bring me some product and assign some customers to me, and I'll get to work.",
+    "tr": "Teşekkürler. Bana biraz ürün getir ve birkaç müşteri ata, ben de işe koyulayım."
+  }
+]

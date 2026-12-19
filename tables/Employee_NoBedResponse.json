@@ -1,0 +1,26 @@
+[
+  {
+    "id": "3811602432",
+    "key": "fa111592-72aa-460e-b42d-c40801e9926a",
+    "en": "Sorry boss, I need to be assigned a locker before I can get to work.",
+    "tr": "Kusura bakma patron, çalışmaya başlamadan önce bana bir dolap atanması gerekiyor."
+  },
+  {
+    "id": "3849351168",
+    "key": "fa111592-72aa-460e-b42d-c40801e9926a/d2101505-34c5-4f18-9aa0-5d86bcac2d5b",
+    "en": "Ok",
+    "tr": "Tamam"
+  },
+  {
+    "id": "3849351169",
+    "key": "fa111592-72aa-460e-b42d-c40801e9926a/e9f34470-3484-4e5c-accb-33719ae74528",
+    "en": "How do I assign your locker?",
+    "tr": "Dolabını nasıl atarım?"
+  },
+  {
+    "id": "3849351170",
+    "key": "962c0749-7042-4b4c-83df-7eedb37ea43d",
+    "en": "You can use your management clipboard for that.",
+    "tr": "Bunun için yönetim panonu kullanabilirsin."
+  }
+]

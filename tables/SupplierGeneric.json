@@ -1,0 +1,21 @@
+[
+  {
+    "id": "420960264192",
+    "key": "supplier_stash_label",
+    "en": "{Name}'s Stash",
+    "tr": "{Name} kişisinin Zulası",
+    "tags": [
+      "{Name}"
+    ]
+  },
+  {
+    "id": "478137016320",
+    "key": "supplier_stash_description",
+    "en": "You owe {Name} {Amount}. Insert cash here to pay off your debt.",
+    "tr": "{Name} kişisine {Amount} borcun var. Borcunu ödemek için buraya nakit koy.",
+    "tags": [
+      "{Name}",
+      "{Amount}"
+    ]
+  }
+]

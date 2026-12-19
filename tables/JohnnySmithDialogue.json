@@ -1,0 +1,20 @@
+[
+  {
+    "id": "27110924288",
+    "key": "SpecialCustomer/deal_completed/0",
+    "en": "Excellent!",
+    "tr": "Mükemmel!"
+  },
+  {
+    "id": "47302303744",
+    "key": "SpecialCustomer/deal_completed/1",
+    "en": "Just what we needed!",
+    "tr": "Tam ihtiyacımız olan şey!"
+  },
+  {
+    "id": "77587219996672",
+    "key": "SpecialCustomer/deal_completed/2",
+    "en": "Hell yeah!",
+    "tr": "Tabii ya!"
+  }
+]

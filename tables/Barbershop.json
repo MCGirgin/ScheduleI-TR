@@ -1,0 +1,56 @@
+[
+  {
+    "id": "9549373440",
+    "key": "preview",
+    "en": "Preview",
+    "tr": "Önizleme"
+  },
+  {
+    "id": "490531184640",
+    "key": "owned",
+    "en": "Owned",
+    "tr": "Sahipsin"
+  },
+  {
+    "id": "835961479168",
+    "key": "barbershop",
+    "en": "Barbershop",
+    "tr": "Berber"
+  },
+  {
+    "id": "1718728253440",
+    "key": "category_hairstyle",
+    "en": "Hair Style",
+    "tr": "Saç Stili"
+  },
+  {
+    "id": "1768791465984",
+    "key": "category_facial_hair",
+    "en": "Facial Hair",
+    "tr": "Sakal ve Bıyık"
+  },
+  {
+    "id": "1800164859904",
+    "key": "category_hair_color",
+    "en": "Hair Color",
+    "tr": "Saç Rengi"
+  },
+  {
+    "id": "2103626948608",
+    "key": "hair_color_hue",
+    "en": "Hue",
+    "tr": "Ton"
+  },
+  {
+    "id": "2153413337088",
+    "key": "hair_color_saturation",
+    "en": "Saturation",
+    "tr": "Doygunluk"
+  },
+  {
+    "id": "2177295704064",
+    "key": "hair_color_brightness",
+    "en": "Brightness",
+    "tr": "Parlaklık"
+  }
+]

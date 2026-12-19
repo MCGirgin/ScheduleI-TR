@@ -1,0 +1,52 @@
+[
+  {
+    "id": "3299622912",
+    "key": "0",
+    "en": "You've finished a few deals and made some decent cash, but if you're looking to make real money, you'll need to expand your operations - more <h1>product</h> and more <h1>customers</h>.",
+    "tr": "Birkaç anlaşma tamamladın ve iyi para kazandın ama gerçekten büyük para kazanmak istiyorsan operasyonlarını genişletmen gerekecek - daha fazla <h1>ürün</h> ve daha fazla <h1>müşteri</h>.",
+    "tags": [
+      "<h1>",
+      "</h>",
+      "<h1>",
+      "</h>"
+    ]
+  },
+  {
+    "id": "3316400128",
+    "key": "1",
+    "en": "The best way to gain new customers is to give a <h1>free sample</h> to a friend of an existing customer.",
+    "tr": "Yeni müşteri kazanmanın en iyi yolu, mevcut bir müşterinin arkadaşına <h1>ücretsiz numune</h> vermektir.",
+    "tags": [
+      "<h1>",
+      "</h>"
+    ]
+  },
+  {
+    "id": "3316400129",
+    "key": "2",
+    "en": "You can view all potential customers on your <h1>map</h>. Grab some weed and give them a <h1>free sample</h>. With a bit of luck, they'll agree to become a customer.",
+    "tr": "Tüm potansiyel müşterileri <h1>haritanda</h> görebilirsin. Biraz ot al ve onlara <h1>ücretsiz numune</h> ver. Biraz şansla müşteri olmayı kabul ederler.",
+    "tags": [
+      "<h1>",
+      "</h>",
+      "<h1>",
+      "</h>"
+    ]
+  },
+  {
+    "id": "3316400130",
+    "key": "3",
+    "en": "To keep up with more customers, you'll need more product. The motel room isn't gonna cut it for much longer - time for an upgrade.",
+    "tr": "Daha fazla müşteriye yetişmek için daha fazla ürüne ihtiyacın olacak. Motel odası daha fazla idare etmeyecek - yükseltme vakti."
+  },
+  {
+    "id": "3316400131",
+    "key": "4",
+    "en": "There's a cheap room for sale above the Chinese restaurant just north of your motel room. Save <h1>$800</h>, then go ask about buying the room.",
+    "tr": "Motel odanın hemen kuzeyindeki Çin restoranının üstünde satılık ucuz bir oda var. <h1>800$</h> biriktir, sonra gidip odayı satın almayı sor.",
+    "tags": [
+      "<h1>",
+      "</h>"
+    ]
+  }
+]

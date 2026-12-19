@@ -1,0 +1,29 @@
+[
+  {
+    "id": "3752882176",
+    "key": "55dacc1b-a293-4758-a98b-f1a85c29c462",
+    "en": "Okay - which property should I transfer to?",
+    "tr": "Tamam - hangi mülke transfer olayım?"
+  },
+  {
+    "id": "3765465088",
+    "key": "23478a47-ecbd-4d4b-a7c8-95ed15575dac",
+    "en": "So you'd like to reassign me to {Location}? I'll go there as soon as I finish my current task.",
+    "tr": "Yani beni {Location} konumuna mı yeniden atamak istiyorsun? Mevcut görevimi bitirir bitirmez oraya gideceğim.",
+    "tags": [
+      "{Location}"
+    ]
+  },
+  {
+    "id": "3765465089",
+    "key": "23478a47-ecbd-4d4b-a7c8-95ed15575dac/d2676858-62ef-433c-95c5-38d6c8d196d1",
+    "en": "Yes",
+    "tr": "Evet"
+  },
+  {
+    "id": "3765465090",
+    "key": "23478a47-ecbd-4d4b-a7c8-95ed15575dac/57a45aa9-6c55-4cc0-a42b-a4bbdf9ff0d7",
+    "en": "Nevermind",
+    "tr": "Boş ver"
+  }
+]

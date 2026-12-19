@@ -1,0 +1,26 @@
+[
+  {
+    "id": "29988216832",
+    "key": "repaint_vehicle_title",
+    "en": "Repaint Vehicle",
+    "tr": "Aracı Boya"
+  },
+  {
+    "id": "2068378017792",
+    "key": "error_no_recent_vehicle",
+    "en": "No recently driven vehicle",
+    "tr": "Yakın zamanda sürülen araç yok"
+  },
+  {
+    "id": "2119305256960",
+    "key": "error_vehicle_occupied",
+    "en": "Vehicle is currently occupied",
+    "tr": "Araç şu anda kullanımda"
+  },
+  {
+    "id": "2168013709312",
+    "key": "error_vehicle_not_in_shop",
+    "en": "Vehicle must be parked inside the building",
+    "tr": "Araç binanın içine park edilmiş olmalı"
+  }
+]

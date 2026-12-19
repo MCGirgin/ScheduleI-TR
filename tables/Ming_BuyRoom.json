@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3807408128",
+    "key": "c1b8de72-7389-4c61-9fc7-2f4f1c1c4eed",
+    "en": "Oh yes very good! {Price} for room, yes?",
+    "tr": "Ah evet çok iyi! Oda için {Price}, tamam mı?",
+    "tags": [
+      "{Price}"
+    ]
+  },
+  {
+    "id": "3832573952",
+    "key": "c1b8de72-7389-4c61-9fc7-2f4f1c1c4eed/0a1619da-c09f-43f7-ab71-eef13ec19de2",
+    "en": "Deal {Price}",
+    "tr": "Anlaştık {Price}",
+    "tags": [
+      "{Price}"
+    ]
+  },
+  {
+    "id": "3832573953",
+    "key": "c1b8de72-7389-4c61-9fc7-2f4f1c1c4eed/05f194b5-182e-436e-95af-5f7e7e9d803f",
+    "en": "Nevermind",
+    "tr": "Boş ver"
+  },
+  {
+    "id": "3832573954",
+    "key": "db33d269-e40e-482f-b201-c6d5f658d766",
+    "en": "Thank you, very good! You can get to the room behind the restaurant, up the stairs.",
+    "tr": "Sağ ol, çok iyi! Restoranın arkasındaki odaya merdivenlerden çıkabilirsin."
+  }
+]

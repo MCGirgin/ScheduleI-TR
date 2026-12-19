@@ -1,0 +1,32 @@
+[
+  {
+    "id": "100171505664",
+    "key": "hostile",
+    "en": "Hostile",
+    "tr": "Düşmanca"
+  },
+  {
+    "id": "124385222656",
+    "key": "unfriendly",
+    "en": "Unfriendly",
+    "tr": "Dostça Değil"
+  },
+  {
+    "id": "152763883520",
+    "key": "neutral",
+    "en": "Neutral",
+    "tr": "Nötr"
+  },
+  {
+    "id": "170379960320",
+    "key": "friendly",
+    "en": "Friendly",
+    "tr": "Dost"
+  },
+  {
+    "id": "212494966784",
+    "key": "loyal",
+    "en": "Loyal",
+    "tr": "Sadık"
+  }
+]

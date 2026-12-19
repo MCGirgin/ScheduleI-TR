@@ -1,0 +1,14 @@
+[
+  {
+    "id": "145725841408",
+    "key": "ingredient_slots_label",
+    "en": "Ingredients",
+    "tr": "Malzemeler"
+  },
+  {
+    "id": "2219750449152",
+    "key": "insert_ingredients_and_select_recipe",
+    "en": "Insert ingredients and select a recipe",
+    "tr": "Malzemeleri koy ve bir tarif seç"
+  }
+]

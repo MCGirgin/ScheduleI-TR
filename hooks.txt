@@ -1,0 +1,176 @@
+// UnityEngine.Localization.Settings.LocalizationSettings
+class LocalizationSettings
+{
+    type#33345 m_AvailableLocales; // token=0x40001f0
+    type#36117 m_StringDatabase; // token=0x40001f2
+    type#6782 m_SelectedLocaleAsync; // token=0x40001f8
+    type#7037 m_SelectedLocaleChanged; // token=0x40001fa
+    type#25535 <IsChangingSelectedLocale>k__BackingField; // token=0x40001fb
+    type#36078 s_Instance; // token=0x40001fc
+    // property IsChangingSelectedLocale { get; set; } // token=0x17000121
+    // property HasSelectedLocaleChangedSubscribers { get; } // token=0x17000122
+    // property InitializationOperation { get; } // token=0x17000124
+    // property Instance { get; set; } // token=0x17000125
+    // property AvailableLocales { get; set; } // token=0x17000127
+    // property StringDatabase { get; set; } // token=0x17000129
+    // property SelectedLocale { get; set; } // token=0x1700012b
+    // property SelectedLocaleAsync { get; } // token=0x1700012c
+    internal System.Boolean get_IsChangingSelectedLocale(); // token=0x600056a
+    private System.Void set_IsChangingSelectedLocale(System.Boolean value); // token=0x600056b
+    internal System.Boolean get_HasSelectedLocaleChangedSubscribers(); // token=0x600056c
+    public System.Void add_OnSelectedLocaleChanged(type#5947 value); // token=0x600056d
+    public System.Void remove_OnSelectedLocaleChanged(type#5947 value); // token=0x600056e
+    public static type#6783 get_InitializationOperation(); // token=0x6000570
+    public static UnityEngine.Localization.Settings.LocalizationSettings get_Instance(); // token=0x6000571
+    public static System.Void set_Instance(UnityEngine.Localization.Settings.LocalizationSettings value); // token=0x6000572
+    public static UnityEngine.Localization.Settings.ILocalesProvider get_AvailableLocales(); // token=0x6000574
+    public static System.Void set_AvailableLocales(UnityEngine.Localization.Settings.ILocalesProvider value); // token=0x6000575
+    public static UnityEngine.Localization.Settings.LocalizedStringDatabase get_StringDatabase(); // token=0x6000578
+    public static System.Void set_StringDatabase(UnityEngine.Localization.Settings.LocalizedStringDatabase value); // token=0x6000579
+    public static UnityEngine.Localization.Locale get_SelectedLocale(); // token=0x600057b
+    public static System.Void set_SelectedLocale(UnityEngine.Localization.Locale value); // token=0x600057c
+    public static type#6781 get_SelectedLocaleAsync(); // token=0x600057d
+    public static System.Void add_SelectedLocaleChanged(type#5947 value); // token=0x600057e
+    public static System.Void remove_SelectedLocaleChanged(type#5947 value); // token=0x600057f
+    public virtual type#6783 GetInitializationOperation(); // token=0x6000588
+    public System.Void SetAvailableLocales(UnityEngine.Localization.Settings.ILocalesProvider available); // token=0x600058b
+    public virtual UnityEngine.Localization.Settings.ILocalesProvider GetAvailableLocales(); // token=0x600058c
+    public System.Void SetStringDatabase(UnityEngine.Localization.Settings.LocalizedStringDatabase database); // token=0x600058f
+    public virtual UnityEngine.Localization.Settings.LocalizedStringDatabase GetStringDatabase(); // token=0x6000590
+    private System.Collections.IEnumerator InitializeAndCallSelectedLocaleChangedCoroutine(UnityEngine.Localization.Locale locale); // token=0x6000594
+    private System.Void InvokeSelectedLocaleChanged(UnityEngine.Localization.Locale locale); // token=0x6000595
+    public System.Void SetSelectedLocale(UnityEngine.Localization.Locale locale); // token=0x6000598
+    public virtual type#6781 GetSelectedLocaleAsync(); // token=0x6000599
+    public virtual UnityEngine.Localization.Locale GetSelectedLocale(); // token=0x600059a
+    public static UnityEngine.Localization.Settings.LocalizationSettings GetInstanceDontCreateDefault(); // token=0x600059e
+    private type#6781 <GetSelectedLocaleAsync>b__84_0(UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle op); // token=0x60005a1
+}
+
+// UnityEngine.Localization.Settings.LocalizedStringDatabase
+class LocalizedStringDatabase
+{
+    type#36947 m_MissingTranslationState; // token=0x40001e2
+    type#54742 TranslationNotFound; // token=0x40001e3
+    type#43392 k_DefaultNoTranslationMessage; // token=0x40001e4
+    type#43368 m_NoTranslationFoundMessage; // token=0x40001e5
+    type#42596 m_SmartFormat; // token=0x40001e6
+    type#43477 m_MissingTranslationTable; // token=0x40001e7
+    // property NoTranslationFoundMessage { get; set; } // token=0x1700011b
+    // property MissingTranslationState { get; set; } // token=0x1700011c
+    // property SmartFormatter { get; set; } // token=0x1700011d
+    public System.Void add_TranslationNotFound(MissingTranslation value); // token=0x600053e
+    public System.Void remove_TranslationNotFound(MissingTranslation value); // token=0x600053f
+    public System.String get_NoTranslationFoundMessage(); // token=0x6000540
+    public System.Void set_NoTranslationFoundMessage(System.String value); // token=0x6000541
+    public UnityEngine.Localization.Settings.MissingTranslationBehavior get_MissingTranslationState(); // token=0x6000542
+    public System.Void set_MissingTranslationState(UnityEngine.Localization.Settings.MissingTranslationBehavior value); // token=0x6000543
+    public UnityEngine.Localization.SmartFormat.SmartFormatter get_SmartFormatter(); // token=0x6000544
+    public System.Void set_SmartFormatter(UnityEngine.Localization.SmartFormat.SmartFormatter value); // token=0x6000545
+    public type#6794 GetLocalizedStringAsync(UnityEngine.Localization.Tables.TableEntryReference tableEntryReference, type#36059 locale, type#30820 fallbackBehavior, type#22693 arguments); // token=0x6000546
+    public System.String GetLocalizedString(UnityEngine.Localization.Tables.TableEntryReference tableEntryReference, type#36059 locale, type#30820 fallbackBehavior, type#22693 arguments); // token=0x6000547
+    public type#6794 GetLocalizedStringAsync(UnityEngine.Localization.Tables.TableEntryReference tableEntryReference, type#12390 arguments, type#36059 locale, type#30820 fallbackBehavior); // token=0x6000548
+    public System.String GetLocalizedString(UnityEngine.Localization.Tables.TableEntryReference tableEntryReference, type#12390 arguments, type#36059 locale, type#30820 fallbackBehavior); // token=0x6000549
+    public virtual type#6794 GetLocalizedStringAsync(UnityEngine.Localization.Tables.TableReference tableReference, UnityEngine.Localization.Tables.TableEntryReference tableEntryReference, type#36059 locale, type#30820 fallbackBehavior, type#22693 arguments); // token=0x600054a
+    public virtual System.String GetLocalizedString(UnityEngine.Localization.Tables.TableReference tableReference, UnityEngine.Localization.Tables.TableEntryReference tableEntryReference, type#36059 locale, type#30820 fallbackBehavior, type#22693 arguments); // token=0x600054b
+    public virtual type#6794 GetLocalizedStringAsync(UnityEngine.Localization.Tables.TableReference tableReference, UnityEngine.Localization.Tables.TableEntryReference tableEntryReference, type#12390 arguments, type#36059 locale, type#30820 fallbackBehavior, type#33941 localVariables); // token=0x600054c
+    internal virtual type#6794 GetLocalizedStringAsyncInternal(UnityEngine.Localization.Tables.TableReference tableReference, UnityEngine.Localization.Tables.TableEntryReference tableEntryReference, type#12390 arguments, type#36059 locale, type#30820 fallbackBehavior, type#33941 localVariables, type#25560 autoRelease); // token=0x600054d
+    public virtual System.String GetLocalizedString(UnityEngine.Localization.Tables.TableReference tableReference, UnityEngine.Localization.Tables.TableEntryReference tableEntryReference, type#12390 arguments, type#36059 locale, type#30820 fallbackBehavior); // token=0x600054e
+    protected internal virtual System.String GenerateLocalizedString(UnityEngine.Localization.Tables.StringTable table, UnityEngine.Localization.Tables.StringTableEntry entry, UnityEngine.Localization.Tables.TableReference tableReference, UnityEngine.Localization.Tables.TableEntryReference tableEntryReference, UnityEngine.Localization.Locale locale, type#12390 arguments); // token=0x600054f
+    private UnityEngine.Localization.Tables.StringTable GetUntranslatedTextTempTable(UnityEngine.Localization.Tables.TableReference tableReference); // token=0x6000550
+    internal System.String ProcessUntranslatedText(System.String key, System.Int64 keyId, UnityEngine.Localization.Tables.TableReference tableReference, UnityEngine.Localization.Tables.StringTable table, UnityEngine.Localization.Locale locale); // token=0x6000551
+    public System.Void .ctor(); // token=0x6000552
+}
+
+// UnityEngine.Localization.Settings.LocalizedDatabase`2
+class LocalizedDatabase`2
+{
+    type#33848 m_CustomTableProvider; // token=0x40001d4
+    type#24675 m_PreloadOperationHandle; // token=0x40001d8
+    // property PreloadOperation { get; } // token=0x17000110
+    // property TableProvider { get; set; } // token=0x17000115
+    public virtual UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle get_PreloadOperation(); // token=0x6000514
+    public UnityEngine.Localization.Settings.ITableProvider get_TableProvider(); // token=0x600051a
+    public System.Void set_TableProvider(UnityEngine.Localization.Settings.ITableProvider value); // token=0x600051b
+    public virtual type#6707 GetTableAsync(UnityEngine.Localization.Tables.TableReference tableReference, type#36059 locale); // token=0x6000528
+    public virtual type#2963 GetTable(UnityEngine.Localization.Tables.TableReference tableReference, type#36059 locale); // token=0x6000529
+    public UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle PreloadTables(UnityEngine.Localization.Tables.TableReference tableReference, type#36059 locale); // token=0x600052a
+    public UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle PreloadTables(type#12416 tableReferences, type#36059 locale); // token=0x600052b
+    internal virtual type#16487 CreatePreloadTablesOperation(); // token=0x6000531
+    public virtual type#6764 GetTableEntryAsync(UnityEngine.Localization.Tables.TableReference tableReference, UnityEngine.Localization.Tables.TableEntryReference tableEntryReference, type#36059 locale, type#30820 fallbackBehavior); // token=0x6000532
+    public virtual type#17369 GetTableEntry(UnityEngine.Localization.Tables.TableReference tableReference, UnityEngine.Localization.Tables.TableEntryReference tableEntryReference, type#36059 locale, type#30820 fallbackBehavior); // token=0x6000533
+    public virtual System.Void ResetState(); // token=0x6000538
+}
+
+// UnityEngine.Localization.Locale
+class Locale
+{
+    type#36063 m_Identifier; // token=0x400000b
+    type#43368 m_LocaleName; // token=0x400000d
+    type#25535 m_UseCustomFormatter; // token=0x400000f
+    type#45487 m_SortOrder; // token=0x4000010
+    type#33131 m_Formatter; // token=0x4000011
+    // property Identifier { get; set; } // token=0x17000007
+    // property SortOrder { get; set; } // token=0x17000009
+    // property LocaleName { get; set; } // token=0x1700000a
+    // property UseCustomFormatter { get; set; } // token=0x1700000b
+    // property CustomFormatterCode { get; set; } // token=0x1700000c
+    // property Formatter { get; set; } // token=0x1700000d
+    public UnityEngine.Localization.LocaleIdentifier get_Identifier(); // token=0x6000031
+    public System.Void set_Identifier(UnityEngine.Localization.LocaleIdentifier value); // token=0x6000032
+    public System.UInt16 get_SortOrder(); // token=0x6000035
+    public System.Void set_SortOrder(System.UInt16 value); // token=0x6000036
+    public System.String get_LocaleName(); // token=0x6000037
+    public System.Void set_LocaleName(System.String value); // token=0x6000038
+    public System.Boolean get_UseCustomFormatter(); // token=0x600003b
+    public System.Void set_UseCustomFormatter(System.Boolean value); // token=0x600003c
+    public System.String get_CustomFormatterCode(); // token=0x600003d
+    public System.Void set_CustomFormatterCode(System.String value); // token=0x600003e
+    public virtual System.IFormatProvider get_Formatter(); // token=0x600003f
+    public virtual System.Void set_Formatter(System.IFormatProvider value); // token=0x6000040
+    internal static System.Globalization.CultureInfo GetFormatter(System.Boolean useCustom, UnityEngine.Localization.LocaleIdentifier localeIdentifier, System.String customCode); // token=0x6000041
+    public static UnityEngine.Localization.Locale CreateLocale(System.String code); // token=0x6000042
+    public static UnityEngine.Localization.Locale CreateLocale(UnityEngine.Localization.LocaleIdentifier identifier); // token=0x6000043
+    public static UnityEngine.Localization.Locale CreateLocale(UnityEngine.SystemLanguage language); // token=0x6000044
+    public static UnityEngine.Localization.Locale CreateLocale(System.Globalization.CultureInfo cultureInfo); // token=0x6000045
+}
+
+// ScheduleOne.Localization.LocalizationUtility
+class LocalizationUtility
+{
+    type#7925 XboxLocaleMap; // token=0x4004fd6
+    type#7925 SteamLocaleMap; // token=0x4004fd7
+    // property SourceLocale { get; } // token=0x17000ff0
+    public static UnityEngine.Localization.Locale get_SourceLocale(); // token=0x6007303
+    public static type#22612 GetSortedAvailableLocales(); // token=0x6007304
+    public static UnityEngine.Localization.Locale GetLocaleByID(System.String code); // token=0x6007305
+    public static UnityEngine.Localization.Locale GetUserDefaultLocale(); // token=0x6007306
+    private static System.Void .cctor(); // token=0x6007307
+}
+
+// ScheduleOne.UI.Settings.LanguageDropdown
+class LanguageDropdown
+{
+    type#22613 options; // token=0x40026ad
+    protected virtual System.Void Awake(); // token=0x6003447
+    protected virtual System.Void OnValueChanged(System.Int32 value); // token=0x6003448
+    public System.Void .ctor(); // token=0x6003449
+}
+
+// ScheduleOne.Localization.LocaleDropdown
+class LocaleDropdown
+{
+    type#29435 dropdown; // token=0x4004fca
+    private System.Collections.IEnumerator Start(); // token=0x60072e2
+    private static System.Void LocaleSelected(System.Int32 index); // token=0x60072e3
+    public System.Void .ctor(); // token=0x60072e4
+}
+
+// TMPro.TMP_FontAsset
+class TMP_FontAsset
+{
+    type#14755 m_FallbackFontAssetTable; // token=0x40001f2
+    type#14754 fallbackFontAssets; // token=0x40001ff
+    // property fallbackFontAssetTable { get; set; } // token=0x1700007a
+    public type#14753 get_fallbackFontAssetTable(); // token=0x600023f
+    public System.Void set_fallbackFontAssetTable(type#14753 value); // token=0x6000240
+}

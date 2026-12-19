@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1416390238208",
+    "key": "invalid_ingredient_warning",
+    "en": "Invalid ingredient",
+    "tr": "Geçersiz malzeme"
+  },
+  {
+    "id": "2230873743360",
+    "key": "instruction_collect_output",
+    "en": "Collect output",
+    "tr": "Çıktıyı topla"
+  },
+  {
+    "id": "2542485364736",
+    "key": "mixing_in_progress",
+    "en": "Mixing in progress...",
+    "tr": "Karıştırma sürüyor..."
+  },
+  {
+    "id": "2684974260224",
+    "key": "insert_items",
+    "en": "Insert product and ingredient",
+    "tr": "Ürün ve malzeme koy"
+  },
+  {
+    "id": "2890457407488",
+    "key": "unknown_output",
+    "en": "Unknown",
+    "tr": "Bilinmeyen"
+  }
+]

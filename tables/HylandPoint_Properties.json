@@ -1,0 +1,86 @@
+[
+  {
+    "id": "83524313088",
+    "key": "barn",
+    "en": "Barn",
+    "tr": "Ahır"
+  },
+  {
+    "id": "105657655296",
+    "key": "bungalow",
+    "en": "Bungalow",
+    "tr": "Bungalov"
+  },
+  {
+    "id": "146170437632",
+    "key": "carwash",
+    "en": "Car Wash",
+    "tr": "Oto Yıkama"
+  },
+  {
+    "id": "182321143808",
+    "key": "dockswarehouse",
+    "en": "Docks Warehouse",
+    "tr": "Liman Deposu"
+  },
+  {
+    "id": "495342051328",
+    "key": "hylandmedical",
+    "en": "Hyland Medical",
+    "tr": "Hyland Medical"
+  },
+  {
+    "id": "560970326016",
+    "key": "laundromat",
+    "en": "Laundromat",
+    "tr": "Çamaşırhane"
+  },
+  {
+    "id": "610173706240",
+    "key": "manor",
+    "en": "Hyland Manor",
+    "tr": "Hyland Malikanesi"
+  },
+  {
+    "id": "648304123904",
+    "key": "motelroom",
+    "en": "Motel Room",
+    "tr": "Motel Odası"
+  },
+  {
+    "id": "683196538880",
+    "key": "postoffice",
+    "en": "Post Office",
+    "tr": "Postane"
+  },
+  {
+    "id": "728776040448",
+    "key": "rv",
+    "en": "RV",
+    "tr": "Karavan"
+  },
+  {
+    "id": "766625439744",
+    "key": "seweroffice",
+    "en": "Sewer Office",
+    "tr": "Kanalizasyon Ofisi"
+  },
+  {
+    "id": "819322675200",
+    "key": "storageunit",
+    "en": "Storage Unit",
+    "tr": "Depolama Birimi"
+  },
+  {
+    "id": "854743572480",
+    "key": "sweatshop",
+    "en": "Sweatshop",
+    "tr": "Terhane"
+  },
+  {
+    "id": "1345812684800",
+    "key": "tacoticklers",
+    "en": "Taco Ticklers",
+    "tr": "Taco Ticklers"
+  }
+]

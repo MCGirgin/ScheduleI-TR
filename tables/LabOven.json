@@ -1,0 +1,50 @@
+[
+  {
+    "id": "249971073024",
+    "key": "collect",
+    "en": "Collect",
+    "tr": "Topla"
+  },
+  {
+    "id": "249971073025",
+    "key": "cooking_in_progress",
+    "en": "Cooking in progress...",
+    "tr": "Pişirme sürüyor..."
+  },
+  {
+    "id": "249971073026",
+    "key": "ready_to_collect_product",
+    "en": "Ready to collect product",
+    "tr": "Ürünü toplamaya hazır"
+  },
+  {
+    "id": "249971073027",
+    "key": "not_enough_space_in_output_slot",
+    "en": "Not enough space in output slot",
+    "tr": "Çıkış yuvasında yeterli yer yok"
+  },
+  {
+    "id": "249971073028",
+    "key": "ready_to_begin_cooking",
+    "en": "Ready to begin cooking",
+    "tr": "Pişirmeye başlamaya hazır"
+  },
+  {
+    "id": "249971073029",
+    "key": "ingredient_is_not_cookable",
+    "en": "Item is not cookable",
+    "tr": "Eşya pişirilebilir değil"
+  },
+  {
+    "id": "249971073030",
+    "key": "place_cookable_item_in_ingredient_slot",
+    "en": "Place cookable item in ingredient slot",
+    "tr": "Pişirilebilir eşyayı malzeme yuvasına koy"
+  },
+  {
+    "id": "2972527353856",
+    "key": "ingredient_slot_label",
+    "en": "Ingredient",
+    "tr": "Malzeme"
+  }
+]

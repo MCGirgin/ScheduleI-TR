@@ -1,0 +1,458 @@
+[
+  {
+    "id": "1290674364416",
+    "key": "RandomFirstPhrase.0",
+    "en": "Aspen",
+    "tr": "Aspen"
+  },
+  {
+    "id": "1290707918848",
+    "key": "RandomFirstPhrase.1",
+    "en": "Tokyo",
+    "tr": "Tokyo"
+  },
+  {
+    "id": "1290707918849",
+    "key": "RandomFirstPhrase.2",
+    "en": "California",
+    "tr": "Kaliforniya"
+  },
+  {
+    "id": "1290707918850",
+    "key": "RandomFirstPhrase.3",
+    "en": "Super",
+    "tr": "Süper"
+  },
+  {
+    "id": "1290707918851",
+    "key": "RandomFirstPhrase.4",
+    "en": "Mega",
+    "tr": "Mega"
+  },
+  {
+    "id": "1290707918852",
+    "key": "RandomFirstPhrase.5",
+    "en": "LA",
+    "tr": "LA"
+  },
+  {
+    "id": "1290707918853",
+    "key": "RandomFirstPhrase.6",
+    "en": "Granddaddy",
+    "tr": "Dede"
+  },
+  {
+    "id": "1290707918854",
+    "key": "RandomFirstPhrase.7",
+    "en": "OG",
+    "tr": "OG"
+  },
+  {
+    "id": "1290707918855",
+    "key": "RandomFirstPhrase.8",
+    "en": "White",
+    "tr": "Beyaz"
+  },
+  {
+    "id": "1290707918856",
+    "key": "RandomFirstPhrase.9",
+    "en": "Dark",
+    "tr": "Kara"
+  },
+  {
+    "id": "1290707918857",
+    "key": "RandomFirstPhrase.10",
+    "en": "Sweet",
+    "tr": "Tatlı"
+  },
+  {
+    "id": "1290707918858",
+    "key": "RandomFirstPhrase.11",
+    "en": "Island",
+    "tr": "Ada"
+  },
+  {
+    "id": "1290707918859",
+    "key": "RandomFirstPhrase.12",
+    "en": "Miracle",
+    "tr": "Mucize"
+  },
+  {
+    "id": "1290707918860",
+    "key": "RandomFirstPhrase.13",
+    "en": "Death",
+    "tr": "Ölüm"
+  },
+  {
+    "id": "1290707918861",
+    "key": "RandomFirstPhrase.14",
+    "en": "Pink",
+    "tr": "Pembe"
+  },
+  {
+    "id": "1290707918862",
+    "key": "RandomFirstPhrase.15",
+    "en": "Bio",
+    "tr": "Bio"
+  },
+  {
+    "id": "1290707918863",
+    "key": "RandomFirstPhrase.16",
+    "en": "Girl Scout",
+    "tr": "Kız İzci"
+  },
+  {
+    "id": "1290707918864",
+    "key": "RandomFirstPhrase.17",
+    "en": "Gorilla",
+    "tr": "Goril"
+  },
+  {
+    "id": "1290707918865",
+    "key": "RandomFirstPhrase.18",
+    "en": "Fruity",
+    "tr": "Meyveli"
+  },
+  {
+    "id": "1290707918866",
+    "key": "RandomFirstPhrase.19",
+    "en": "Wedding",
+    "tr": "Düğün"
+  },
+  {
+    "id": "1290707918867",
+    "key": "RandomFirstPhrase.20",
+    "en": "Strawberry",
+    "tr": "Çilek"
+  },
+  {
+    "id": "1290707918868",
+    "key": "RandomFirstPhrase.21",
+    "en": "Banana",
+    "tr": "Muz"
+  },
+  {
+    "id": "1290707918869",
+    "key": "RandomFirstPhrase.22",
+    "en": "Ice Cream",
+    "tr": "Dondurma"
+  },
+  {
+    "id": "1290707918870",
+    "key": "RandomFirstPhrase.23",
+    "en": "Purple",
+    "tr": "Mor"
+  },
+  {
+    "id": "1290707918871",
+    "key": "RandomFirstPhrase.24",
+    "en": "Afghan",
+    "tr": "Afgan"
+  },
+  {
+    "id": "1290707918872",
+    "key": "RandomFirstPhrase.25",
+    "en": "Nightmare",
+    "tr": "Kabus"
+  },
+  {
+    "id": "1290707918873",
+    "key": "RandomFirstPhrase.26",
+    "en": "Dream",
+    "tr": "Rüya"
+  },
+  {
+    "id": "1290707918874",
+    "key": "RandomFirstPhrase.27",
+    "en": "Ultra",
+    "tr": "Ultra"
+  },
+  {
+    "id": "1290707918875",
+    "key": "RandomFirstPhrase.28",
+    "en": "Sexy",
+    "tr": "Seksi"
+  },
+  {
+    "id": "1290707918876",
+    "key": "RandomFirstPhrase.29",
+    "en": "Hairy",
+    "tr": "Kıllı"
+  },
+  {
+    "id": "1290707918877",
+    "key": "RandomFirstPhrase.30",
+    "en": "Shiny",
+    "tr": "Parlak"
+  },
+  {
+    "id": "1290707918878",
+    "key": "RandomFirstPhrase.31",
+    "en": "Big",
+    "tr": "Koca"
+  },
+  {
+    "id": "1290707918879",
+    "key": "RandomFirstPhrase.32",
+    "en": "Fat",
+    "tr": "Şişko"
+  },
+  {
+    "id": "1290707918880",
+    "key": "RandomFirstPhrase.33",
+    "en": "Thick",
+    "tr": "Kalın"
+  },
+  {
+    "id": "1290707918881",
+    "key": "RandomFirstPhrase.34",
+    "en": "Extreme",
+    "tr": "Ekstrem"
+  },
+  {
+    "id": "1290707918882",
+    "key": "RandomFirstPhrase.35",
+    "en": "Stinky",
+    "tr": "Leş"
+  },
+  {
+    "id": "1290707918883",
+    "key": "RandomFirstPhrase.36",
+    "en": "Slimy",
+    "tr": "Sümüklü"
+  },
+  {
+    "id": "1345250648064",
+    "key": "RandomSecondPhrase.0",
+    "en": "Death",
+    "tr": "Ölüm"
+  },
+  {
+    "id": "1345250648065",
+    "key": "RandomSecondPhrase.1",
+    "en": "Balls",
+    "tr": "Taşak"
+  },
+  {
+    "id": "1345250648066",
+    "key": "RandomSecondPhrase.2",
+    "en": "Crystal",
+    "tr": "Kristal"
+  },
+  {
+    "id": "1345250648067",
+    "key": "RandomSecondPhrase.3",
+    "en": "Puke",
+    "tr": "Kusmuk"
+  },
+  {
+    "id": "1345250648068",
+    "key": "RandomSecondPhrase.4",
+    "en": "Stink",
+    "tr": "Koku"
+  },
+  {
+    "id": "1345250648069",
+    "key": "RandomSecondPhrase.5",
+    "en": "Cock",
+    "tr": "Sik"
+  },
+  {
+    "id": "1345250648070",
+    "key": "RandomSecondPhrase.6",
+    "en": "Cookies",
+    "tr": "Kurabiye"
+  },
+  {
+    "id": "1345250648071",
+    "key": "RandomSecondPhrase.7",
+    "en": "Haze",
+    "tr": "Sis"
+  },
+  {
+    "id": "1345250648072",
+    "key": "RandomSecondPhrase.8",
+    "en": "Punch",
+    "tr": "Yumruk"
+  },
+  {
+    "id": "1345250648073",
+    "key": "RandomSecondPhrase.9",
+    "en": "Gold",
+    "tr": "Altın"
+  },
+  {
+    "id": "1345250648074",
+    "key": "RandomSecondPhrase.10",
+    "en": "Cheese",
+    "tr": "Peynir"
+  },
+  {
+    "id": "1345250648075",
+    "key": "RandomSecondPhrase.11",
+    "en": "Diesel",
+    "tr": "Dizel"
+  },
+  {
+    "id": "1345250648076",
+    "key": "RandomSecondPhrase.12",
+    "en": "Bud",
+    "tr": "Gonca"
+  },
+  {
+    "id": "1345250648077",
+    "key": "RandomSecondPhrase.13",
+    "en": "Thunderfuck",
+    "tr": "Şimşek Sikici"
+  },
+  {
+    "id": "1345250648078",
+    "key": "RandomSecondPhrase.14",
+    "en": "Ghost",
+    "tr": "Hayalet"
+  },
+  {
+    "id": "1345250648079",
+    "key": "RandomSecondPhrase.15",
+    "en": "Dick",
+    "tr": "Yarrak"
+  },
+  {
+    "id": "1345250648080",
+    "key": "RandomSecondPhrase.16",
+    "en": "Cake",
+    "tr": "Pasta"
+  },
+  {
+    "id": "1345250648081",
+    "key": "RandomSecondPhrase.17",
+    "en": "Diamond",
+    "tr": "Elmas"
+  },
+  {
+    "id": "1345250648082",
+    "key": "RandomSecondPhrase.18",
+    "en": "Balls",
+    "tr": "Taşak"
+  },
+  {
+    "id": "1345250648083",
+    "key": "RandomSecondPhrase.19",
+    "en": "Urkle",
+    "tr": "Urkle"
+  },
+  {
+    "id": "1345250648084",
+    "key": "RandomSecondPhrase.20",
+    "en": "Durkle",
+    "tr": "Durkle"
+  },
+  {
+    "id": "1345250648085",
+    "key": "RandomSecondPhrase.21",
+    "en": "Monkey",
+    "tr": "Maymun"
+  },
+  {
+    "id": "1345250648086",
+    "key": "RandomSecondPhrase.22",
+    "en": "Piss",
+    "tr": "Çiş"
+  },
+  {
+    "id": "1345250648087",
+    "key": "RandomSecondPhrase.23",
+    "en": "Fuel",
+    "tr": "Yakıt"
+  },
+  {
+    "id": "1345250648088",
+    "key": "RandomSecondPhrase.24",
+    "en": "Rhino",
+    "tr": "Gergedan"
+  },
+  {
+    "id": "1345250648089",
+    "key": "RandomSecondPhrase.25",
+    "en": "McLovin",
+    "tr": "McLovin"
+  },
+  {
+    "id": "1345250648090",
+    "key": "RandomSecondPhrase.26",
+    "en": "Assblaster",
+    "tr": "Göt Patlatıcı"
+  },
+  {
+    "id": "1345250648091",
+    "key": "RandomSecondPhrase.27",
+    "en": "Express",
+    "tr": "Ekspres"
+  },
+  {
+    "id": "1345250648092",
+    "key": "RandomSecondPhrase.28",
+    "en": "Mint",
+    "tr": "Nane"
+  },
+  {
+    "id": "1345250648093",
+    "key": "RandomSecondPhrase.29",
+    "en": "Crack",
+    "tr": "Krak"
+  },
+  {
+    "id": "1345250648094",
+    "key": "RandomSecondPhrase.30",
+    "en": "Ass",
+    "tr": "Göt"
+  },
+  {
+    "id": "1345250648095",
+    "key": "RandomSecondPhrase.31",
+    "en": "Fruit",
+    "tr": "Meyve"
+  },
+  {
+    "id": "1345250648096",
+    "key": "RandomSecondPhrase.32",
+    "en": "Shart",
+    "tr": "Sıçırtı"
+  },
+  {
+    "id": "1345250648097",
+    "key": "RandomSecondPhrase.33",
+    "en": "Smegma",
+    "tr": "Sümük"
+  },
+  {
+    "id": "1345250648098",
+    "key": "RandomSecondPhrase.34",
+    "en": "Splooge",
+    "tr": "Fışkırtı"
+  },
+  {
+    "id": "1345250648099",
+    "key": "RandomSecondPhrase.35",
+    "en": "Cum",
+    "tr": "Döl"
+  },
+  {
+    "id": "1345250648100",
+    "key": "RandomSecondPhrase.36",
+    "en": "Queef",
+    "tr": "Am Yeli"
+  },
+  {
+    "id": "1345250648101",
+    "key": "RandomSecondPhrase.37",
+    "en": "Grool",
+    "tr": "Am Suyu"
+  },
+  {
+    "id": "1345250648102",
+    "key": "RandomSecondPhrase.38",
+    "en": "Slime",
+    "tr": "Balçık"
+  }
+]

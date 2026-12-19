@@ -1,0 +1,122 @@
+[
+  {
+    "id": "10899939328",
+    "key": "today",
+    "en": "Today",
+    "tr": "Bugün"
+  },
+  {
+    "id": "33364631552",
+    "key": "yesterday",
+    "en": "Yesterday",
+    "tr": "Dün"
+  },
+  {
+    "id": "72342298624",
+    "key": "more_year_ago",
+    "en": "More than a year ago",
+    "tr": "Bir yıldan uzun süre önce"
+  },
+  {
+    "id": "393776979968",
+    "key": "days_ago",
+    "en": "{Count} days ago",
+    "tr": "{Count} gün önce",
+    "tags": [
+      "{Count}"
+    ]
+  },
+  {
+    "id": "66843564826624",
+    "key": "monday",
+    "en": "Monday",
+    "tr": "Pazartesi"
+  },
+  {
+    "id": "66918496067584",
+    "key": "tuesday",
+    "en": "Tuesday",
+    "tr": "Salı"
+  },
+  {
+    "id": "66938792304640",
+    "key": "wednesday",
+    "en": "Wednesday",
+    "tr": "Çarşamba"
+  },
+  {
+    "id": "66968173404160",
+    "key": "thursday",
+    "en": "Thursday",
+    "tr": "Perşembe"
+  },
+  {
+    "id": "66996170383360",
+    "key": "friday",
+    "en": "Friday",
+    "tr": "Cuma"
+  },
+  {
+    "id": "67021340401664",
+    "key": "saturday",
+    "en": "Saturday",
+    "tr": "Cumartesi"
+  },
+  {
+    "id": "67051606499328",
+    "key": "sunday",
+    "en": "Sunday",
+    "tr": "Pazar"
+  },
+  {
+    "id": "1080010139004928",
+    "key": "deal_window_morning",
+    "en": "Morning",
+    "tr": "Sabah"
+  },
+  {
+    "id": "1080149306011648",
+    "key": "deal_window_afternoon",
+    "en": "Afternoon",
+    "tr": "Öğleden Sonra"
+  },
+  {
+    "id": "1080166745927680",
+    "key": "deal_window_night",
+    "en": "Night",
+    "tr": "Gece"
+  },
+  {
+    "id": "1080187415457792",
+    "key": "deal_window_late_night",
+    "en": "Late Night",
+    "tr": "Gece Geç Saatler"
+  },
+  {
+    "id": "2593353332940800",
+    "key": "end_of_day_hint",
+    "en": "It is {EndOfDayTime} - go to sleep to progress to tomorrow",
+    "tr": "Saat {EndOfDayTime} - ertesi güne geçmek için uyu",
+    "tags": [
+      "{EndOfDayTime}"
+    ]
+  },
+  {
+    "id": "5929899905769472",
+    "key": "time_before_noon",
+    "en": "{Time} AM",
+    "tr": "{Time} ÖÖ",
+    "tags": [
+      "{Time}"
+    ]
+  },
+  {
+    "id": "5929943404896256",
+    "key": "time_after_noon",
+    "en": "{Time} PM",
+    "tr": "{Time} ÖS",
+    "tags": [
+      "{Time}"
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "25798107136",
+    "key": "death_screen_title",
+    "en": "End of the line",
+    "tr": "Yolun Sonu"
+  },
+  {
+    "id": "183961116672",
+    "key": "button_respawn",
+    "en": "Respawn",
+    "tr": "Yeniden Doğ"
+  },
+  {
+    "id": "213375770624",
+    "key": "button_load_last_save",
+    "en": "Load Last Save",
+    "tr": "Son Kaydı Yükle"
+  },
+  {
+    "id": "1089335189504",
+    "key": "100",
+    "en": "$100",
+    "tr": "$100"
+  }
+]

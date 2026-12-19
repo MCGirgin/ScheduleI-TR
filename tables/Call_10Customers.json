@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3287040000",
+    "key": "0",
+    "en": "You've got a decent base of operations and a growing customer base. You'll be pulling in some proper cash now, but you'll need help to manage all your customers.",
+    "tr": "İyi bir operasyon üssün ve büyüyen bir müşteri tabanın var. Artık ciddi para kazanacaksın ama tüm müşterilerini yönetmek için yardıma ihtiyacın olacak."
+  },
+  {
+    "id": "3303817216",
+    "key": "1",
+    "en": "Time to think about recruiting a <h1>dealer</h>. There's a guy... hmm... <h1>Benji Coleman</h> his name is, I think. He'll be the first dealer you can work with.",
+    "tr": "Bir <h1>satıcı</h> işe almayı düşünme vakti. Bir adam var... hmm... adı <h1>Benji Coleman</h>, sanırım. Çalışabileceğin ilk satıcı o olacak.",
+    "tags": [
+      "<h1>",
+      "</h>",
+      "<h1>",
+      "</h>"
+    ]
+  },
+  {
+    "id": "3303817217",
+    "key": "2",
+    "en": "You won't be able to hire a dealer until one of their friends has recommended you. Benji is friends with <h1>Chloe, Beth,</h> and <h1>Ludwig</h>. Focus on selling to them until one of them recommends you.",
+    "tr": "Bir satıcının arkadaşlarından biri seni önermeden onu işe alamazsın. Benji'nin arkadaşları <h1>Chloe, Beth,</h> ve <h1>Ludwig</h>. Biri seni önerene kadar onlara satış yapmaya odaklan.",
+    "tags": [
+      "<h1>",
+      "</h>",
+      "<h1>",
+      "</h>"
+    ]
+  }
+]

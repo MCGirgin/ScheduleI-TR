@@ -1,0 +1,62 @@
+[
+  {
+    "id": "13580136448",
+    "key": "feet",
+    "en": "Feet",
+    "tr": "Ayaklar"
+  },
+  {
+    "id": "25181581312",
+    "key": "bottom",
+    "en": "Bottom",
+    "tr": "Alt"
+  },
+  {
+    "id": "49839894528",
+    "key": "waist",
+    "en": "Waist",
+    "tr": "Bel"
+  },
+  {
+    "id": "71662858240",
+    "key": "top",
+    "en": "Top",
+    "tr": "Üst"
+  },
+  {
+    "id": "96530886656",
+    "key": "outerwear",
+    "en": "Outerwear",
+    "tr": "Dış Giyim"
+  },
+  {
+    "id": "125123457024",
+    "key": "hands",
+    "en": "Hands",
+    "tr": "Eller"
+  },
+  {
+    "id": "152470319104",
+    "key": "neck",
+    "en": "Neck",
+    "tr": "Boyun"
+  },
+  {
+    "id": "173106294784",
+    "key": "head",
+    "en": "Head",
+    "tr": "Baş"
+  },
+  {
+    "id": "188641996800",
+    "key": "wrist",
+    "en": "Wrist",
+    "tr": "Bilek"
+  },
+  {
+    "id": "747642056704",
+    "key": "eyes",
+    "en": "Eyes",
+    "tr": "Gözler"
+  }
+]

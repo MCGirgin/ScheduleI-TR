@@ -1,0 +1,50 @@
+[
+  {
+    "id": "67627900928",
+    "key": "hotbox.Name",
+    "en": "Hotbox",
+    "tr": "Hotbox"
+  },
+  {
+    "id": "164298219520",
+    "key": "cheetah.Name",
+    "en": "Cheetah",
+    "tr": "Cheetah"
+  },
+  {
+    "id": "242773647360",
+    "key": "dinkler.Name",
+    "en": "Dinkler",
+    "tr": "Dinkler"
+  },
+  {
+    "id": "341130076160",
+    "key": "hounddog.Name",
+    "en": "Hounddog",
+    "tr": "Hounddog"
+  },
+  {
+    "id": "375900856320",
+    "key": "shitbox.Name",
+    "en": "Shitbox",
+    "tr": "Shitbox"
+  },
+  {
+    "id": "534240026624",
+    "key": "bruiser.Name",
+    "en": "Bruiser",
+    "tr": "Bruiser"
+  },
+  {
+    "id": "644323729408",
+    "key": "veeper.Name",
+    "en": "Veeper",
+    "tr": "Veeper"
+  },
+  {
+    "id": "1321577996288",
+    "key": "flatbed.Name",
+    "en": "Flatbed Truck",
+    "tr": "Flatbed Kamyonet"
+  }
+]

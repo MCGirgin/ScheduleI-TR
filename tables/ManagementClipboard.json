@@ -1,0 +1,119 @@
+[
+  {
+    "id": "31057764352",
+    "key": "botanist_supplies_hint",
+    "en": "The botanist will retrieve any required items (soil, seeds, additives, etc) from here.",
+    "tr": "Botanikçi ihtiyaç duyduğu tüm eşyaları (toprak, tohum, katkı maddeleri vb.) buradan alır."
+  },
+  {
+    "id": "3461130215424",
+    "key": "handler_move_items_hint",
+    "en": "The handler will try to move items from each source object to its corresponding destination.",
+    "tr": "Taşıyıcı, eşyaları her kaynak nesneden ilgili hedefine taşımaya çalışır."
+  },
+  {
+    "id": "5269152063488",
+    "key": "station_destination_hint",
+    "en": "Output items will be moved here by the assigned employee.",
+    "tr": "Çıktı eşyaları atanmış çalışan tarafından buraya taşınır."
+  },
+  {
+    "id": "7181247176704",
+    "key": "harvest_destination_hint",
+    "en": "Harvested items will be moved here.",
+    "tr": "Hasat edilen eşyalar buraya taşınır."
+  },
+  {
+    "id": "1059783296671744",
+    "key": "drying_rack_quality_hint",
+    "en": "The assigned botanist will remove items from the rack once they reach this quality.",
+    "tr": "Atanmış botanikçi, eşyalar bu kaliteye ulaştığında onları raftan alır."
+  },
+  {
+    "id": "1059943158374400",
+    "key": "drying_rack_limit_hint",
+    "en": "The minimum number of buds/leaves for the assigned botanist to begin the drying process.",
+    "tr": "Atanmış botanikçinin kurutma işlemine başlaması için gereken minimum tomurcuk/yaprak sayısı."
+  },
+  {
+    "id": "1060446495825920",
+    "key": "mixing_station_limit_hint",
+    "en": "The minimum number of items for the assigned chemist to begin the mixing process.",
+    "tr": "Atanmış kimyagerin karıştırma işlemine başlaması için gereken minimum eşya sayısı."
+  },
+  {
+    "id": "3251714558779392",
+    "key": "all_selected",
+    "en": "All",
+    "tr": "Tümü"
+  },
+  {
+    "id": "3251746800394240",
+    "key": "none_selected",
+    "en": "None",
+    "tr": "Hiçbiri"
+  },
+  {
+    "id": "3252372104011776",
+    "key": "mixed_selection",
+    "en": "Mixed",
+    "tr": "Karışık"
+  },
+  {
+    "id": "3255412928274432",
+    "key": "select_route_source",
+    "en": "Select Source",
+    "tr": "Kaynak Seç"
+  },
+  {
+    "id": "3255472848101376",
+    "key": "select_route_destination",
+    "en": "Select Destination",
+    "tr": "Hedef Seç"
+  },
+  {
+    "id": "3255534697308160",
+    "key": "source_destination_equal_warning",
+    "en": "Source and destination can't be the same object",
+    "tr": "Kaynak ve hedef aynı nesne olamaz"
+  },
+  {
+    "id": "3258921492930560",
+    "key": "invalid_object_type",
+    "en": "Invalid type",
+    "tr": "Geçersiz tür"
+  },
+  {
+    "id": "3262244304445440",
+    "key": "action_manage_entity",
+    "en": "Manage {EntityName}",
+    "tr": "{EntityName} Yönet",
+    "tags": [
+      "{EntityName}"
+    ]
+  },
+  {
+    "id": "3263451458691072",
+    "key": "rename",
+    "en": "Rename",
+    "tr": "Yeniden Adlandır"
+  },
+  {
+    "id": "3266733577068544",
+    "key": "route_source",
+    "en": "Source",
+    "tr": "Kaynak"
+  },
+  {
+    "id": "3266753416126464",
+    "key": "route_destination",
+    "en": "Destination",
+    "tr": "Hedef"
+  },
+  {
+    "id": "3310904111259648",
+    "key": "cant_multi_edit_different_types",
+    "en": "Can't edit multiple objects if they aren't the same type",
+    "tr": "Aynı türde olmayan birden fazla nesne düzenlenemez"
+  }
+]

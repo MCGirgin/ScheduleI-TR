@@ -1,0 +1,140 @@
+[
+  {
+    "id": "49697251328",
+    "key": "offer_price/0",
+    "en": "Best I can do is {Amount}",
+    "tr": "Yapabileceğim en iyi şey {Amount}",
+    "tags": [
+      "{Amount}"
+    ]
+  },
+  {
+    "id": "212469800960",
+    "key": "offer_price/1",
+    "en": "How does {Amount} sound?",
+    "tr": "{Amount} nasıl?",
+    "tags": [
+      "{Amount}"
+    ]
+  },
+  {
+    "id": "215913324544",
+    "key": "offer_price/2",
+    "en": "Let's call it {Amount}. Deal?",
+    "tr": "{Amount} diyelim. Anlaştık mı?",
+    "tags": [
+      "{Amount}"
+    ]
+  },
+  {
+    "id": "219688198144",
+    "key": "offer_price/3",
+    "en": "I can give you {Amount}",
+    "tr": "Sana {Amount} verebilirim",
+    "tags": [
+      "{Amount}"
+    ]
+  },
+  {
+    "id": "559527485440",
+    "key": "offer_think/0",
+    "en": "Hmm...",
+    "tr": "Hmm..."
+  },
+  {
+    "id": "582382247936",
+    "key": "offer_think/1",
+    "en": "Let me think...",
+    "tr": "Bir düşüneyim..."
+  },
+  {
+    "id": "639894544384",
+    "key": "offer_accept/0",
+    "en": "Yeah, alright. You drive a hard bargain, buddy.",
+    "tr": "Evet, pekala. Zorlu bir pazarlıkçısın, dostum."
+  },
+  {
+    "id": "694319833088",
+    "key": "offer_accept/1",
+    "en": "Yeah alright. I suppose I can do that.",
+    "tr": "Evet pekala. Sanırım bunu yapabilirim."
+  },
+  {
+    "id": "706130993152",
+    "key": "offer_accept/2",
+    "en": "Okay - you caught me in a generous mood.",
+    "tr": "Tamam - beni cömert bir günümde yakaladın."
+  },
+  {
+    "id": "714821591040",
+    "key": "offer_accept/3",
+    "en": "I can do that.",
+    "tr": "Bunu yapabilirim."
+  },
+  {
+    "id": "911085658112",
+    "key": "offer_reject/0",
+    "en": "No can do.",
+    "tr": "Olmaz."
+  },
+  {
+    "id": "1003175796736",
+    "key": "offer_reject/1",
+    "en": "That's a negative, partner.",
+    "tr": "Cevap hayır, ortak."
+  },
+  {
+    "id": "1012537483264",
+    "key": "offer_reject/2",
+    "en": "Nah, too high.",
+    "tr": "Yok, çok yüksek."
+  },
+  {
+    "id": "1032670142464",
+    "key": "offer_reject/3",
+    "en": "Nope.",
+    "tr": "Yok."
+  },
+  {
+    "id": "1134440734720",
+    "key": "offer_finalized/0",
+    "en": "Good doin' business with ya.",
+    "tr": "Seninle iş yapmak güzeldi."
+  },
+  {
+    "id": "1208449228800",
+    "key": "offer_finalized/1",
+    "en": "That's a deal. Thanks, partner.",
+    "tr": "Anlaştık. Sağ ol, ortak."
+  },
+  {
+    "id": "1244402802688",
+    "key": "offer_finalized/2",
+    "en": "Deal. See ya next time, buddy.",
+    "tr": "Anlaştık. Sonra görüşürüz, dostum."
+  },
+  {
+    "id": "1510409756672",
+    "key": "offer_angered/0",
+    "en": "Quit wasting my time!",
+    "tr": "Vaktimi harcamayı bırak!"
+  },
+  {
+    "id": "1584611188736",
+    "key": "offer_angered/1",
+    "en": "Son of a bitch!",
+    "tr": "Orospu çocuğu!"
+  },
+  {
+    "id": "1592718778368",
+    "key": "offer_angered/2",
+    "en": "I'm done with you!",
+    "tr": "Seninle işim bitti!"
+  },
+  {
+    "id": "12688842287996928",
+    "key": "work_greeting",
+    "en": "Howdy, buddy. You need somethin'?",
+    "tr": "Selam dostum. Bir şeye mi ihtiyacın var?"
+  }
+]

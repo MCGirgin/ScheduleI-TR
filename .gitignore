@@ -1,0 +1,24 @@
+# Derleme / paketleme çıktıları
+bin/
+obj/
+publish/
+node_modules/
+
+# Ağır kurulum payload'ları (GitHub Releases üzerinden dağıtılır)
+installer/payload/*.exe
+installer/payload/*.zip
+installer/payload/*.dll
+
+# Editör / IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# İşletim sistemi karmaşası
+Thumbs.db
+desktop.ini
+.DS_Store
+
+AGENTS.md

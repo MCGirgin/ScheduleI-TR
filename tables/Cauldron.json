@@ -1,0 +1,12 @@
+[
+  {
+    "id": "313904848897",
+    "key": "insert_items",
+    "en": "Insert {Item1} and {Item2}",
+    "tr": "{Item1} ve {Item2} koy",
+    "tags": [
+      "{Item1}",
+      "{Item2}"
+    ]
+  }
+]

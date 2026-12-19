@@ -1,0 +1,35 @@
+[
+  {
+    "id": "3857739776",
+    "key": "960310e0-ba26-4ed8-96b4-f0d243ee8b7c",
+    "en": "I can do that, but digging holes on other people's property isn't exactly legal. That sort of job is gonna cost a premium.",
+    "tr": "Yapabilirim ama başkasının mülkünde çukur kazmak pek yasal değil. O tür bir iş yüksek ücret ister."
+  },
+  {
+    "id": "3878711296",
+    "key": "627da429-4e8d-4331-a94b-be9f313cec20",
+    "en": "Let's say {DigPrice} in cash, and I can get it done for you overnight.",
+    "tr": "Diyelim {DigPrice} nakit, bir gecede hallederim.",
+    "tags": [
+      "{DigPrice}"
+    ]
+  },
+  {
+    "id": "3878711297",
+    "key": "627da429-4e8d-4331-a94b-be9f313cec20/f789f8b3-bc02-422b-9a60-076270b6111f",
+    "en": "Done",
+    "tr": "Tamam"
+  },
+  {
+    "id": "3878711298",
+    "key": "627da429-4e8d-4331-a94b-be9f313cec20/e64867b8-8744-496a-8db1-54717d6975e4",
+    "en": "Nevermind",
+    "tr": "Boş ver"
+  },
+  {
+    "id": "3878711299",
+    "key": "9200907e-5a69-4d10-a104-f4916d0cf8cd",
+    "en": "Thank you - I'll get to work tonight. It should be done by tomorrow morning.",
+    "tr": "Sağ ol - bu gece işe koyulurum. Yarın sabaha biter."
+  }
+]

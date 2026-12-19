@@ -1,0 +1,41 @@
+[
+  {
+    "id": "12107898880",
+    "key": "pause_menu_title",
+    "en": "Paused",
+    "tr": "Duraklatıldı"
+  },
+  {
+    "id": "49785331712",
+    "key": "button_resume_game",
+    "en": "Resume",
+    "tr": "Devam Et"
+  },
+  {
+    "id": "113236762624",
+    "key": "button_im_stuck",
+    "en": "I'm Stuck",
+    "tr": "Takıldım"
+  },
+  {
+    "id": "215284178944",
+    "key": "button_open_report_tool",
+    "en": "Bug Report/Feedback",
+    "tr": "Hata Bildirimi / Geri Bildirim"
+  },
+  {
+    "id": "323560136704",
+    "key": "button_quit_to_menu",
+    "en": "Quit",
+    "tr": "Çık"
+  },
+  {
+    "id": "2150223336955904",
+    "key": "time_since_last_save",
+    "en": "Last save was {Time} ago",
+    "tr": "Son kayıt {Time} önce yapıldı",
+    "tags": [
+      "{Time}"
+    ]
+  }
+]

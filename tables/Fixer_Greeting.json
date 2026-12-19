@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3840962560",
+    "key": "5dbc712f-d4cd-4487-b0f6-57f3d00a0255",
+    "en": "You the new guy in town?\t",
+    "tr": "Kasabanın yeni adamı sen misin?\t"
+  },
+  {
+    "id": "3882905600",
+    "key": "5dbc712f-d4cd-4487-b0f6-57f3d00a0255/a9d6ec5a-2712-464f-ad45-340feffd04b3",
+    "en": "Yes",
+    "tr": "Evet"
+  },
+  {
+    "id": "3882905601",
+    "key": "5dbc712f-d4cd-4487-b0f6-57f3d00a0255/de9848e2-936f-463f-876a-2496575abea3",
+    "en": "Probably",
+    "tr": "Muhtemelen"
+  },
+  {
+    "id": "3882905602",
+    "key": "5dbc712f-d4cd-4487-b0f6-57f3d00a0255/7f7416b9-7f69-44ef-8353-ea988ee308ac",
+    "en": "No",
+    "tr": "Hayır"
+  },
+  {
+    "id": "3882905603",
+    "key": "cd5c04f0-e549-43d5-9cde-92090fc40c89",
+    "en": "Good. I’m Manny. I’m the local fixer. You looking to hire workers, you talk to me.",
+    "tr": "Güzel. Ben Manny. Yerel ayarlayıcıyım. İşçi almak istiyorsan benimle konuşursun."
+  },
+  {
+    "id": "3882905604",
+    "key": "cd5c04f0-e549-43d5-9cde-92090fc40c89/680c76bf-7ac5-4512-92d8-fd4145eb31f8",
+    "en": "How much does it cost to hire someone?",
+    "tr": "Birini işe almak ne kadar?"
+  },
+  {
+    "id": "3882905605",
+    "key": "cd5c04f0-e549-43d5-9cde-92090fc40c89/70834651-e06c-4a33-96c9-61fe9eee4ed5",
+    "en": "Thanks",
+    "tr": "Sağ ol"
+  },
+  {
+    "id": "3882905606",
+    "key": "ed34d238-6296-4087-9b43-23a5df43b2d4",
+    "en": "Haha very cute. I’m Manny. I’m the local fixer. You looking to hire workers, you talk to me.",
+    "tr": "Haha çok tatlısın. Ben Manny. Yerel ayarlayıcıyım. İşçi almak istiyorsan benimle konuşursun."
+  },
+  {
+    "id": "3882905607",
+    "key": "ed34d238-6296-4087-9b43-23a5df43b2d4/b688a721-c7f6-4498-b83f-465f75a28a7e",
+    "en": "How much does it cost to hire someone?",
+    "tr": "Birini işe almak ne kadar?"
+  },
+  {
+    "id": "3882905608",
+    "key": "ed34d238-6296-4087-9b43-23a5df43b2d4/bd3f2c9b-0dbb-4d38-a5d0-1221fc288ccd",
+    "en": "Thanks",
+    "tr": "Sağ ol"
+  },
+  {
+    "id": "3882905609",
+    "key": "f2543a79-ca0b-4ca5-9069-99f07eb17d4e",
+    "en": "Then we've got nothing to discuss.",
+    "tr": "O zaman konuşacak bir şeyimiz yok."
+  },
+  {
+    "id": "3882905610",
+    "key": "0e6393c6-2fcf-403a-883f-8acc76befd79",
+    "en": "Depends on the type of worker. There's a one-off signing fee, and you'll also have to pay a daily wage.",
+    "tr": "İşçinin türüne bağlı. Bir kerelik kayıt ücreti var, ayrıca günlük ücret ödemen gerekecek."
+  },
+  {
+    "id": "3882905611",
+    "key": "0e6393c6-2fcf-403a-883f-8acc76befd79/fb350f4d-17f8-4efb-93fc-fc58817ef6ba",
+    "en": "Thanks",
+    "tr": "Sağ ol"
+  }
+]
