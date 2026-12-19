@@ -250,9 +250,11 @@ public class MainForm : Form
                     Log("MelonLoader zaten kurulu, atlandı.");
                 }
 
-                Log("ScheduleITR.dll ve tr_strings.json kopyalanıyor...");
+                Log("ScheduleITR.dll, tr_strings.json, tr_fallback.json ve tr_fallback_patterns.json kopyalanıyor...");
                 ExtractResourceToFile("ScheduleITR.dll", Path.Combine(gameDir, "Mods", "ScheduleITR.dll"));
                 ExtractResourceToFile("tr_strings.json", Path.Combine(gameDir, "UserData", "ScheduleITR", "tr_strings.json"));
+                ExtractResourceToFile("tr_fallback.json", Path.Combine(gameDir, "UserData", "ScheduleITR", "tr_fallback.json"));
+                ExtractResourceToFile("tr_fallback_patterns.json", Path.Combine(gameDir, "UserData", "ScheduleITR", "tr_fallback_patterns.json"));
                 Log("Türkçe yama dosyaları kuruldu.");
 
                 if (NeedsDotNetRuntime(gameDir))
@@ -301,7 +303,7 @@ public class MainForm : Form
         bool removeML = _chkRemoveML.Checked;
         string prompt = removeML
             ? "Türkçe yama VE MelonLoader dosyaları kaldırılacak.\nKayıtlarınıza dokunulmaz. Devam edilsin mi?"
-            : "Yalnızca Türkçe yama dosyaları (ScheduleITR.dll ve tr_strings.json) kaldırılacak.\nKayıtlarınıza ve MelonLoader'a dokunulmaz. Devam edilsin mi?";
+            : "Yalnızca Türkçe yama dosyaları (ScheduleITR.dll, tr_strings.json, tr_fallback.json ve tr_fallback_patterns.json) kaldırılacak.\nKayıtlarınıza ve MelonLoader'a dokunulmaz. Devam edilsin mi?";
 
         if (MessageBox.Show(this, prompt, "Kaldırma Onayı", MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes)
             return;

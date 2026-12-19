@@ -25,6 +25,7 @@
     <Reference Include="$(Net6Shared)\System.Collections.dll"><Private>false</Private></Reference>
     <Reference Include="$(Net6Shared)\System.Linq.dll"><Private>false</Private></Reference>
     <Reference Include="$(Net6Shared)\System.Text.Json.dll"><Private>false</Private></Reference>
+    <Reference Include="$(Net6Shared)\System.Text.RegularExpressions.dll"><Private>false</Private></Reference>
     <Reference Include="$(Net6Shared)\System.Text.Encoding.Extensions.dll"><Private>false</Private></Reference>
     <Reference Include="$(Net6Shared)\System.Memory.dll"><Private>false</Private></Reference>
     <Reference Include="$(Net6Shared)\System.IO.FileSystem.dll"><Private>false</Private></Reference>

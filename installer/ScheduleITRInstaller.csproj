@@ -15,6 +15,8 @@
   <ItemGroup>
     <EmbeddedResource Include="payload\ScheduleITR.dll" LogicalName="ScheduleITR.dll" />
     <EmbeddedResource Include="payload\tr_strings.json" LogicalName="tr_strings.json" />
+    <EmbeddedResource Include="payload\tr_fallback.json" LogicalName="tr_fallback.json" />
+    <EmbeddedResource Include="payload\tr_fallback_patterns.json" LogicalName="tr_fallback_patterns.json" />
     <EmbeddedResource Include="payload\MelonLoader.x64.zip" LogicalName="MelonLoader.x64.zip" />
     <EmbeddedResource Include="payload\dotnet-runtime-win-x64.exe" LogicalName="dotnet-runtime-win-x64.exe" />
   </ItemGroup>

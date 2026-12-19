@@ -4,6 +4,8 @@ using System.Globalization;
 using System.IO;
 using System.Text;
 using System.Text.Json;
+using System.Text.Json.Serialization;
+using System.Text.RegularExpressions;
 using HarmonyLib;
 using Il2CppScheduleOne.Localization;
 using Il2CppScheduleOne.Quests;
@@ -28,6 +30,12 @@ namespace ScheduleITR
         private const string TrDisplayName = "Türkçe";
         private const string SafeFormatterCode = "en-US";
         private const int MaxHookHitLogs = 6;
+        private const int MaxFallbackHitLogs = 5;
+        private const int MaxFallbackPatternHitLogs = 5;
+        private const int MinPatternMessageLength = 8;
+        private const int MaxPatternMessageLength = 400;
+        private const string FallbackFileName = "tr_fallback.json";
+        private const string FallbackPatternsFileName = "tr_fallback_patterns.json";
 
         private static readonly string[] FallbackTargetPrefixes =
         {
@@ -40,6 +48,8 @@ namespace ScheduleITR
 
         internal static MelonLogger.Instance Log;
         private static string _stringsPath;
+        private static string _fallbackPath;
+        private static string _fallbackPatternsPath;
 
         // collection -> (decimal id string -> tr value)
         private static Dictionary<string, Dictionary<string, string>> _trTables =
@@ -52,6 +62,43 @@ namespace ScheduleITR
         // English quest title -> Turkish quest title (used to repair Quest.GetQuest lookups while TR is active)
         private static readonly Dictionary<string, string> _questTitleEnToTr =
             new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+
+        // Exact English -> Turkish fallback for raw TMP_Text values that bypass Unity Localization
+        private static Dictionary<string, string> _fallbackEnToTr =
+            new Dictionary<string, string>(StringComparer.Ordinal);
+
+        // Compiled regex fallbacks for dynamic EN templates containing runtime variables
+        private static FallbackPattern[] _fallbackPatterns = Array.Empty<FallbackPattern>();
+
+        private static readonly Regex TrPlaceholderRegex = new Regex(
+            @"\{([A-Za-z_][A-Za-z0-9_]*|\d+)\}",
+            RegexOptions.Compiled | RegexOptions.CultureInvariant);
+
+        private static int _fallbackHitCount;
+        private static int _fallbackPatternHitCount;
+
+        private sealed class FallbackPatternEntry
+        {
+            [JsonPropertyName("en")]
+            public string En { get; set; }
+
+            [JsonPropertyName("tr")]
+            public string Tr { get; set; }
+
+            [JsonPropertyName("regex")]
+            public string RegexSource { get; set; }
+
+            [JsonPropertyName("placeholders")]
+            public string[] Placeholders { get; set; }
+        }
+
+        private sealed class FallbackPattern
+        {
+            public string En;
+            public string Tr;
+            public Regex Regex;
+            public string[] Placeholders;
+        }
 
         // Tracks loaded StringTable instances so switching en <-> tr or F9 reload updates live tables
         private static readonly Dictionary<string, StringTable> _loadedTables =
@@ -71,8 +118,13 @@ namespace ScheduleITR
         public override void OnInitializeMelon()
         {
             Log = LoggerInstance;
-            _stringsPath = Path.Combine(MelonLoader.Utils.MelonEnvironment.UserDataDirectory, "ScheduleITR", "tr_strings.json");
+            string dataDir = Path.Combine(MelonLoader.Utils.MelonEnvironment.UserDataDirectory, "ScheduleITR");
+            _stringsPath = Path.Combine(dataDir, "tr_strings.json");
+            _fallbackPath = Path.Combine(dataDir, FallbackFileName);
+            _fallbackPatternsPath = Path.Combine(dataDir, FallbackPatternsFileName);
             LoadTranslations();
+            LoadFallbackTranslations();
+            LoadFallbackPatterns();
             ApplyPatches();
         }
 
@@ -95,8 +147,10 @@ namespace ScheduleITR
                 {
                     if (Input.GetKeyDown(KeyCode.F9))
                     {
-                        Log.Msg("F9 pressed — hot-reloading tr_strings.json...");
+                        Log.Msg("F9 pressed — hot-reloading tr_strings.json, tr_fallback.json and tr_fallback_patterns.json...");
                         LoadTranslations();
+                        LoadFallbackTranslations();
+                        LoadFallbackPatterns();
                         if (IsTurkishSelected())
                         {
                             ApplyAllLoadedTables(true);
@@ -156,6 +210,99 @@ namespace ScheduleITR
             catch (Exception ex)
             {
                 Log.Error($"Failed to load {_stringsPath}: {ex}");
+            }
+        }
+
+        internal static void LoadFallbackTranslations()
+        {
+            var next = new Dictionary<string, string>(StringComparer.Ordinal);
+
+            try
+            {
+                if (string.IsNullOrEmpty(_fallbackPath) || !File.Exists(_fallbackPath))
+                {
+                    Log.Warning($"Missing fallback file: {_fallbackPath}");
+                    _fallbackEnToTr = next;
+                    return;
+                }
+
+                string json = File.ReadAllText(_fallbackPath, Encoding.UTF8);
+                var raw = JsonSerializer.Deserialize<Dictionary<string, string>>(json);
+                if (raw != null)
+                {
+                    foreach (var pair in raw)
+                    {
+                        if (!string.IsNullOrEmpty(pair.Key) && !string.IsNullOrEmpty(pair.Value))
+                            next[pair.Key] = pair.Value;
+                    }
+                }
+
+                _fallbackEnToTr = next;
+                Log.Msg($"Loaded {next.Count} fallback EN->TR entries from {_fallbackPath}");
+            }
+            catch (Exception ex)
+            {
+                _fallbackEnToTr = next;
+                Log.Error($"Failed to load {_fallbackPath}: {ex}");
+            }
+        }
+
+        internal static void LoadFallbackPatterns()
+        {
+            var next = new List<FallbackPattern>();
+
+            try
+            {
+                if (string.IsNullOrEmpty(_fallbackPatternsPath) || !File.Exists(_fallbackPatternsPath))
+                {
+                    Log.Warning($"Missing fallback patterns file: {_fallbackPatternsPath}");
+                    _fallbackPatterns = next.ToArray();
+                    return;
+                }
+
+                string json = File.ReadAllText(_fallbackPatternsPath, Encoding.UTF8);
+                var raw = JsonSerializer.Deserialize<List<FallbackPatternEntry>>(json);
+                if (raw != null)
+                {
+                    for (int i = 0; i < raw.Count; i++)
+                    {
+                        var entry = raw[i];
+                        if (entry == null
+                            || string.IsNullOrEmpty(entry.RegexSource)
+                            || string.IsNullOrEmpty(entry.Tr)
+                            || entry.Placeholders == null
+                            || entry.Placeholders.Length == 0)
+                        {
+                            continue;
+                        }
+
+                        try
+                        {
+                            var compiled = new Regex(
+                                entry.RegexSource,
+                                RegexOptions.Compiled | RegexOptions.CultureInvariant | RegexOptions.Singleline);
+                            next.Add(new FallbackPattern
+                            {
+                                En = entry.En ?? string.Empty,
+                                Tr = entry.Tr,
+                                Regex = compiled,
+                                Placeholders = entry.Placeholders,
+                            });
+                        }
+                        catch (Exception ex)
+                        {
+                            Log.Warning($"Skipped invalid fallback pattern #{i}: {ex.Message}");
+                        }
+                    }
+                }
+
+                _fallbackPatterns = next.ToArray();
+                Log.Msg($"Loaded {next.Count} fallback EN->TR pattern(s) from {_fallbackPatternsPath}");
+            }
+            catch (Exception ex)
+            {
+                _fallbackPatterns = next.ToArray();
+                Log.Error($"Failed to load {_fallbackPatternsPath}: {ex}");
             }
         }
 
@@ -266,6 +413,13 @@ namespace ScheduleITR
                 prefix: nameof(GetQuest_Prefix),
                 postfix: null,
                 label: "Quest.GetQuest");
+
+            TryPatch(
+                harmony,
+                AccessTools.Method(typeof(TMP_Text), "set_text", new[] { typeof(string) }),
+                prefix: nameof(TMPText_set_text_Prefix),
+                postfix: null,
+                label: "TMP_Text.set_text");
         }
 
         private static void TryPatch(HarmonyLib.Harmony harmony, System.Reflection.MethodInfo target, string prefix, string postfix, string label)
@@ -455,6 +609,128 @@ namespace ScheduleITR
             {
                 questName = translated;
             }
+        }
+
+        private static void TMPText_set_text_Prefix(ref string value)
+        {
+            if (string.IsNullOrEmpty(value))
+                return;
+
+            // Fast path: exact dictionary lookup (O(1)).
+            var fallback = _fallbackEnToTr;
+            if (fallback.Count > 0 && fallback.TryGetValue(value, out string translated) && !string.IsNullOrEmpty(translated))
+            {
+                if (!IsTurkishSelected())
+                    return;
+
+                string exactOriginalEn = value;
+                value = translated;
+
+                if (_fallbackHitCount < MaxFallbackHitLogs)
+                {
+                    _fallbackHitCount++;
+                    string preview = exactOriginalEn.Length > 90 ? exactOriginalEn.Substring(0, 90) + "..." : exactOriginalEn;
+                    Log.Msg($"Fallback TMP_Text hit #{_fallbackHitCount}: '{preview}' -> TR");
+                }
+                return;
+            }
+
+            // Pattern fallback only runs for reasonable message-length strings after exact misses.
+            if (value.Length < MinPatternMessageLength || value.Length > MaxPatternMessageLength)
+                return;
+
+            var patterns = _fallbackPatterns;
+            if (patterns.Length == 0)
+                return;
+
+            if (!IsTurkishSelected())
+                return;
+
+            if (!TryTranslateWithFallbackPattern(value, out string patternTranslated) || string.IsNullOrEmpty(patternTranslated))
+                return;
+
+            string originalEn = value;
+            value = patternTranslated;
+
+            if (_fallbackPatternHitCount < MaxFallbackPatternHitLogs)
+            {
+                _fallbackPatternHitCount++;
+                string preview = originalEn.Length > 90 ? originalEn.Substring(0, 90) + "..." : originalEn;
+                string translatedPreview = patternTranslated.Length > 90 ? patternTranslated.Substring(0, 90) + "..." : patternTranslated;
+                Log.Msg($"Pattern fallback TMP_Text hit #{_fallbackPatternHitCount}: '{preview}' -> '{translatedPreview}'");
+            }
+        }
+
+        private static bool TryTranslateWithFallbackPattern(string input, out string translated)
+        {
+            translated = null;
+            var patterns = _fallbackPatterns;
+
+            for (int i = 0; i < patterns.Length; i++)
+            {
+                var pattern = patterns[i];
+                if (pattern == null || pattern.Regex == null || pattern.Placeholders == null || pattern.Placeholders.Length == 0)
+                    continue;
+
+                Match match;
+                try
+                {
+                    match = pattern.Regex.Match(input);
+                }
+                catch (RegexMatchTimeoutException)
+                {
+                    continue;
+                }
+                catch (Exception)
+                {
+                    continue;
+                }
+
+                if (!match.Success || match.Length != input.Length)
+                    continue;
+                if (match.Groups.Count != pattern.Placeholders.Length + 1)
+                    continue;
+
+                var values = new Dictionary<string, string>(StringComparer.Ordinal);
+                var exactFallback = _fallbackEnToTr;
+                bool complete = true;
+                for (int p = 0; p < pattern.Placeholders.Length; p++)
+                {
+                    string name = pattern.Placeholders[p];
+                    string captured = match.Groups[p + 1].Value;
+                    if (string.IsNullOrEmpty(name) || captured.Length == 0)
+                    {
+                        complete = false;
+                        break;
+                    }
+
+                    // Captured values are sometimes exact table strings too (e.g. location descriptions).
+                    if (exactFallback.Count > 0
+                        && exactFallback.TryGetValue(captured, out string capturedTr)
+                        && !string.IsNullOrEmpty(capturedTr))
+                    {
+                        captured = capturedTr;
+                    }
+
+                    values[name] = captured;
+                }
+                if (!complete)
+                    continue;
+
+                string result = TrPlaceholderRegex.Replace(pattern.Tr, m =>
+                {
+                    string name = m.Groups[1].Value;
+                    return values.TryGetValue(name, out string replacement) ? replacement : m.Value;
+                });
+
+                if (!string.IsNullOrEmpty(result))
+                {
+                    translated = result;
+                    return true;
+                }
+            }
+
+            return false;
         }
 
         private static void GetTable_Prefix(TableReference tableReference, ref Locale locale, out bool __state)

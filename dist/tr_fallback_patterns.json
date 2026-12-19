@@ -1,0 +1,1162 @@
+[
+  {
+    "en": "'{Region}' must be unlocked",
+    "tr": "'{Region}' bölgesi açılmalı",
+    "regex": "^'(.+?)' must be unlocked$",
+    "placeholders": [
+      "Region"
+    ]
+  },
+  {
+    "en": "+ More {SprayPaint} now available at Gas-Mart",
+    "tr": "+ Daha fazla {SprayPaint} artık Gas-Mart'ta mevcut",
+    "regex": "^\\+ More (.+?) now available at Gas-Mart$",
+    "placeholders": [
+      "SprayPaint"
+    ]
+  },
+  {
+    "en": "+ {Count} potential customers",
+    "tr": "+ {Count} potansiyel müşteri",
+    "regex": "^\\+ (.+?) potential customers$",
+    "placeholders": [
+      "Count"
+    ]
+  },
+  {
+    "en": "Alright, I'll be a dealer for you but there is a {SigningFee} signing fee, and I'll take a {Cut} cut of each sale. We got a deal?",
+    "tr": "Pekala, senin için satıcı olurum ama {SigningFee} kayıt ücreti var ve her satıştan {Cut} pay alırım. Anlaştık mı?",
+    "regex": "^Alright, I'll be a dealer for you but there is a (.+?) signing fee, and I'll take a (.+?) cut of each sale\\. We got a deal\\?$",
+    "placeholders": [
+      "SigningFee",
+      "Cut"
+    ]
+  },
+  {
+    "en": "Assigned Customers ({Count}/{Max})",
+    "tr": "Atanmış Müşteriler ({Count}/{Max})",
+    "regex": "^Assigned Customers \\((.+?)/(.+?)\\)$",
+    "placeholders": [
+      "Count",
+      "Max"
+    ]
+  },
+  {
+    "en": "Ayo dawg, if you got {Item} I'll pay {Price} for it. Deal?",
+    "tr": "Hey kanka, {Item} varsa {Price} öderim. Anlaştık mı?",
+    "regex": "^Ayo dawg, if you got (.+?) I'll pay (.+?) for it\\. Deal\\?$",
+    "placeholders": [
+      "Item",
+      "Price"
+    ]
+  },
+  {
+    "en": "Benzies' influence in {RegionName}",
+    "tr": "{RegionName} bölgesinde Benzies etkisi",
+    "regex": "^Benzies' influence in (.+?)$",
+    "placeholders": [
+      "RegionName"
+    ]
+  },
+  {
+    "en": "CURFEW ACTIVE\nUNTIL {EndTime}",
+    "tr": "SOKAĞA ÇIKMA YASAĞI AKTİF\n{EndTime} SAATİNE KADAR",
+    "regex": "^CURFEW ACTIVE\\nUNTIL (.+?)$",
+    "placeholders": [
+      "EndTime"
+    ]
+  },
+  {
+    "en": "Can't sleep before {Time}",
+    "tr": "{Time} öncesinde uyuyamazsın",
+    "regex": "^Can't sleep before (.+?)$",
+    "placeholders": [
+      "Time"
+    ]
+  },
+  {
+    "en": "Cartel Influence in {Region}",
+    "tr": "{Region} Bölgesindeki Kartel Etkisi",
+    "regex": "^Cartel Influence in (.+?)$",
+    "placeholders": [
+      "Region"
+    ]
+  },
+  {
+    "en": "Cheers bro, I'll meet you {LocationDescription} between {StartTime} and {EndTime}",
+    "tr": "Sağ ol kanka, {StartTime} ile {EndTime} arasında {LocationDescription} buluşuruz",
+    "regex": "^Cheers bro, I'll meet you (.+?) between (.+?) and (.+?)$",
+    "placeholders": [
+      "LocationDescription",
+      "StartTime",
+      "EndTime"
+    ]
+  },
+  {
+    "en": "Collect the dead drop {LocationDescription}.",
+    "tr": "Gizli noktayı topla ({LocationDescription}).",
+    "regex": "^Collect the dead drop (.+?)\\.$",
+    "placeholders": [
+      "LocationDescription"
+    ]
+  },
+  {
+    "en": "Controlled substances confiscated: {Count}",
+    "tr": "El konulan kontrollü maddeler: {Count}",
+    "regex": "^Controlled substances confiscated: (.+?)$",
+    "placeholders": [
+      "Count"
+    ]
+  },
+  {
+    "en": "Cool. Meet you {LocationDescription} between {StartTime} and {EndTime}",
+    "tr": "Süper. {StartTime} ile {EndTime} arasında {LocationDescription} buluşuruz",
+    "regex": "^Cool\\. Meet you (.+?) between (.+?) and (.+?)$",
+    "placeholders": [
+      "LocationDescription",
+      "StartTime",
+      "EndTime"
+    ]
+  },
+  {
+    "en": "Cover the surface with {AdditiveName} ({Progress})",
+    "tr": "Yüzeyi {AdditiveName} ile kapla ({Progress})",
+    "regex": "^Cover the surface with (.+?) \\((.+?)\\)$",
+    "placeholders": [
+      "AdditiveName",
+      "Progress"
+    ]
+  },
+  {
+    "en": "Deal completed for {CustomerName}",
+    "tr": "{CustomerName} ile anlaşma tamamlandı",
+    "regex": "^Deal completed for (.+?)$",
+    "placeholders": [
+      "CustomerName"
+    ]
+  },
+  {
+    "en": "Deal for the Benzies Family {Status}",
+    "tr": "Benzies Ailesi için Anlaşma {Status}",
+    "regex": "^Deal for the Benzies Family (.+?)$",
+    "placeholders": [
+      "Status"
+    ]
+  },
+  {
+    "en": "Forfeit and collect {Amount}",
+    "tr": "Pas geç ve {Amount} al",
+    "regex": "^Forfeit and collect (.+?)$",
+    "placeholders": [
+      "Amount"
+    ]
+  },
+  {
+    "en": "Good!! I'll see u {LocationDescription} between {StartTime} and {EndTime}",
+    "tr": "Güzel!! {StartTime} ile {EndTime} arasında {LocationDescription} görüşürüz",
+    "regex": "^Good!! I'll see u (.+?) between (.+?) and (.+?)$",
+    "placeholders": [
+      "LocationDescription",
+      "StartTime",
+      "EndTime"
+    ]
+  },
+  {
+    "en": "Good. I'll meet you {LocationDescription} between {StartTime} and {EndTime}.",
+    "tr": "Güzel. {StartTime} ile {EndTime} arasında {LocationDescription} buluşuruz.",
+    "regex": "^Good\\. I'll meet you (.+?) between (.+?) and (.+?)\\.$",
+    "placeholders": [
+      "LocationDescription",
+      "StartTime",
+      "EndTime"
+    ]
+  },
+  {
+    "en": "Got it. I'll meet you {LocationDescription}",
+    "tr": "Anlaşıldı. Seninle {LocationDescription} buluşacağım",
+    "regex": "^Got it\\. I'll meet you (.+?)$",
+    "placeholders": [
+      "LocationDescription"
+    ]
+  },
+  {
+    "en": "Got it. The drop will be ready in about {Time}.",
+    "tr": "Anlaşıldı. Gizli nokta yaklaşık {Time} içinde hazır olacak.",
+    "regex": "^Got it\\. The drop will be ready in about (.+?)\\.$",
+    "placeholders": [
+      "Time"
+    ]
+  },
+  {
+    "en": "Great! I'll meet you {LocationDescription} between {StartTime} and {EndTime}.",
+    "tr": "Harika! {StartTime} ile {EndTime} arasında {LocationDescription} buluşuruz.",
+    "regex": "^Great! I'll meet you (.+?) between (.+?) and (.+?)\\.$",
+    "placeholders": [
+      "LocationDescription",
+      "StartTime",
+      "EndTime"
+    ]
+  },
+  {
+    "en": "Great, I'll meet you {LocationDescription} between {StartTime} and {EndTime}",
+    "tr": "Harika, {StartTime} ile {EndTime} arasında {LocationDescription} buluşuruz",
+    "regex": "^Great, I'll meet you (.+?) between (.+?) and (.+?)$",
+    "placeholders": [
+      "LocationDescription",
+      "StartTime",
+      "EndTime"
+    ]
+  },
+  {
+    "en": "Great. It'll be {Price} for the week, ok?",
+    "tr": "Harika. Haftalığı {Price}, tamam mı?",
+    "regex": "^Great\\. It'll be (.+?) for the week, ok\\?$",
+    "placeholders": [
+      "Price"
+    ]
+  },
+  {
+    "en": "Harvest the buds ({Count}/{Total})",
+    "tr": "Tomurcukları hasat et ({Count}/{Total})",
+    "regex": "^Harvest the buds \\((.+?)/(.+?)\\)$",
+    "placeholders": [
+      "Count",
+      "Total"
+    ]
+  },
+  {
+    "en": "Harvest the leaves ({Count}/{Total})",
+    "tr": "Yaprakları hasat et ({Count}/{Total})",
+    "regex": "^Harvest the leaves \\((.+?)/(.+?)\\)$",
+    "placeholders": [
+      "Count",
+      "Total"
+    ]
+  },
+  {
+    "en": "Harvest the mushrooms ({Count}/{Total})",
+    "tr": "Mantarları hasat et ({Count}/{Total})",
+    "regex": "^Harvest the mushrooms \\((.+?)/(.+?)\\)$",
+    "placeholders": [
+      "Count",
+      "Total"
+    ]
+  },
+  {
+    "en": "Have you got {Item}? I'll pay {Price} for it",
+    "tr": "{Item} var mı? {Price} öderim",
+    "regex": "^Have you got (.+?)\\? I'll pay (.+?) for it$",
+    "placeholders": [
+      "Item",
+      "Price"
+    ]
+  },
+  {
+    "en": "Heads up boss, the Benzies are doing a deal in {RegionName}, {LocationDescription}.",
+    "tr": "Dikkat et patron, Benzies {RegionName}, {LocationDescription} civarında anlaşma yapıyor.",
+    "regex": "^Heads up boss, the Benzies are doing a deal in (.+?), (.+?)\\.$",
+    "placeholders": [
+      "RegionName",
+      "LocationDescription"
+    ]
+  },
+  {
+    "en": "Hell yeah my friend, I'll meet you {LocationDescription} between {StartTime} and {EndTime}",
+    "tr": "Tabii kanka, {StartTime} ile {EndTime} arasında {LocationDescription} buluşuruz",
+    "regex": "^Hell yeah my friend, I'll meet you (.+?) between (.+?) and (.+?)$",
+    "placeholders": [
+      "LocationDescription",
+      "StartTime",
+      "EndTime"
+    ]
+  },
+  {
+    "en": "Hey boss, I heard there's a Benzies deal happening in {RegionName}, {LocationDescription}. Might be worth checking out.",
+    "tr": "Hey patron, {RegionName}, {LocationDescription} civarında bir Benzies anlaşması olduğunu duydum. Bakmaya değer olabilir.",
+    "regex": "^Hey boss, I heard there's a Benzies deal happening in (.+?), (.+?)\\. Might be worth checking out\\.$",
+    "placeholders": [
+      "RegionName",
+      "LocationDescription"
+    ]
+  },
+  {
+    "en": "Hey boss, just letting you know I've got {Amount} ready for you to collect.",
+    "tr": "Hey patron, toplaman için {Amount} hazır olduğunu haber vereyim.",
+    "regex": "^Hey boss, just letting you know I've got (.+?) ready for you to collect\\.$",
+    "placeholders": [
+      "Amount"
+    ]
+  },
+  {
+    "en": "Hey dawg, I need {Item}. I'll pay {Price}. Deal?",
+    "tr": "Hey kanka, {Item} lazım. {Price} öderim. Anlaştık mı?",
+    "regex": "^Hey dawg, I need (.+?)\\. I'll pay (.+?)\\. Deal\\?$",
+    "placeholders": [
+      "Item",
+      "Price"
+    ]
+  },
+  {
+    "en": "Hey, I'm {Name}. Message me if you want to buy {DrugType} supplies.",
+    "tr": "Selam, ben {Name}. {DrugType} malzemeleri almak istersen bana mesaj at.",
+    "regex": "^Hey, I'm (.+?)\\. Message me if you want to buy (.+?) supplies\\.$",
+    "placeholders": [
+      "Name",
+      "DrugType"
+    ]
+  },
+  {
+    "en": "Hey, can I get {Item}? I'll pay {Price}",
+    "tr": "Hey, {Item} alabilir miyim? {Price} öderim",
+    "regex": "^Hey, can I get (.+?)\\? I'll pay (.+?)$",
+    "placeholders": [
+      "Item",
+      "Price"
+    ]
+  },
+  {
+    "en": "Hi, can I get {Item}? I'll pay {Price}",
+    "tr": "Merhaba, {Item} alabilir miyim? {Price} öderim",
+    "regex": "^Hi, can I get (.+?)\\? I'll pay (.+?)$",
+    "placeholders": [
+      "Item",
+      "Price"
+    ]
+  },
+  {
+    "en": "Hi, if you've got {Item} I'll pay {Price} for it. Deal?",
+    "tr": "Merhaba, {Item} varsa {Price} öderim. Anlaştık mı?",
+    "regex": "^Hi, if you've got (.+?) I'll pay (.+?) for it\\. Deal\\?$",
+    "placeholders": [
+      "Item",
+      "Price"
+    ]
+  },
+  {
+    "en": "High-severity drugs confiscated: {Count}",
+    "tr": "El konulan yüksek seviyeli uyuşturucular: {Count}",
+    "regex": "^High-severity drugs confiscated: (.+?)$",
+    "placeholders": [
+      "Count"
+    ]
+  },
+  {
+    "en": "Hmm... Oscar seen one lying around somewhere in <color=blue>{Region}</color> I think...",
+    "tr": "Hmm... Oscar <color=blue>{Region}</color> içinde bir yerde bir tane gördü sanırım...",
+    "regex": "^Hmm\\.\\.\\. Oscar seen one lying around somewhere in <color=blue>(.+?)</color> I think\\.\\.\\.$",
+    "placeholders": [
+      "Region"
+    ]
+  },
+  {
+    "en": "Hold {InputAction_SecondaryClick} while looking at an object to pick it up.",
+    "tr": "Bir nesneye bakarken onu almak için {InputAction_SecondaryClick} tuşunu basılı tut.",
+    "regex": "^Hold (.+?) while looking at an object to pick it up\\.$",
+    "placeholders": [
+      "InputAction_SecondaryClick"
+    ]
+  },
+  {
+    "en": "I NEED {Item}. I GOT {Price}. DEAL?",
+    "tr": "{Item} LAZIM. {Price} VAR. ANLAŞTIK MI?",
+    "regex": "^I NEED (.+?)\\. I GOT (.+?)\\. DEAL\\?$",
+    "placeholders": [
+      "Item",
+      "Price"
+    ]
+  },
+  {
+    "en": "I need to collect the earnings ({Amount})",
+    "tr": "Kazancı toplamam lazım ({Amount})",
+    "regex": "^I need to collect the earnings \\((.+?)\\)$",
+    "placeholders": [
+      "Amount"
+    ]
+  },
+  {
+    "en": "I need {Item}. I'll pay {Price}. Deal?",
+    "tr": "{Item} lazım. {Price} öderim. Anlaştık mı?",
+    "regex": "^I need (.+?)\\. I'll pay (.+?)\\. Deal\\?$",
+    "placeholders": [
+      "Item",
+      "Price"
+    ]
+  },
+  {
+    "en": "I wanna help you, but I'll be out of a job if the mayor finds out. I'll need {Price} for it to be worth the risk.",
+    "tr": "Sana yardım etmek isterim ama belediye başkanı öğrenirse işimden olurum. Riske değmesi için {Price} lazım.",
+    "regex": "^I wanna help you, but I'll be out of a job if the mayor finds out\\. I'll need (.+?) for it to be worth the risk\\.$",
+    "placeholders": [
+      "Price"
+    ]
+  },
+  {
+    "en": "I want {Item} for {Price}. DEAL?",
+    "tr": "{Price} karşılığında {Item} istiyorum. ANLAŞTIK MI?",
+    "regex": "^I want (.+?) for (.+?)\\. DEAL\\?$",
+    "placeholders": [
+      "Item",
+      "Price"
+    ]
+  },
+  {
+    "en": "I'd like to collect your earnings ({Amount})",
+    "tr": "Kazancını ({Amount}) toplamak istiyorum",
+    "regex": "^I'd like to collect your earnings \\((.+?)\\)$",
+    "placeholders": [
+      "Amount"
+    ]
+  },
+  {
+    "en": "I'll meet you {LocationDescription} between {StartTime} and {EndTime}.",
+    "tr": "{StartTime} ile {EndTime} arasında {LocationDescription} buluşuruz.",
+    "regex": "^I'll meet you (.+?) between (.+?) and (.+?)\\.$",
+    "placeholders": [
+      "LocationDescription",
+      "StartTime",
+      "EndTime"
+    ]
+  },
+  {
+    "en": "I've received a repayment of {Amount}.",
+    "tr": "{Amount} tutarında geri ödeme aldım.",
+    "regex": "^I've received a repayment of (.+?)\\.$",
+    "placeholders": [
+      "Amount"
+    ]
+  },
+  {
+    "en": "If you got {Item} I'll pay {Price} for it. Deal?",
+    "tr": "{Item} varsa {Price} öderim. Anlaştık mı?",
+    "regex": "^If you got (.+?) I'll pay (.+?) for it\\. Deal\\?$",
+    "placeholders": [
+      "Item",
+      "Price"
+    ]
+  },
+  {
+    "en": "Insert items to offer to {Name}",
+    "tr": "{Name} kişisine teklif için eşya koy",
+    "regex": "^Insert items to offer to (.+?)$",
+    "placeholders": [
+      "Name"
+    ]
+  },
+  {
+    "en": "It is {EndOfDayTime} - go to sleep to progress to tomorrow",
+    "tr": "Saat {EndOfDayTime} - ertesi güne geçmek için uyu",
+    "regex": "^It is (.+?) - go to sleep to progress to tomorrow$",
+    "placeholders": [
+      "EndOfDayTime"
+    ]
+  },
+  {
+    "en": "Last save was {Time} ago",
+    "tr": "Son kayıt {Time} önce yapıldı",
+    "regex": "^Last save was (.+?) ago$",
+    "placeholders": [
+      "Time"
+    ]
+  },
+  {
+    "en": "Let's call it {Amount}. Deal?",
+    "tr": "{Amount} diyelim. Anlaştık mı?",
+    "regex": "^Let's call it (.+?)\\. Deal\\?$",
+    "placeholders": [
+      "Amount"
+    ]
+  },
+  {
+    "en": "Let's say {DigPrice} in cash, and I can get it done for you overnight.",
+    "tr": "Diyelim {DigPrice} nakit, bir gecede hallederim.",
+    "regex": "^Let's say (.+?) in cash, and I can get it done for you overnight\\.$",
+    "placeholders": [
+      "DigPrice"
+    ]
+  },
+  {
+    "en": "Low-severity drugs confiscated: {Count}",
+    "tr": "El konulan düşük seviyeli uyuşturucular: {Count}",
+    "regex": "^Low-severity drugs confiscated: (.+?)$",
+    "placeholders": [
+      "Count"
+    ]
+  },
+  {
+    "en": "Make sure my supplies stash contains {Item}.",
+    "tr": "Malzeme zulamda {Item} olduğundan emin ol.",
+    "regex": "^Make sure my supplies stash contains (.+?)\\.$",
+    "placeholders": [
+      "Item"
+    ]
+  },
+  {
+    "en": "Make sure the {Entity} destination is assigned and has enough space.",
+    "tr": "{Entity} hedefinin atandığından ve yeterli yeri olduğundan emin ol.",
+    "regex": "^Make sure the (.+?) destination is assigned and has enough space\\.$",
+    "placeholders": [
+      "Entity"
+    ]
+  },
+  {
+    "en": "Meet {LocationDescription} between {StartTime} and {EndTime}. DON'T BE LATE!",
+    "tr": "{StartTime} ile {EndTime} arasında {LocationDescription} buluş. GEÇ KALMA!",
+    "regex": "^Meet (.+?) between (.+?) and (.+?)\\. DON'T BE LATE!$",
+    "placeholders": [
+      "LocationDescription",
+      "StartTime",
+      "EndTime"
+    ]
+  },
+  {
+    "en": "Mix the chunks into the soil ({Count}/{Total})",
+    "tr": "Parçaları toprağa karıştır ({Count}/{Total})",
+    "regex": "^Mix the chunks into the soil \\((.+?)/(.+?)\\)$",
+    "placeholders": [
+      "Count",
+      "Total"
+    ]
+  },
+  {
+    "en": "Moderate-severity drugs confiscated: {Count}",
+    "tr": "El konulan orta seviyeli uyuşturucular: {Count}",
+    "regex": "^Moderate-severity drugs confiscated: (.+?)$",
+    "placeholders": [
+      "Count"
+    ]
+  },
+  {
+    "en": "Must be recommended by one of {Name}'s connections",
+    "tr": "{Name} kişisinin bağlantılarından biri tarafından önerilmesi gerekiyor",
+    "regex": "^Must be recommended by one of (.+?)'s connections$",
+    "placeholders": [
+      "Name"
+    ]
+  },
+  {
+    "en": "Must unlock one of {Name}'s connections",
+    "tr": "{Name} kişisinin bağlantılarından birini açmalısın",
+    "regex": "^Must unlock one of (.+?)'s connections$",
+    "placeholders": [
+      "Name"
+    ]
+  },
+  {
+    "en": "Need {Item}! I'll pay {Price} yeah??",
+    "tr": "{Item} lazım! {Price} öderim, tamam mı??",
+    "regex": "^Need (.+?)! I'll pay (.+?) yeah\\?\\?$",
+    "placeholders": [
+      "Item",
+      "Price"
+    ]
+  },
+  {
+    "en": "Nice, I'll see you {LocationDescription} between {StartTime} and {EndTime}",
+    "tr": "Güzel, {StartTime} ile {EndTime} arasında {LocationDescription} görüşürüz",
+    "regex": "^Nice, I'll see you (.+?) between (.+?) and (.+?)$",
+    "placeholders": [
+      "LocationDescription",
+      "StartTime",
+      "EndTime"
+    ]
+  },
+  {
+    "en": "Nice. See you {LocationDescription} between {StartTime} and {EndTime}.",
+    "tr": "Güzel. {StartTime} ile {EndTime} arasında {LocationDescription} görüşürüz.",
+    "regex": "^Nice\\. See you (.+?) between (.+?) and (.+?)\\.$",
+    "placeholders": [
+      "LocationDescription",
+      "StartTime",
+      "EndTime"
+    ]
+  },
+  {
+    "en": "Oh yes very good! {Price} for room, yes?",
+    "tr": "Ah evet çok iyi! Oda için {Price}, tamam mı?",
+    "regex": "^Oh yes very good! (.+?) for room, yes\\?$",
+    "placeholders": [
+      "Price"
+    ]
+  },
+  {
+    "en": "Oh! And I remember hearing <color=blue>{NpcDescription}</color> has one! Sorry, Oscar isn't very good with names. Hope this helps.",
+    "tr": "Ah! Ve duyduğuma göre <color=blue>{NpcDescription}</color> kişisinde bir tane varmış! Kusura bakma, Oscar isimlerde pek iyi değil. Umarım işe yarar.",
+    "regex": "^Oh! And I remember hearing <color=blue>(.+?)</color> has one! Sorry, Oscar isn't very good with names\\. Hope this helps\\.$",
+    "placeholders": [
+      "NpcDescription"
+    ]
+  },
+  {
+    "en": "Ok, I'll meet you {LocationDescription} between {StartTime} and {EndTime}.",
+    "tr": "Tamam, {StartTime} ile {EndTime} arasında {LocationDescription} buluşuruz.",
+    "regex": "^Ok, I'll meet you (.+?) between (.+?) and (.+?)\\.$",
+    "placeholders": [
+      "LocationDescription",
+      "StartTime",
+      "EndTime"
+    ]
+  },
+  {
+    "en": "Potential value: {Min} - {Max}",
+    "tr": "Potansiyel değer: {Min} - {Max}",
+    "regex": "^Potential value: (.+?) - (.+?)$",
+    "placeholders": [
+      "Min",
+      "Max"
+    ]
+  },
+  {
+    "en": "Pour the product into the mould ({Count}/{Total})",
+    "tr": "Ürünü kalıba dök ({Count}/{Total})",
+    "regex": "^Pour the product into the mould \\((.+?)/(.+?)\\)$",
+    "placeholders": [
+      "Count",
+      "Total"
+    ]
+  },
+  {
+    "en": "Provide a free sample for {Name} to try",
+    "tr": "{Name} kişisinin denemesi için ücretsiz numune sağla",
+    "regex": "^Provide a free sample for (.+?) to try$",
+    "placeholders": [
+      "Name"
+    ]
+  },
+  {
+    "en": "Push the plunger ({Progress})",
+    "tr": "Pistonu it ({Progress})",
+    "regex": "^Push the plunger \\((.+?)\\)$",
+    "placeholders": [
+      "Progress"
+    ]
+  },
+  {
+    "en": "Reach the rank of {RequiredRank} to access this area.",
+    "tr": "Bu alana erişmek için {RequiredRank} rütbesine ulaş.",
+    "regex": "^Reach the rank of (.+?) to access this area\\.$",
+    "placeholders": [
+      "RequiredRank"
+    ]
+  },
+  {
+    "en": "Reduce cartel influence in {Region} to unlock this region.",
+    "tr": "Bu bölgeyi açmak için {Region} bölgesindeki kartel etkisini azalt.",
+    "regex": "^Reduce cartel influence in (.+?) to unlock this region\\.$",
+    "placeholders": [
+      "Region"
+    ]
+  },
+  {
+    "en": "Save {Amount} for a new property",
+    "tr": "Yeni bir mülk için {Amount} biriktir",
+    "regex": "^Save (.+?) for a new property$",
+    "placeholders": [
+      "Amount"
+    ]
+  },
+  {
+    "en": "So you'd like to purchase the {Vehicle}?",
+    "tr": "Yani {Vehicle} modelini satın almak istiyorsun?",
+    "regex": "^So you'd like to purchase the (.+?)\\?$",
+    "placeholders": [
+      "Vehicle"
+    ]
+  },
+  {
+    "en": "So you'd like to purchase {Business}? Payments are made from your online balance.",
+    "tr": "{Business} satın almak istiyorsun, öyle mi? Ödemeler çevrimiçi bakiyenden yapılır.",
+    "regex": "^So you'd like to purchase (.+?)\\? Payments are made from your online balance\\.$",
+    "placeholders": [
+      "Business"
+    ]
+  },
+  {
+    "en": "So you'd like to purchase {Property}? Payments are made from your online balance.",
+    "tr": "{Property} satın almak istiyorsun, öyle mi? Ödemeler çevrimiçi bakiyenden yapılır.",
+    "regex": "^So you'd like to purchase (.+?)\\? Payments are made from your online balance\\.$",
+    "placeholders": [
+      "Property"
+    ]
+  },
+  {
+    "en": "So you'd like to reassign me to {Location}? I'll go there as soon as I finish my current task.",
+    "tr": "Yani beni {Location} konumuna mı yeniden atamak istiyorsun? Mevcut görevimi bitirir bitirmez oraya gideceğim.",
+    "regex": "^So you'd like to reassign me to (.+?)\\? I'll go there as soon as I finish my current task\\.$",
+    "placeholders": [
+      "Location"
+    ]
+  },
+  {
+    "en": "Sorry boss, my shift ends at {ShiftEndTime}.",
+    "tr": "Kusura bakma patron, vardiyam {ShiftEndTime} saatinde bitiyor.",
+    "regex": "^Sorry boss, my shift ends at (.+?)\\.$",
+    "placeholders": [
+      "ShiftEndTime"
+    ]
+  },
+  {
+    "en": "Sweet as homie, I'll meet you {LocationDescription} between {StartTime} and {EndTime}",
+    "tr": "Süper kanka, {StartTime} ile {EndTime} arasında {LocationDescription} buluşuruz",
+    "regex": "^Sweet as homie, I'll meet you (.+?) between (.+?) and (.+?)$",
+    "placeholders": [
+      "LocationDescription",
+      "StartTime",
+      "EndTime"
+    ]
+  },
+  {
+    "en": "Temperature must be above {Temperature}",
+    "tr": "Sıcaklık {Temperature} üstünde olmalı",
+    "regex": "^Temperature must be above (.+?)$",
+    "placeholders": [
+      "Temperature"
+    ]
+  },
+  {
+    "en": "Temperature must be below {Temperature}",
+    "tr": "Sıcaklık {Temperature} altında olmalı",
+    "regex": "^Temperature must be below (.+?)$",
+    "placeholders": [
+      "Temperature"
+    ]
+  },
+  {
+    "en": "Thank you! You should go talk to {Name} - they might be able to help you move your product.",
+    "tr": "Teşekkürler! Gidip {Name} ile konuşmalısın - ürününü satmana yardım edebilir.",
+    "regex": "^Thank you! You should go talk to (.+?) - they might be able to help you move your product\\.$",
+    "placeholders": [
+      "Name"
+    ]
+  },
+  {
+    "en": "Thank you. You should go talk to {Name} - they might be able to help you move your product.",
+    "tr": "Teşekkürler. Gidip {Name} ile konuşmalısın - ürününü satmana yardım edebilir.",
+    "regex": "^Thank you\\. You should go talk to (.+?) - they might be able to help you move your product\\.$",
+    "placeholders": [
+      "Name"
+    ]
+  },
+  {
+    "en": "Thanks bro. My buddy {Name} can hook you up with {DrugType} supplies. I'll tell them about you.",
+    "tr": "Sağ ol kanka. Dostum {Name} seni {DrugType} tedarikiyle tanıştırabilir. Ondan bahsederim.",
+    "regex": "^Thanks bro\\. My buddy (.+?) can hook you up with (.+?) supplies\\. I'll tell them about you\\.$",
+    "placeholders": [
+      "Name",
+      "DrugType"
+    ]
+  },
+  {
+    "en": "Thanks bro. My buddy {Name} is a dealer and can help you move your product. You should go talk to them.",
+    "tr": "Sağ ol kanka. Dostum {Name} satıcı, ürününü satmana yardım edebilir. Gidip onunla konuşmalısın.",
+    "regex": "^Thanks bro\\. My buddy (.+?) is a dealer and can help you move your product\\. You should go talk to them\\.$",
+    "placeholders": [
+      "Name"
+    ]
+  },
+  {
+    "en": "Thanks! My friend {Name} can get you {DrugType} supplies. I'll let them know about you.",
+    "tr": "Sağ ol! Arkadaşım {Name} sana {DrugType} tedariki sağlayabilir. Ondan bahsederim.",
+    "regex": "^Thanks! My friend (.+?) can get you (.+?) supplies\\. I'll let them know about you\\.$",
+    "placeholders": [
+      "Name",
+      "DrugType"
+    ]
+  },
+  {
+    "en": "Thanks. Meet you {LocationDescription} between {StartTime} and {EndTime}.",
+    "tr": "Sağ ol. {StartTime} ile {EndTime} arasında {LocationDescription} görüşürüz.",
+    "regex": "^Thanks\\. Meet you (.+?) between (.+?) and (.+?)\\.$",
+    "placeholders": [
+      "LocationDescription",
+      "StartTime",
+      "EndTime"
+    ]
+  },
+  {
+    "en": "Thanks. My friend {Name} can get you {DrugType} supplies. I'll let them know about you.",
+    "tr": "Sağ ol. Arkadaşım {Name} sana {DrugType} tedariki sağlayabilir. Ondan bahsederim.",
+    "regex": "^Thanks\\. My friend (.+?) can get you (.+?) supplies\\. I'll let them know about you\\.$",
+    "placeholders": [
+      "Name",
+      "DrugType"
+    ]
+  },
+  {
+    "en": "Thanks. My friend {Name} can hook you up with {DrugType} supplies. I'll let them know about you.",
+    "tr": "Sağ ol. Arkadaşım {Name} seni {DrugType} tedarikiyle tanıştırabilir. Ondan bahsederim.",
+    "regex": "^Thanks\\. My friend (.+?) can hook you up with (.+?) supplies\\. I'll let them know about you\\.$",
+    "placeholders": [
+      "Name",
+      "DrugType"
+    ]
+  },
+  {
+    "en": "Thanks. My friend {Name} is a dealer and can help you move your product. You should go speak to them!",
+    "tr": "Sağ ol. Arkadaşım {Name} satıcı, ürününü satmana yardım edebilir. Gidip onunla konuşmalısın!",
+    "regex": "^Thanks\\. My friend (.+?) is a dealer and can help you move your product\\. You should go speak to them!$",
+    "placeholders": [
+      "Name"
+    ]
+  },
+  {
+    "en": "Thanks. My friend {Name} is a dealer and can help you move your product. You should go speak to them.",
+    "tr": "Sağ ol. Arkadaşım {Name} satıcı, ürününü satmana yardım edebilir. Gidip onunla konuşmalısın.",
+    "regex": "^Thanks\\. My friend (.+?) is a dealer and can help you move your product\\. You should go speak to them\\.$",
+    "placeholders": [
+      "Name"
+    ]
+  },
+  {
+    "en": "Thanks. My friend {Name} might be interested in your stuff. You should go talk to her.",
+    "tr": "Sağ ol. Arkadaşım {Name} ürünlerinle ilgilenebilir. Gidip onunla konuşmalısın.",
+    "regex": "^Thanks\\. My friend (.+?) might be interested in your stuff\\. You should go talk to her\\.$",
+    "placeholders": [
+      "Name"
+    ]
+  },
+  {
+    "en": "That'll be a {SignFee} signing fee, and the employee's daily wage will be {DailyWage}.",
+    "tr": "{SignFee} kayıt ücreti olacak, çalışanın günlük ücreti de {DailyWage}.",
+    "regex": "^That'll be a (.+?) signing fee, and the employee's daily wage will be (.+?)\\.$",
+    "placeholders": [
+      "SignFee",
+      "DailyWage"
+    ]
+  },
+  {
+    "en": "That'll be {Price} for the {Name}. Sound good?",
+    "tr": "{Name} için {Price} olacak. Uygun mu?",
+    "regex": "^That'll be (.+?) for the (.+?)\\. Sound good\\?$",
+    "placeholders": [
+      "Price",
+      "Name"
+    ]
+  },
+  {
+    "en": "That'll be {Price} for the {Weapon}. We got a deal, partner?",
+    "tr": "{Weapon} için {Price} olacak. Anlaştık mı, ortak?",
+    "regex": "^That'll be (.+?) for the (.+?)\\. We got a deal, partner\\?$",
+    "placeholders": [
+      "Price",
+      "Weapon"
+    ]
+  },
+  {
+    "en": "The dead drop is ready. You can find it {LocationDescription}.",
+    "tr": "Gizli nokta hazır. {LocationDescription} bulabilirsin.",
+    "regex": "^The dead drop is ready\\. You can find it (.+?)\\.$",
+    "placeholders": [
+      "LocationDescription"
+    ]
+  },
+  {
+    "en": "There is a <b>curfew</b> between {StartTime} and {EndTime}. Police will <color=red>arrest</color> you if you're seen outside.",
+    "tr": "{StartTime} ile {EndTime} arasında <b>sokağa çıkma yasağı</b> var. Dışarıda görülürsen polis seni <color=red>tutuklar</color>.",
+    "regex": "^There is a <b>curfew</b> between (.+?) and (.+?)\\. Police will <color=red>arrest</color> you if you're seen outside\\.$",
+    "placeholders": [
+      "StartTime",
+      "EndTime"
+    ]
+  },
+  {
+    "en": "There is a <b>map</b> on your phone. Use {InputAction_OpenMap} to quickly open it.",
+    "tr": "Telefonunda bir <b>harita</b> var. Hızlıca açmak için {InputAction_OpenMap} kullan.",
+    "regex": "^There is a <b>map</b> on your phone\\. Use (.+?) to quickly open it\\.$",
+    "placeholders": [
+      "InputAction_OpenMap"
+    ]
+  },
+  {
+    "en": "There's a {Entity} ready for harvest, but it doesn't have a destination, or its destination is full.",
+    "tr": "Hasada hazır bir {Entity} var ama hedefi yok ya da hedefi dolu.",
+    "regex": "^There's a (.+?) ready for harvest, but it doesn't have a destination, or its destination is full\\.$",
+    "placeholders": [
+      "Entity"
+    ]
+  },
+  {
+    "en": "This delivery is waiting for loading dock {Index} to be empty.",
+    "tr": "Bu teslimat {Index} numaralı yükleme rampasının boşalmasını bekliyor.",
+    "regex": "^This delivery is waiting for loading dock (.+?) to be empty\\.$",
+    "placeholders": [
+      "Index"
+    ]
+  },
+  {
+    "en": "This packaging type requires {Quantity} product",
+    "tr": "Bu ambalaj türü {Quantity} ürün gerektirir",
+    "regex": "^This packaging type requires (.+?) product$",
+    "placeholders": [
+      "Quantity"
+    ]
+  },
+  {
+    "en": "U got {Item}??? I'll pay {Price} for it. DEAL?",
+    "tr": "{Item} VAR MI??? {Price} öderim. ANLAŞTIK MI?",
+    "regex": "^U got (.+?)\\?\\?\\? I'll pay (.+?) for it\\. DEAL\\?$",
+    "placeholders": [
+      "Item",
+      "Price"
+    ]
+  },
+  {
+    "en": "Use your management clipboard to assign me a supplies stash, and make sure it contains {Item}.",
+    "tr": "Yönetim panonu kullanarak bana bir malzeme zulası ata ve içinde {Item} olduğundan emin ol.",
+    "regex": "^Use your management clipboard to assign me a supplies stash, and make sure it contains (.+?)\\.$",
+    "placeholders": [
+      "Item"
+    ]
+  },
+  {
+    "en": "Use {InputAction_PrimaryClick} to grab items.",
+    "tr": "Eşyaları tutmak için {InputAction_PrimaryClick} kullan.",
+    "regex": "^Use (.+?) to grab items\\.$",
+    "placeholders": [
+      "InputAction_PrimaryClick"
+    ]
+  },
+  {
+    "en": "Use {InputAction_QuickMove} to quick-move items.",
+    "tr": "Eşyaları hızlı taşımak için {InputAction_QuickMove} kullan.",
+    "regex": "^Use (.+?) to quick-move items\\.$",
+    "placeholders": [
+      "InputAction_QuickMove"
+    ]
+  },
+  {
+    "en": "Use {InputAction_SecondaryClick} to toggle between <color=red>heating</color> and <color=blue>cooling</color>.",
+    "tr": "<color=red>ısıtma</color> ile <color=blue>soğutma</color> arasında geçiş yapmak için {InputAction_SecondaryClick} kullan.",
+    "regex": "^Use (.+?) to toggle between <color=red>heating</color> and <color=blue>cooling</color>\\.$",
+    "placeholders": [
+      "InputAction_SecondaryClick"
+    ]
+  },
+  {
+    "en": "Use {InputAction_TogglePhone} to access your phone.",
+    "tr": "Telefonuna erişmek için {InputAction_TogglePhone} kullan.",
+    "regex": "^Use (.+?) to access your phone\\.$",
+    "placeholders": [
+      "InputAction_TogglePhone"
+    ]
+  },
+  {
+    "en": "Wait for the dead drop {Countdown}",
+    "tr": "Gizli noktayı bekle {Countdown}",
+    "regex": "^Wait for the dead drop (.+?)$",
+    "placeholders": [
+      "Countdown"
+    ]
+  },
+  {
+    "en": "Waiting for a dealer ({Name})",
+    "tr": "Bir satıcı bekleniyor ({Name})",
+    "regex": "^Waiting for a dealer \\((.+?)\\)$",
+    "placeholders": [
+      "Name"
+    ]
+  },
+  {
+    "en": "Waiting for players... ({Current}/{Max})",
+    "tr": "Oyuncular bekleniyor... ({Current}/{Max})",
+    "regex": "^Waiting for players\\.\\.\\. \\((.+?)/(.+?)\\)$",
+    "placeholders": [
+      "Current",
+      "Max"
+    ]
+  },
+  {
+    "en": "Warning: this will overwrite the existing game in slot {SlotIndex} ({SaveName}).",
+    "tr": "Uyarı: bu işlem {SlotIndex} ({SaveName}) slotundaki mevcut oyunun üzerine yazacak.",
+    "regex": "^Warning: this will overwrite the existing game in slot (.+?) \\((.+?)\\)\\.$",
+    "placeholders": [
+      "SlotIndex",
+      "SaveName"
+    ]
+  },
+  {
+    "en": "We need {Product}, you've got {DayCount} days to get it to us. Drop it off at Hyland Manor.",
+    "tr": "Bize {Product} lazım, bize ulaştırmak için {DayCount} günün var. Hyland Manor'a bırak.",
+    "regex": "^We need (.+?), you've got (.+?) days to get it to us\\. Drop it off at Hyland Manor\\.$",
+    "placeholders": [
+      "Product",
+      "DayCount"
+    ]
+  },
+  {
+    "en": "What's up bro, I'm after {Item}. I can pay {Price} for it.",
+    "tr": "Naber kanka, {Item} arıyorum. Ona {Price} ödeyebilirim.",
+    "regex": "^What's up bro, I'm after (.+?)\\. I can pay (.+?) for it\\.$",
+    "placeholders": [
+      "Item",
+      "Price"
+    ]
+  },
+  {
+    "en": "YES. Meet u {LocationDescription} between {StartTime} and {EndTime}",
+    "tr": "EVET. {StartTime} ile {EndTime} arasında {LocationDescription} görüşürüz",
+    "regex": "^YES\\. Meet u (.+?) between (.+?) and (.+?)$",
+    "placeholders": [
+      "LocationDescription",
+      "StartTime",
+      "EndTime"
+    ]
+  },
+  {
+    "en": "Yo homie, can I get {Item}? I'll pay {Price}",
+    "tr": "Selam kanka, {Item} alabilir miyim? {Price} öderim",
+    "regex": "^Yo homie, can I get (.+?)\\? I'll pay (.+?)$",
+    "placeholders": [
+      "Item",
+      "Price"
+    ]
+  },
+  {
+    "en": "You can now buy {DrugType} supplies from {Name}.",
+    "tr": "{DrugType} malzemelerini artık {Name} kişisinden satın alabilirsin.",
+    "regex": "^You can now buy (.+?) supplies from (.+?)\\.$",
+    "placeholders": [
+      "DrugType",
+      "Name"
+    ]
+  },
+  {
+    "en": "You can now hire {Name} as a dealer.",
+    "tr": "Artık {Name} kişisini satıcı olarak işe alabilirsin.",
+    "regex": "^You can now hire (.+?) as a dealer\\.$",
+    "placeholders": [
+      "Name"
+    ]
+  },
+  {
+    "en": "You can repay your debt by putting cash in my stash box. You can find it {LocationDescription}.",
+    "tr": "Borcunu zulama nakit koyarak ödeyebilirsin. Onu {LocationDescription} bulabilirsin.",
+    "regex": "^You can repay your debt by putting cash in my stash box\\. You can find it (.+?)\\.$",
+    "placeholders": [
+      "LocationDescription"
+    ]
+  },
+  {
+    "en": "You got {Item}? I'll pay {Price} for it",
+    "tr": "{Item} var mı? {Price} öderim",
+    "regex": "^You got (.+?)\\? I'll pay (.+?) for it$",
+    "placeholders": [
+      "Item",
+      "Price"
+    ]
+  },
+  {
+    "en": "You have deposited {Amount}",
+    "tr": "{Amount} yatırdın",
+    "regex": "^You have deposited (.+?)$",
+    "placeholders": [
+      "Amount"
+    ]
+  },
+  {
+    "en": "You have withdrawn {Amount}",
+    "tr": "{Amount} çektin",
+    "regex": "^You have withdrawn (.+?)$",
+    "placeholders": [
+      "Amount"
+    ]
+  },
+  {
+    "en": "You owe {Name} {Amount}. Insert cash here to pay off your debt.",
+    "tr": "{Name} kişisine {Amount} borcun var. Borcunu ödemek için buraya nakit koy.",
+    "regex": "^You owe (.+?) (.+?)\\. Insert cash here to pay off your debt\\.$",
+    "placeholders": [
+      "Name",
+      "Amount"
+    ]
+  },
+  {
+    "en": "You're in {Amount} debt. Please repay me via my stash when you get the chance.",
+    "tr": "{Amount} borcun var. Fırsatın olduğunda lütfen zulam üzerinden öde.",
+    "regex": "^You're in (.+?) debt\\. Please repay me via my stash when you get the chance\\.$",
+    "placeholders": [
+      "Amount"
+    ]
+  },
+  {
+    "en": "You've unlocked {Name} as a customer. Customers will occasionally text you to request deals.",
+    "tr": "{Name} kişisini müşteri olarak açtın. Müşteriler ara sıra anlaşma istemek için sana mesaj atacak.",
+    "regex": "^You've unlocked (.+?) as a customer\\. Customers will occasionally text you to request deals\\.$",
+    "placeholders": [
+      "Name"
+    ]
+  },
+  {
+    "en": "Your debt is now {Amount}.",
+    "tr": "Borcun artık {Amount}.",
+    "regex": "^Your debt is now (.+?)\\.$",
+    "placeholders": [
+      "Amount"
+    ]
+  },
+  {
+    "en": "{Amount} fine (paid in cash)",
+    "tr": "{Amount} para cezası (nakit ödendi)",
+    "regex": "^(.+?) fine \\(paid in cash\\)$",
+    "placeholders": [
+      "Amount"
+    ]
+  },
+  {
+    "en": "{Amount} fine ({Paid} paid - insufficient cash)",
+    "tr": "{Amount} para cezası ({Paid} ödendi - yetersiz nakit)",
+    "regex": "^(.+?) fine \\((.+?) paid - insufficient cash\\)$",
+    "placeholders": [
+      "Amount",
+      "Paid"
+    ]
+  },
+  {
+    "en": "{NPC} isn't home right now",
+    "tr": "{NPC} şu anda evde değil",
+    "regex": "^(.+?) isn't home right now$",
+    "placeholders": [
+      "NPC"
+    ]
+  },
+  {
+    "en": "{Name} doesn't want to do business with you right now.",
+    "tr": "{Name} şu anda seninle iş yapmak istemiyor.",
+    "regex": "^(.+?) doesn't want to do business with you right now\\.$",
+    "placeholders": [
+      "Name"
+    ]
+  },
+  {
+    "en": "{Name} has already tried a sample today",
+    "tr": "{Name} bugün zaten bir numune denedi",
+    "regex": "^(.+?) has already tried a sample today$",
+    "placeholders": [
+      "Name"
+    ]
+  },
+  {
+    "en": "{Name} will draw a daily wage of {Amount} from here.",
+    "tr": "{Name}, buradan günlük {Amount} ücret çekecek.",
+    "regex": "^(.+?) will draw a daily wage of (.+?) from here\\.$",
+    "placeholders": [
+      "Name",
+      "Amount"
+    ]
+  },
+  {
+    "en": "{Region} is unavailable while working with the cartel.",
+    "tr": "Kartelle çalışırken {Region} kullanılamaz.",
+    "regex": "^(.+?) is unavailable while working with the cartel\\.$",
+    "placeholders": [
+      "Region"
+    ]
+  },
+  {
+    "en": "{SprayPaintItem} will be used up.\n\nOnce finalized, you won't be able to edit your graffiti.",
+    "tr": "{SprayPaintItem} tükenecek.\n\nTamamladıktan sonra grafiti düzenleyemezsin.",
+    "regex": "^(.+?) will be used up\\.\\n\\nOnce finalized, you won't be able to edit your graffiti\\.$",
+    "placeholders": [
+      "SprayPaintItem"
+    ]
+  }
+]
