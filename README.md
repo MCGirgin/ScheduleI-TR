@@ -24,7 +24,7 @@ Kaynak kodlar, çeviri tabloları ve hafif çeviri dosyası Git deposunda tutulu
 
 Kurucu imzasız olduğu için Windows Smart App Control veya Defender `ScheduleI_TR_Kurulum.exe` dosyasını engelleyebilir ya da uyarı gösterebilir. Kurucuya izin vermek istemiyorsanız manuel kurulumu kullanabilirsiniz:
 
-- `MelonLoader.x64.zip` içeriğini oyun klasörüne (`Schedule I.exe` dosyasının yanına) çıkarın.
+- [MelonLoader](https://github.com/LavaGang/MelonLoader/releases)'ı resmi GitHub sayfasından indirip kurun (kurucu ile `Schedule I.exe` seçerek veya `MelonLoader.x64.zip` dosyasını oyun klasörüne çıkararak).
 - `ScheduleITR.dll` dosyasını oyun klasöründeki `Mods\` altına kopyalayın.
 - `tr_strings.json` dosyasını `UserData\ScheduleITR\tr_strings.json` olarak kopyalayın.
 - `.NET 6.0 Desktop Runtime (x64)` kurulu değilse kurun, oyunu başlatın ve gerekirse **Settings > Language > Türkçe** seçin.
